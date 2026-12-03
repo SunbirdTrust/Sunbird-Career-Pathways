@@ -116,6 +116,95 @@
         ::-webkit-scrollbar-thumb:hover {
             background: #64748b;
         }
+        /* Modern Glassmorphic Navigation Menu (Clean fit-to-text buttons, responsive wrap) */
+        .glass-nav-container {
+            background: linear-gradient(135deg, rgba(30, 58, 138, 0.96), rgba(15, 23, 42, 0.96));
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+            box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.25);
+        }
+        .dark .glass-nav-container {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.98), rgba(2, 6, 23, 0.98));
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.4);
+        }
+        .nav-glass-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.375rem;
+            padding: 0.48rem 0.78rem;
+            font-size: 0.75rem;
+            line-height: 1.25;
+            font-weight: 600;
+            white-space: nowrap;
+            border-radius: 0.75rem;
+            background: rgba(255, 255, 255, 0.09);
+            color: rgba(255, 255, 255, 0.92);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            flex: 0 0 auto;
+            width: fit-content;
+            text-align: center;
+        }
+        @media (min-width: 1280px) {
+            .nav-glass-btn {
+                padding: 0.55rem 0.95rem;
+                font-size: 0.8125rem;
+                gap: 0.45rem;
+                border-radius: 0.875rem;
+            }
+        }
+        .nav-glass-btn:hover {
+            background: rgba(255, 255, 255, 0.22);
+            color: #ffffff;
+            border-color: rgba(255, 255, 255, 0.35);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+        }
+        .nav-glass-btn:active {
+            transform: translateY(0);
+        }
+        .nav-glass-btn.active,
+        .nav-glass-btn.nav-glass-active {
+            background: #ffffff;
+            color: #1e3a8a;
+            font-weight: 700;
+            border-color: #ffffff;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22), 0 0 12px rgba(255, 255, 255, 0.45);
+        }
+        .dark .nav-glass-btn.active,
+        .dark .nav-glass-btn.nav-glass-active {
+            background: #2563eb;
+            color: #ffffff;
+            border-color: #60a5fa;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35), 0 0 14px rgba(37, 99, 235, 0.5);
+        }
+        .nav-glass-advisor {
+            background: rgba(245, 158, 11, 0.18);
+            border-color: rgba(245, 158, 11, 0.45);
+            color: #fef3c7;
+        }
+        .nav-glass-advisor:hover {
+            background: rgba(245, 158, 11, 0.3);
+            border-color: rgba(245, 158, 11, 0.65);
+            color: #ffffff;
+        }
+        .nav-glass-advisor.active,
+        .nav-glass-advisor.nav-glass-active {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #0f172a;
+            font-weight: 800;
+            border-color: #fde68a;
+            box-shadow: 0 4px 14px rgba(217, 119, 6, 0.4), 0 0 12px rgba(245, 158, 11, 0.5);
+        }
     </style>
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 min-h-screen flex flex-col w-full antialiased">
@@ -158,14 +247,33 @@
             </div>
         </div>
 
-        <!-- Google Site Desktop Top Navigation Menu -->
-        <nav class="hidden lg:block bg-site-primary dark:bg-slate-950 text-white shadow-inner w-full border-t border-blue-900/50">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between overflow-x-auto text-xs font-medium py-2 space-x-1 scrollbar-thin">
-                <button onclick="switchSection('home')" id="nav-home" class="nav-link px-3 py-1.5 rounded-md hover:bg-white/10 transition whitespace-nowrap bg-white/20 font-bold">🏠 Home</button>
-                <button onclick="switchSection('advisor')" id="nav-advisor" class="nav-link px-3 py-1.5 rounded-md hover:bg-white/10 transition whitespace-nowrap text-amber-300 font-semibold">🎯 Start Here (Advisor)</button>
-                <button onclick="switchSection('careers')" id="nav-careers" class="nav-link px-3 py-1.5 rounded-md hover:bg-white/10 transition whitespace-nowrap">💼 Career Explorer</button>
-                <button onclick="switchSection('entrance')" id="nav-entrance" class="nav-link px-3 py-1.5 rounded-md hover:bg-white/10 transition whitespace-nowrap">📝 Exam Centre</button>
-                <button onclick="switchSection('universities')" id="nav-universities" class="nav-link px-3 py-1.5 rounded-md hover:bg-white/10 transition whitespace-nowrap">🏛️ University Guide</button>
+        <!-- Modern Glassmorphic Desktop Top Navigation Menu -->
+        <nav class="hidden lg:block glass-nav-container text-white w-full">
+            <div class="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 flex flex-wrap items-center justify-center py-2.5 gap-2 xl:gap-3">
+                <button onclick="switchSection('home')" id="nav-home" class="nav-glass-btn active" title="Home">
+                    <span>🏠</span>
+                    <span>Home</span>
+                </button>
+                <button onclick="switchSection('advisor')" id="nav-advisor" class="nav-glass-btn nav-glass-advisor"
+                    title="Start Here (Advisor)">
+                    <span>🎯</span>
+                    <span>Start Here</span>
+                </button>
+                <button onclick="switchSection('careers')" id="nav-careers" class="nav-glass-btn"
+                    title="Career Explorer">
+                    <span>💼</span>
+                    <span>Careers</span>
+                </button>
+                <button onclick="switchSection('entrance')" id="nav-entrance" class="nav-glass-btn"
+                    title="National Entrance & Govt Exams">
+                    <span>📝</span>
+                    <span>Exams</span>
+                </button>
+                <button onclick="switchSection('universities')" id="nav-universities" class="nav-glass-btn"
+                    title="University Guide">
+                    <span>🏛️</span>
+                    <span>Universities</span>
+                </button>
                 <button onclick="switchSection('scholarships')" id="nav-scholarships" class="nav-glass-btn"
                     title="Scholarship Centre">
                     <span class="font-bold text-amber-300">₹</span>
@@ -184,16 +292,41 @@
             </div>
         </nav>
 
-        <!-- Mobile Menu Drawer -->
-        <div id="mobileMenu" class="hidden lg:hidden bg-slate-900 text-white px-4 pt-2 pb-4 space-y-1 border-b border-slate-800 text-sm">
-            <button onclick="switchSection('home')" class="block w-full text-left px-3 py-2 rounded-md hover:bg-slate-800 font-bold">🏠 Home</button>
-            <button onclick="switchSection('advisor')" class="block w-full text-left px-3 py-2 rounded-md hover:bg-slate-800 text-amber-300 font-bold">🎯 Start Here (Smart Pathway Finder)</button>
-            <button onclick="switchSection('careers')" class="block w-full text-left px-3 py-2 rounded-md hover:bg-slate-800">💼 Career Explorer</button>
-            <button onclick="switchSection('courses')" class="block w-full text-left px-3 py-2 rounded-md hover:bg-slate-800">📚 Course Explorer</button>
-            <button onclick="switchSection('entrance')" class="block w-full text-left px-3 py-2 rounded-md hover:bg-slate-800">📝 Exam Centre (Entrance & Govt)</button>
-            <button onclick="switchSection('universities')" class="block w-full text-left px-3 py-2 rounded-md hover:bg-slate-800">🏛️ University Guide</button>
-            <button onclick="switchSection('scholarships')" class="block w-full text-left px-3 py-2 rounded-md hover:bg-slate-800">₹ Scholarship Centre</button>
-            <button onclick="switchSection('skills')" class="block w-full text-left px-3 py-2 rounded-md hover:bg-slate-800">🛠️ Skills Centre & Checklist</button>
+        <!-- Mobile Menu Drawer with Modern Glass Cards -->
+        <div id="mobileMenu"
+            class="hidden lg:hidden bg-slate-900/95 backdrop-blur-xl text-white px-4 pt-3 pb-5 space-y-2 border-b border-slate-800 text-sm shadow-xl">
+            <button onclick="switchSection('home')" id="mobile-nav-home"
+                class="mobile-nav-btn flex items-center space-x-2.5 w-full text-left px-3.5 py-2.5 rounded-xl bg-site-primary font-bold transition">
+                <span>🏠</span><span>Home</span>
+            </button>
+            <button onclick="switchSection('advisor')" id="mobile-nav-advisor"
+                class="mobile-nav-btn flex items-center space-x-2.5 w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-slate-800 text-amber-300 font-bold transition">
+                <span>🎯</span><span>Start Here (Smart Pathway Finder)</span>
+            </button>
+            <button onclick="switchSection('careers')" id="mobile-nav-careers"
+                class="mobile-nav-btn flex items-center space-x-2.5 w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300 transition">
+                <span>💼</span><span>Career Explorer</span>
+            </button>
+            <button onclick="switchSection('entrance')" id="mobile-nav-entrance"
+                class="mobile-nav-btn flex items-center space-x-2.5 w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300 transition">
+                <span>📝</span><span>Exam Centre (Entrance & Govt)</span>
+            </button>
+            <button onclick="switchSection('universities')" id="mobile-nav-universities"
+                class="mobile-nav-btn flex items-center space-x-2.5 w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300 transition">
+                <span>🏛️</span><span>University Guide</span>
+            </button>
+            <button onclick="switchSection('scholarships')" id="mobile-nav-scholarships"
+                class="mobile-nav-btn flex items-center space-x-2.5 w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300 transition">
+                <span class="text-amber-300 font-bold">₹</span><span>Scholarship Centre</span>
+            </button>
+            <button onclick="switchSection('fellowships')" id="mobile-nav-fellowships"
+                class="mobile-nav-btn flex items-center space-x-2.5 w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300 transition">
+                <span>🤝</span><span>Fellowships</span>
+            </button>
+            <button onclick="switchSection('skills')" id="mobile-nav-skills"
+                class="mobile-nav-btn flex items-center space-x-2.5 w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300 transition">
+                <span>🛠️</span><span>Skill Development Training</span>
+            </button>
         </div>
     </header>
 
@@ -960,7 +1093,7 @@
             }
         ];
 
-        // FELLOWSHIPS DATA (13 Programs from Pathfinder Resource Centre)
+        // FELLOWSHIPS DATA (14 Programs from Pathfinder Resource Centre)
         const fellowshipsData = [
             {
                 id: 1,
@@ -1117,6 +1250,35 @@
                 selection: "Application review based on research interest, background, and alignment with AI policy goals.",
                 timeline: "Often runs based on specific research grant cycles; monitor CPRG India's official portals for the exact opening window.",
                 url: "https://cprg.in/"
+            },
+            {
+                id: 14,
+                name: "Sunbird Emerging Leaders’ Fellowship (SELF)",
+                icon: "🕊️",
+                duration: "12 Months (Paid)",
+                badge: "Sunbird Trust",
+                tag: "Leadership Development. Career Readiness.",
+                what: "The Sunbird Emerging Leaders’ Fellowship (SELF) is a 12-month paid fellowship designed for Sunbird Trust-sponsored graduates from North-East India. It supports young graduates in transitioning from education to professional life through practical work experience, structured learning, leadership opportunities, mentorship and career guidance.\n\nThrough the fellowship, young graduates develop professional, interpersonal, digital and leadership capabilities while contributing to educational initiatives and engaging with communities.",
+                eligibility: "Applicants should:",
+                eligibilityItems: [
+                    "Be graduates sponsored by Sunbird Trust.",
+                    "Be from the North-Eastern region of India.",
+                    "Be interested in developing their professional and leadership capabilities.",
+                    "Be willing to work in a school or community-based setting.",
+                    "Demonstrate a willingness to learn, take initiative, work collaboratively and adapt to new environments."
+                ],
+                selection: "The selection process will include five stages:",
+                selectionSteps: [
+                    { title: "Application", desc: "Submission of the completed application form and required details." },
+                    { title: "Screening", desc: "Review of applications against the fellowship's eligibility criteria." },
+                    { title: "Pre-work", desc: "Completion of a pre-assigned task to understand applicants' interests, perspectives and approach to learning." },
+                    { title: "First-Round Interview", desc: "An interaction with the SELF Programme Team to understand applicants' motivation, aspirations and readiness for the fellowship." },
+                    { title: "Final Interview", desc: "An interaction with the Sunbird Senior Leadership Team as part of the final selection process." }
+                ],
+                timelineLabel: "📅 Application Timeline:",
+                timeline: "Applications for the next cohort of the Sunbird Emerging Leaders’ Fellowship will open in February 2027. Further details regarding the application process and deadlines will be announced closer to the date.",
+                url: "https://sunbirdtrust.com",
+                ctaLabel: "Visit Sunbird Trust Website"
             }
         ];
 
@@ -2103,13 +2265,35 @@
         function renderFellowships() {
             const container = document.getElementById('fellowshipsContainer');
             if (!container) return;
-            container.innerHTML = fellowshipsData.map(f => `
-                <div class="bg-white dark:bg-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4 hover:shadow-lg transition w-full flex flex-col justify-between">
+            container.innerHTML = fellowshipsData.map(f => {
+                const whatHtml = f.what.split('\n\n').map((para, idx) =>
+                    `<p class="leading-relaxed${idx > 0 ? ' mt-1.5' : ''}">${para}</p>`
+                ).join('');
+                const eligibilityHtml = `
+                    <p class="leading-relaxed">${f.eligibility}</p>
+                    ${Array.isArray(f.eligibilityItems) && f.eligibilityItems.length ? `
+                        <ul class="list-disc pl-4 mt-1.5 space-y-1">
+                            ${f.eligibilityItems.map(item => `<li class="leading-relaxed">${item}</li>`).join('')}
+                        </ul>
+                    ` : ''}
+                `;
+                const selectionHtml = `
+                    <p class="leading-relaxed">${f.selection}</p>
+                    ${Array.isArray(f.selectionSteps) && f.selectionSteps.length ? `
+                        <ol class="list-decimal pl-4 mt-1.5 space-y-1">
+                            ${f.selectionSteps.map(step => `<li class="leading-relaxed"><strong class="text-slate-700 dark:text-slate-200">${step.title}:</strong> ${step.desc}</li>`).join('')}
+                        </ol>
+                    ` : ''}
+                `;
+
+                return `
+                <div class="bg-white dark:bg-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm border ${f.badge ? 'border-amber-300 dark:border-amber-700/70 ring-1 ring-amber-200/70 dark:ring-amber-800/40' : 'border-slate-200 dark:border-slate-700'} space-y-4 hover:shadow-lg transition w-full flex flex-col justify-between">
                     <div class="space-y-3">
-                        <div class="flex items-center justify-between gap-2">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
                             <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300">
                                 ⏱️ ${f.duration}
                             </span>
+                            ${f.badge ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-100 text-site-primary dark:bg-blue-900/50 dark:text-blue-300">${f.badge}</span>` : ''}
                         </div>
                         <div>
                             <h3 class="text-lg font-bold font-heading text-slate-900 dark:text-white flex items-center space-x-2">
@@ -2122,21 +2306,21 @@
                         <div class="space-y-2 text-xs text-slate-600 dark:text-slate-300">
                             <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800">
                                 <strong class="text-slate-800 dark:text-slate-200 block mb-1">📌 What the Fellowship Is:</strong>
-                                <p class="leading-relaxed">${f.what}</p>
+                                ${whatHtml}
                             </div>
 
                             <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800">
                                 <strong class="text-slate-800 dark:text-slate-200 block mb-1">🎓 Eligibility Criteria:</strong>
-                                <p class="leading-relaxed">${f.eligibility}</p>
+                                ${eligibilityHtml}
                             </div>
 
                             <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800">
                                 <strong class="text-slate-800 dark:text-slate-200 block mb-1">⚙️ Selection Process:</strong>
-                                <p class="leading-relaxed">${f.selection}</p>
+                                ${selectionHtml}
                             </div>
 
                             <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800">
-                                <strong class="text-slate-800 dark:text-slate-200 block mb-1">📅 Tentative Timeline:</strong>
+                                <strong class="text-slate-800 dark:text-slate-200 block mb-1">${f.timelineLabel || '📅 Tentative Timeline:'}</strong>
                                 <p class="leading-relaxed text-slate-700 dark:text-slate-300 font-medium">${f.timeline}</p>
                             </div>
                         </div>
@@ -2145,12 +2329,13 @@
                     <div class="pt-3 border-t border-slate-100 dark:border-slate-700">
                         <a href="${f.url}" target="_blank" rel="noopener noreferrer" 
                             class="btn-site-primary w-full py-2.5 px-3 rounded-xl font-bold text-xs shadow-sm flex items-center justify-center space-x-1.5 transition">
-                            <span>Apply on Official Website</span>
+                            <span>${f.ctaLabel || 'Apply on Official Website'}</span>
                             <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
                         </a>
                     </div>
                 </div>
-            `).join('');
+                `;
+            }).join('');
         }
 
                 function renderCareerProfiles(items = careerProfilesData) {
@@ -2545,6 +2730,12 @@ function renderSkills() {
             careerProfilesData.forEach(p => {
                 if (p.title.toLowerCase().includes(query) || p.skills.toLowerCase().includes(query) || p.sectors.toLowerCase().includes(query)) {
                     results.push({ title: p.title, type: "Career Profile", desc: `${p.salary} • ${p.pathway}`, sec: "careers" });
+                }
+            });
+
+            fellowshipsData.forEach(f => {
+                if (f.name.toLowerCase().includes(query) || f.tag.toLowerCase().includes(query) || f.what.toLowerCase().includes(query)) {
+                    results.push({ title: f.name, type: "Fellowship", desc: `${f.duration} • ${f.tag}`, sec: "fellowships" });
                 }
             });
 

@@ -212,7 +212,7 @@
             border-radius: 4px;
         }
 
-        /* Modern Glassmorphic Navigation Menu (Fits full screen, zero horizontal scroll) */
+        /* Modern Glassmorphic Navigation Menu (Clean fit-to-text buttons, responsive wrap) */
         .glass-nav-container {
             background: linear-gradient(135deg, rgba(30, 58, 138, 0.96), rgba(15, 23, 42, 0.96));
             backdrop-filter: blur(12px);
@@ -220,7 +220,6 @@
             border-top: 1px solid rgba(255, 255, 255, 0.12);
             border-bottom: 1px solid rgba(0, 0, 0, 0.2);
             box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.25);
-            overflow: hidden;
         }
 
         .dark .glass-nav-container {
@@ -233,9 +232,10 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 0.35rem;
-            padding: 0.55rem 0.5rem;
-            font-size: 0.76rem;
+            gap: 0.375rem;
+            padding: 0.48rem 0.78rem;
+            font-size: 0.75rem;
+            line-height: 1.25;
             font-weight: 600;
             white-space: nowrap;
             border-radius: 0.75rem;
@@ -247,14 +247,14 @@
             box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.18);
             transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
             cursor: pointer;
-            flex: 1 1 0%;
-            min-width: 0;
+            flex: 0 0 auto;
+            width: fit-content;
             text-align: center;
         }
 
         @media (min-width: 1280px) {
             .nav-glass-btn {
-                padding: 0.6rem 0.75rem;
+                padding: 0.55rem 0.95rem;
                 font-size: 0.8125rem;
                 gap: 0.45rem;
                 border-radius: 0.875rem;
@@ -366,9 +366,9 @@
             </div>
         </div>
 
-        <!-- Modern Glassmorphic Desktop Top Navigation Menu (Full Width, Zero Horizontal Scroll) -->
+        <!-- Modern Glassmorphic Desktop Top Navigation Menu -->
         <nav class="hidden lg:block glass-nav-container text-white w-full">
-            <div class="max-w-7xl mx-auto px-2 sm:px-4 lg:px-6 flex items-center justify-between py-2 gap-1 xl:gap-2">
+            <div class="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 flex flex-wrap items-center justify-center py-2.5 gap-2 xl:gap-3">
                 <button onclick="switchSection('home')" id="nav-home" class="nav-glass-btn active" title="Home">
                     <span>🏠</span>
                     <span>Home</span>
@@ -722,7 +722,7 @@
                                     🤝 I want to explore Fellowships
                                 </h3>
                                 <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 italic">
-                                    Discover 13 premier Indian & global fellowship programs in social impact, education equity, public policy, and leadership.
+                                    Discover 14 premier Indian & global fellowship programs in leadership development, social impact, education equity, and public policy.
                                 </p>
                             </div>
                             <div>
@@ -1781,7 +1781,7 @@
             }
         ];
 
-        // FELLOWSHIPS DATA (13 Programs from Pathfinder Resource Centre)
+        // FELLOWSHIPS DATA (14 Programs from Pathfinder Resource Centre)
         const fellowshipsData = [
             {
                 id: 1,
@@ -1938,6 +1938,35 @@
                 selection: "Application review based on research interest, background, and alignment with AI policy goals.",
                 timeline: "Often runs based on specific research grant cycles; monitor CPRG India's official portals for the exact opening window.",
                 url: "https://cprg.in/"
+            },
+            {
+                id: 14,
+                name: "Sunbird Emerging Leaders’ Fellowship (SELF)",
+                icon: "🕊️",
+                duration: "12 Months (Paid)",
+                badge: "Sunbird Trust",
+                tag: "Leadership Development. Career Readiness.",
+                what: "The Sunbird Emerging Leaders’ Fellowship (SELF) is a 12-month paid fellowship designed for Sunbird Trust-sponsored graduates from North-East India. It supports young graduates in transitioning from education to professional life through practical work experience, structured learning, leadership opportunities, mentorship and career guidance.\n\nThrough the fellowship, young graduates develop professional, interpersonal, digital and leadership capabilities while contributing to educational initiatives and engaging with communities.",
+                eligibility: "Applicants should:",
+                eligibilityItems: [
+                    "Be graduates sponsored by Sunbird Trust.",
+                    "Be from the North-Eastern region of India.",
+                    "Be interested in developing their professional and leadership capabilities.",
+                    "Be willing to work in a school or community-based setting.",
+                    "Demonstrate a willingness to learn, take initiative, work collaboratively and adapt to new environments."
+                ],
+                selection: "The selection process will include five stages:",
+                selectionSteps: [
+                    { title: "Application", desc: "Submission of the completed application form and required details." },
+                    { title: "Screening", desc: "Review of applications against the fellowship's eligibility criteria." },
+                    { title: "Pre-work", desc: "Completion of a pre-assigned task to understand applicants' interests, perspectives and approach to learning." },
+                    { title: "First-Round Interview", desc: "An interaction with the SELF Programme Team to understand applicants' motivation, aspirations and readiness for the fellowship." },
+                    { title: "Final Interview", desc: "An interaction with the Sunbird Senior Leadership Team as part of the final selection process." }
+                ],
+                timelineLabel: "📅 Application Timeline:",
+                timeline: "Applications for the next cohort of the Sunbird Emerging Leaders’ Fellowship will open in February 2027. Further details regarding the application process and deadlines will be announced closer to the date.",
+                url: "https://sunbirdtrust.com",
+                ctaLabel: "Visit Sunbird Trust Website"
             }
         ];
 
@@ -2921,13 +2950,35 @@
         function renderFellowships() {
             const container = document.getElementById('fellowshipsContainer');
             if (!container) return;
-            container.innerHTML = fellowshipsData.map(f => `
-                <div class="bg-white dark:bg-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4 hover:shadow-lg transition w-full flex flex-col justify-between">
+            container.innerHTML = fellowshipsData.map(f => {
+                const whatHtml = f.what.split('\n\n').map((para, idx) =>
+                    `<p class="leading-relaxed${idx > 0 ? ' mt-1.5' : ''}">${para}</p>`
+                ).join('');
+                const eligibilityHtml = `
+                    <p class="leading-relaxed">${f.eligibility}</p>
+                    ${Array.isArray(f.eligibilityItems) && f.eligibilityItems.length ? `
+                        <ul class="list-disc pl-4 mt-1.5 space-y-1">
+                            ${f.eligibilityItems.map(item => `<li class="leading-relaxed">${item}</li>`).join('')}
+                        </ul>
+                    ` : ''}
+                `;
+                const selectionHtml = `
+                    <p class="leading-relaxed">${f.selection}</p>
+                    ${Array.isArray(f.selectionSteps) && f.selectionSteps.length ? `
+                        <ol class="list-decimal pl-4 mt-1.5 space-y-1">
+                            ${f.selectionSteps.map(step => `<li class="leading-relaxed"><strong class="text-slate-700 dark:text-slate-200">${step.title}:</strong> ${step.desc}</li>`).join('')}
+                        </ol>
+                    ` : ''}
+                `;
+
+                return `
+                <div class="bg-white dark:bg-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm border ${f.badge ? 'border-amber-300 dark:border-amber-700/70 ring-1 ring-amber-200/70 dark:ring-amber-800/40' : 'border-slate-200 dark:border-slate-700'} space-y-4 hover:shadow-lg transition w-full flex flex-col justify-between">
                     <div class="space-y-3">
-                        <div class="flex items-center justify-between gap-2">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
                             <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300">
                                 ⏱️ ${f.duration}
                             </span>
+                            ${f.badge ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-100 text-site-primary dark:bg-blue-900/50 dark:text-blue-300">${f.badge}</span>` : ''}
                         </div>
                         <div>
                             <h3 class="text-lg font-bold font-heading text-slate-900 dark:text-white flex items-center space-x-2">
@@ -2940,21 +2991,21 @@
                         <div class="space-y-2 text-xs text-slate-600 dark:text-slate-300">
                             <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800">
                                 <strong class="text-slate-800 dark:text-slate-200 block mb-1">📌 What the Fellowship Is:</strong>
-                                <p class="leading-relaxed">${f.what}</p>
+                                ${whatHtml}
                             </div>
 
                             <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800">
                                 <strong class="text-slate-800 dark:text-slate-200 block mb-1">🎓 Eligibility Criteria:</strong>
-                                <p class="leading-relaxed">${f.eligibility}</p>
+                                ${eligibilityHtml}
                             </div>
 
                             <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800">
                                 <strong class="text-slate-800 dark:text-slate-200 block mb-1">⚙️ Selection Process:</strong>
-                                <p class="leading-relaxed">${f.selection}</p>
+                                ${selectionHtml}
                             </div>
 
                             <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800">
-                                <strong class="text-slate-800 dark:text-slate-200 block mb-1">📅 Tentative Timeline:</strong>
+                                <strong class="text-slate-800 dark:text-slate-200 block mb-1">${f.timelineLabel || '📅 Tentative Timeline:'}</strong>
                                 <p class="leading-relaxed text-slate-700 dark:text-slate-300 font-medium">${f.timeline}</p>
                             </div>
                         </div>
@@ -2963,12 +3014,13 @@
                     <div class="pt-3 border-t border-slate-100 dark:border-slate-700">
                         <a href="${f.url}" target="_blank" rel="noopener noreferrer" 
                             class="btn-site-primary w-full py-2.5 px-3 rounded-xl font-bold text-xs shadow-sm flex items-center justify-center space-x-1.5 transition">
-                            <span>Apply on Official Website</span>
+                            <span>${f.ctaLabel || 'Apply on Official Website'}</span>
                             <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
                         </a>
                     </div>
                 </div>
-            `).join('');
+                `;
+            }).join('');
         }
 
                 function renderCareerProfiles(items = careerProfilesData) {
@@ -3362,6 +3414,12 @@ function renderSkills() {
             careerProfilesData.forEach(p => {
                 if (p.title.toLowerCase().includes(query) || p.skills.toLowerCase().includes(query) || p.sectors.toLowerCase().includes(query)) {
                     results.push({ title: p.title, type: "Career Profile", desc: `${p.salary} • ${p.pathway}`, sec: "careers" });
+                }
+            });
+
+            fellowshipsData.forEach(f => {
+                if (f.name.toLowerCase().includes(query) || f.tag.toLowerCase().includes(query) || f.what.toLowerCase().includes(query)) {
+                    results.push({ title: f.name, type: "Fellowship", desc: `${f.duration} • ${f.tag}`, sec: "fellowships" });
                 }
             });
 
