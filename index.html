@@ -48,13 +48,26 @@
         }
     </script>
     <style>
-        html,
+        html {
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow-x: clip;
+            scrollbar-gutter: stable;
+            font-family: 'Roboto', sans-serif;
+        }
+
         body {
             width: 100%;
             margin: 0;
             padding: 0;
-            overflow-x: hidden;
+            overflow-x: clip;
             font-family: 'Roboto', sans-serif;
+        }
+
+        .section-block,
+        #looking-for {
+            scroll-margin-top: 9.5rem;
         }
 
         body {
@@ -277,9 +290,8 @@
         .nav-glass-btn.nav-glass-active {
             background: #ffffff;
             color: #1e3a8a;
-            font-weight: 700;
+            text-shadow: 0 0 0.45px currentColor;
             border-color: #ffffff;
-            transform: translateY(-1px);
             box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22), 0 0 12px rgba(255, 255, 255, 0.45);
         }
 
@@ -307,7 +319,7 @@
         .nav-glass-advisor.nav-glass-active {
             background: linear-gradient(135deg, #f59e0b, #d97706);
             color: #0f172a;
-            font-weight: 800;
+            text-shadow: 0 0 0.55px currentColor;
             border-color: #fde68a;
             box-shadow: 0 4px 14px rgba(217, 119, 6, 0.4), 0 0 12px rgba(245, 158, 11, 0.5);
         }
@@ -413,7 +425,7 @@
 
         <!-- Mobile Menu Drawer with Modern Glass Cards -->
         <div id="mobileMenu"
-            class="hidden lg:hidden bg-slate-900/95 backdrop-blur-xl text-white px-4 pt-3 pb-5 space-y-2 border-b border-slate-800 text-sm shadow-xl">
+            class="hidden lg:hidden bg-slate-900/95 backdrop-blur-xl text-white px-4 pt-3 pb-5 space-y-2 border-b border-slate-800 text-sm shadow-xl max-h-[calc(100vh-4.25rem)] overflow-y-auto">
             <button onclick="switchSection('home')" id="mobile-nav-home"
                 class="mobile-nav-btn flex items-center space-x-2.5 w-full text-left px-3.5 py-2.5 rounded-xl bg-site-primary font-bold transition">
                 <span>🏠</span><span>Home</span>
@@ -3263,7 +3275,7 @@ function renderSkills() {
             const mobileMenu = document.getElementById('mobileMenu');
             if (mobileMenu) mobileMenu.classList.add('hidden');
 
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            window.scrollTo({ top: 0, behavior: 'instant' });
             sendHeightToParent();
 
             // Push section to browser history so Back/Forward buttons navigate between pages
