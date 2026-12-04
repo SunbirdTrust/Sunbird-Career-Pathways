@@ -2932,19 +2932,21 @@
                 `).join('');
             }
 
+            renderCollegeScholarshipRows(collegesScholarshipsData);
+        }
+
+        function renderCollegeScholarshipRows(items) {
             const tableBody = document.getElementById('collegesTableBody');
-            if (tableBody) {
-                tableBody.innerHTML = collegesScholarshipsData.map(c => `
-                    <tr class="hover:bg-slate-50 dark:hover:bg-slate-700/50">
-                        <td class="p-3.5 font-bold text-slate-900 dark:text-white">${c.college}</td>
-                        <td class="p-3.5 text-slate-600 dark:text-slate-300">${c.streams}</td>
-                        <td class="p-3.5"><span class="px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300 font-semibold text-[11px]">${c.type}</span></td>
-                        <td class="p-3.5 text-slate-600 dark:text-slate-300 text-xs">${c.description}</td>
-                        <td class="p-3.5 font-bold text-slate-900 dark:text-white">${c.amount}</td>
-                        <td class="p-3.5"><a href="${c.website}" target="_blank" rel="noopener noreferrer" class="text-site-primary dark:text-blue-400 hover:underline text-xs">${c.websiteLabel}</a></td>
-                    </tr>
-                `).join('');
-            }
+            if (!tableBody) return;
+            tableBody.innerHTML = items.map(c => `
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-700/50">
+                    <td class="p-3.5 font-bold text-slate-900 dark:text-white">${c.college}</td>
+                    <td class="p-3.5 text-slate-600 dark:text-slate-300">${c.streams}</td>
+                    <td class="p-3.5"><span class="px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300 font-semibold text-[11px]">${c.type}</span></td>
+                    <td class="p-3.5 text-slate-600 dark:text-slate-300">${c.coverage}</td>
+                    <td class="p-3.5 font-semibold text-slate-500 dark:text-slate-400">${c.location}</td>
+                </tr>
+            `).join('');
         }
 
         function renderFellowships() {
@@ -3364,16 +3366,7 @@ function renderSkills() {
                 c.location.toLowerCase().includes(query) ||
                 c.streams.toLowerCase().includes(query)
             );
-            const tableBody = document.getElementById('collegesTableBody');
-            tableBody.innerHTML = filtered.map(c => `
-                <tr class="hover:bg-slate-50 dark:hover:bg-slate-700/50">
-                    <td class="p-3.5 font-bold text-slate-900 dark:text-white">${c.college}</td>
-                    <td class="p-3.5 text-slate-600 dark:text-slate-300">${c.streams}</td>
-                    <td class="p-3.5"><span class="px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300 font-semibold text-[11px]">${c.type}</span></td>
-                    <td class="p-3.5 text-slate-600 dark:text-slate-300">${c.coverage}</td>
-                    <td class="p-3.5 font-semibold text-slate-500 dark:text-slate-400">${c.location}</td>
-                </tr>
-            `).join('');
+            renderCollegeScholarshipRows(filtered);
             sendHeightToParent();
         }
 
