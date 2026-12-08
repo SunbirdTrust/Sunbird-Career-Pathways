@@ -2024,17 +2024,14 @@ function renderExamDetailView(container, examId) {
                         </div>
                         <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Conducted by: <strong>${exam.authority}</strong></p>
                     </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-site-primary dark:bg-blue-950 dark:text-blue-300">
-                            ${exam.frequency || 'Annual'}
-                        </span>
-                        ${exam.website && exam.website !== 'Refer to official recruitment portal' ? `
+                    ${exam.website && exam.website !== 'Refer to official recruitment portal' ? `
+                        <div class="flex flex-wrap gap-2">
                             <a href="${exam.website}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 hover:underline flex items-center space-x-1">
                                 <span>Official Portal</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
                             </a>
-                        ` : ''}
-                    </div>
+                        </div>
+                    ` : ''}
                 </div>
 
                 <!-- Specs Grid -->
@@ -2043,6 +2040,10 @@ function renderExamDetailView(container, examId) {
                         <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800 space-y-1">
                             <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Purpose & Target Programs</span>
                             <p class="text-slate-800 dark:text-slate-200 font-medium">${exam.purpose || 'Official Examination'}</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800 space-y-1">
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Frequency</span>
+                            <p class="text-slate-800 dark:text-slate-200 font-medium">${exam.frequency || 'Annual'}</p>
                         </div>
                         <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800 space-y-1">
                             <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Eligibility Criteria</span>

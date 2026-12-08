@@ -61,10 +61,6 @@
             overflow-x: clip;
             font-family: 'Roboto', sans-serif;
         }
-        .section-block,
-        #looking-for {
-            scroll-margin-top: 9.5rem;
-        }
         h1, h2, h3, h4, .font-heading {
             font-family: 'Montserrat', sans-serif;
         }
@@ -221,7 +217,7 @@
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 min-h-screen flex flex-col w-full antialiased">
 
     <!-- TOP HEADER / BRANDING BAR (Google Sites Style) -->
-    <header class="sticky top-0 z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-slate-200 dark:border-slate-800 shadow-sm w-full transition-colors">
+    <header class="relative z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-slate-200 dark:border-slate-800 shadow-sm w-full transition-colors">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 sm:h-20">
                 <!-- Site Identity with Logo -->
@@ -305,7 +301,7 @@
 
         <!-- Mobile Menu Drawer with Modern Glass Cards -->
         <div id="mobileMenu"
-            class="hidden lg:hidden bg-slate-900/95 backdrop-blur-xl text-white px-4 pt-3 pb-5 space-y-2 border-b border-slate-800 text-sm shadow-xl max-h-[calc(100vh-4.25rem)] overflow-y-auto">
+            class="hidden lg:hidden bg-slate-900/95 backdrop-blur-xl text-white px-4 pt-3 pb-5 space-y-2 border-b border-slate-800 text-sm shadow-xl">
             <button onclick="switchSection('home')" id="mobile-nav-home"
                 class="mobile-nav-btn flex items-center space-x-2.5 w-full text-left px-3.5 py-2.5 rounded-xl bg-site-primary font-bold transition">
                 <span>🏠</span><span>Home</span>
@@ -2107,14 +2103,12 @@
             container.innerHTML = items.map(item => `
                 <div class="bg-white dark:bg-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-3.5 hover:shadow-lg transition w-full flex flex-col justify-between">
                     <div>
-                        <div class="flex justify-between items-start">
-                            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-300">${item.category}</span>
-                            <span class="text-[11px] text-slate-400 font-medium">${item.frequency}</span>
-                        </div>
+                        <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-300">${item.category}</span>
                         <h3 class="text-lg font-bold font-heading text-slate-900 dark:text-white mt-2">${item.name}</h3>
                         <p class="text-[11px] text-slate-500 dark:text-slate-400 font-semibold mb-2">Authority: ${item.authority}</p>
                         <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">${item.purpose}</p>
                         <div class="space-y-1.5 text-xs text-slate-700 dark:text-slate-300 pt-2.5 border-t dark:border-slate-700">
+                            <p><strong>Frequency:</strong> ${item.frequency}</p>
                             <p><strong>Eligibility:</strong> ${item.eligibility}</p>
                             <p><strong>Timeline:</strong> ${item.timeline}</p>
                             <p class="text-amber-700 dark:text-amber-400"><strong>Prep Tip:</strong> ${item.tip}</p>
@@ -2588,7 +2582,7 @@ function renderSkills() {
             const mobileMenu = document.getElementById('mobileMenu');
             if (mobileMenu) mobileMenu.classList.add('hidden');
 
-            window.scrollTo({ top: 0, behavior: 'instant' });
+            window.scrollTo({ top: 0, behavior: 'smooth' });
             sendHeightToParent();
 
             // Push section to browser history so Back/Forward buttons navigate between pages
@@ -4795,17 +4789,14 @@ function renderExamDetailView(container, examId) {
                         </div>
                         <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Conducted by: <strong>${exam.authority}</strong></p>
                     </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-site-primary dark:bg-blue-950 dark:text-blue-300">
-                            ${exam.frequency || 'Annual'}
-                        </span>
-                        ${exam.website && exam.website !== 'Refer to official recruitment portal' ? `
+                    ${exam.website && exam.website !== 'Refer to official recruitment portal' ? `
+                        <div class="flex flex-wrap gap-2">
                             <a href="${exam.website}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 hover:underline flex items-center space-x-1">
                                 <span>Official Portal</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
                             </a>
-                        ` : ''}
-                    </div>
+                        </div>
+                    ` : ''}
                 </div>
 
                 <!-- Specs Grid -->
@@ -4814,6 +4805,10 @@ function renderExamDetailView(container, examId) {
                         <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800 space-y-1">
                             <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Purpose & Target Programs</span>
                             <p class="text-slate-800 dark:text-slate-200 font-medium">${exam.purpose || 'Official Examination'}</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800 space-y-1">
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Frequency</span>
+                            <p class="text-slate-800 dark:text-slate-200 font-medium">${exam.frequency || 'Annual'}</p>
                         </div>
                         <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800 space-y-1">
                             <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Eligibility Criteria</span>
