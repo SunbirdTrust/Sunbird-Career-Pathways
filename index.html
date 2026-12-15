@@ -318,6 +318,7 @@
             border-color: #fde68a;
             box-shadow: 0 4px 14px rgba(217, 119, 6, 0.4), 0 0 12px rgba(245, 158, 11, 0.5);
         }
+
         /* Home Page Notice Marquee */
         .notice-marquee-viewport {
             position: relative;
@@ -352,6 +353,7 @@
             0% {
                 transform: translateX(0);
             }
+
             100% {
                 transform: translateX(-50%);
             }
@@ -362,16 +364,19 @@
                 mask-image: none;
                 -webkit-mask-image: none;
             }
+
             .notice-marquee-track {
                 animation: none;
                 width: 100%;
                 flex-wrap: wrap;
             }
+
             .notice-marquee-group {
                 flex-wrap: wrap;
                 gap: 0.75rem 1.5rem;
                 padding-right: 0;
             }
+
             .notice-marquee-group[aria-hidden="true"] {
                 display: none;
             }
@@ -433,7 +438,8 @@
 
         <!-- Modern Glassmorphic Desktop Top Navigation Menu -->
         <nav class="hidden lg:block glass-nav-container text-white w-full">
-            <div class="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 flex flex-wrap items-center justify-center py-2.5 gap-2 xl:gap-3">
+            <div
+                class="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 flex flex-wrap items-center justify-center py-2.5 gap-2 xl:gap-3">
                 <button onclick="switchSection('home')" id="nav-home" class="nav-glass-btn active" title="Home">
                     <span>🏠</span>
                     <span>Home</span>
@@ -473,6 +479,11 @@
                     <span>🛠️</span>
                     <span>Skill Development Training</span>
                 </button>
+                <button onclick="switchSection('suggest')" id="nav-suggest" class="nav-glass-btn"
+                    title="Suggestions & Feedback">
+                    <span>💬</span>
+                    <span>Suggestion / Feedback</span>
+                </button>
             </div>
         </nav>
 
@@ -510,6 +521,10 @@
             <button onclick="switchSection('skills')" id="mobile-nav-skills"
                 class="mobile-nav-btn flex items-center space-x-2.5 w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300 transition">
                 <span>🛠️</span><span>Skill Development Training</span>
+            </button>
+            <button onclick="switchSection('suggest')" id="mobile-nav-suggest"
+                class="mobile-nav-btn flex items-center space-x-2.5 w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300 transition">
+                <span>💬</span><span>Suggest Info / Feedback</span>
             </button>
         </div>
     </header>
@@ -587,7 +602,8 @@
                 class="banner-section-a py-4 px-4 sm:px-6 lg:px-8 text-center font-medium text-xs sm:text-sm md:text-base shadow-inner">
                 <div class="max-w-4xl mx-auto flex items-center justify-center space-x-2.5">
                     <i class="fa-solid fa-bullhorn text-amber-200 shrink-0"></i>
-                    <span>This resource centre is designed to help Sunbird Trust students explore education pathways, careers,
+                    <span>This resource centre is designed to help Sunbird Trust students explore education pathways,
+                        careers,
                         courses, entrance examinations, scholarships and useful skills.</span>
                 </div>
             </div>
@@ -612,7 +628,9 @@
                         </div>
                     </div>
                     <div class="flex items-center space-x-2 shrink-0">
-                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-slate-100 dark:bg-slate-700 text-blue-900 dark:text-blue-200 border border-slate-200 dark:border-slate-600 shadow-xs">Higher Secondary</span>
+                        <span
+                            class="px-3 py-1 rounded-full text-xs font-bold bg-slate-100 dark:bg-slate-700 text-blue-900 dark:text-blue-200 border border-slate-200 dark:border-slate-600 shadow-xs">Higher
+                            Secondary</span>
                         <span
                             class="px-3 py-1 rounded-full text-xs font-bold bg-slate-100 dark:bg-slate-700 text-amber-700 dark:text-amber-300 border border-slate-200 dark:border-slate-600 shadow-xs">Undergraduate</span>
                     </div>
@@ -791,8 +809,7 @@
                     <div
                         class="portal-card bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200 dark:border-slate-700 flex flex-col transition duration-300">
                         <div class="card-img-container relative">
-                            <img src="fellowships-thumb.jpg"
-                                alt="Sunbird Trust Fellows & Leadership"
+                            <img src="fellowships-thumb.jpg" alt="Sunbird Trust Fellows & Leadership"
                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&auto=format&fit=crop&q=80';">
                             <span
                                 class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-600 text-white shadow">Leadership
@@ -804,7 +821,8 @@
                                     🤝 I want to explore Fellowships
                                 </h3>
                                 <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 italic">
-                                    Discover 14 premier Indian & global fellowship programs in leadership development, social impact, education equity, and public policy.
+                                    Discover 14 premier Indian & global fellowship programs in leadership development,
+                                    social impact, education equity, and public policy.
                                 </p>
                             </div>
                             <div>
@@ -923,11 +941,13 @@
                                 <h3 class="text-lg font-bold font-heading text-slate-900 dark:text-white">
                                     🛠️ Skill Development Training
                                 </h3>
-                                <p class="text-xs font-bold text-emerald-700 dark:text-emerald-400 uppercase tracking-wider">
+                                <p
+                                    class="text-xs font-bold text-emerald-700 dark:text-emerald-400 uppercase tracking-wider">
                                     14 Verified Programmes • Placement Support
                                 </p>
                                 <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 italic">
-                                    Free & paid vocational, coding, healthcare, hospitality, aviation, and trade training with NSDC & DGT certifications.
+                                    Free & paid vocational, coding, healthcare, hospitality, aviation, and trade
+                                    training with NSDC & DGT certifications.
                                 </p>
                             </div>
                             <div>
@@ -962,6 +982,30 @@
                         class="px-8 py-3.5 rounded-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm shadow-lg transition duration-200 shrink-0 flex items-center space-x-2">
                         <span>Launch Smart Advisor</span>
                         <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- 11. VISITOR SUGGESTIONS & FEEDBACK CALLOUT -->
+                <div
+                    class="bg-white/95 dark:bg-slate-800/95 backdrop-blur rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700 shadow-md mt-6 flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div class="space-y-2 text-center md:text-left">
+                        <span
+                            class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 text-site-primary dark:text-blue-300 border border-blue-200 dark:border-blue-800 font-extrabold text-xs uppercase tracking-wider">
+                            <span>💬</span>
+                            <span>Community Contributions</span>
+                        </span>
+                        <h3 class="text-lg sm:text-xl font-extrabold font-heading text-slate-900 dark:text-white">
+                            Know a scholarship, training centre, or have feedback?
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 max-w-2xl">
+                            Visitors, educators, and students can suggest new opportunities, report outdated links, or
+                            share ideas to help improve Pathfinder.
+                        </p>
+                    </div>
+                    <button type="button" onclick="switchSection('suggest')"
+                        class="btn-site-primary px-7 py-3 rounded-full font-bold text-xs sm:text-sm shadow-md transition duration-200 shrink-0 flex items-center space-x-2">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span>Suggest Info / Feedback</span>
                     </button>
                 </div>
 
@@ -1121,7 +1165,8 @@
                             class="w-10 h-10 rounded-xl bg-site-primary text-white flex items-center justify-center font-bold text-base shadow-sm">
                             11–12</div>
                         <div>
-                            <h3 class="text-lg font-bold font-heading text-slate-900 dark:text-white">Stream Selection in Higher Secondary</h3>
+                            <h3 class="text-lg font-bold font-heading text-slate-900 dark:text-white">Stream Selection
+                                in Higher Secondary</h3>
                             <span class="text-xs text-slate-500 dark:text-slate-400">Make choices based on your genuine
                                 strengths and interests</span>
                         </div>
@@ -1240,7 +1285,9 @@
                     <button onclick="filterCareerProfiles('biz')"
                         class="career-filter-btn px-3 py-1.5 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Business
                         & Finance</button>
-                    <button onclick="filterCareerProfiles('arts')" class="career-filter-btn px-3 py-1.5 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Education & Humanities</button>
+                    <button onclick="filterCareerProfiles('arts')"
+                        class="career-filter-btn px-3 py-1.5 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Education
+                        & Humanities</button>
                 </div>
             </div>
 
@@ -1562,14 +1609,20 @@
         <!-- 9. FELLOWSHIPS SECTION -->
         <section id="section-fellowships"
             class="section-block hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8 w-full">
-            <div class="border-b border-slate-200 dark:border-slate-800 pb-4 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+            <div
+                class="border-b border-slate-200 dark:border-slate-800 pb-4 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
                 <div>
-                    <span class="text-xs font-bold uppercase tracking-wider text-site-primary dark:text-blue-400">Post-Graduate & Youth Leadership</span>
-                    <h2 class="text-2xl sm:text-3xl font-extrabold font-heading text-slate-900 dark:text-white">🤝 National & Global Fellowships</h2>
-                    <p class="text-slate-600 dark:text-slate-400 text-xs sm:text-sm mt-1">Premier paid fellowships in public policy, education equity, rural development, social entrepreneurship, and leadership.</p>
+                    <span
+                        class="text-xs font-bold uppercase tracking-wider text-site-primary dark:text-blue-400">Post-Graduate
+                        & Youth Leadership</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold font-heading text-slate-900 dark:text-white">🤝
+                        National & Global Fellowships</h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-xs sm:text-sm mt-1">Premier paid fellowships in
+                        public policy, education equity, rural development, social entrepreneurship, and leadership.</p>
                 </div>
                 <div class="flex items-center space-x-3">
-                    <button onclick="switchSection('home')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 transition flex items-center space-x-1.5">
+                    <button onclick="switchSection('home')"
+                        class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 transition flex items-center space-x-1.5">
                         <span>← Back to Home</span>
                     </button>
                 </div>
@@ -1586,22 +1639,31 @@
         <!-- ======================================================== -->
         <section id="section-skills"
             class="section-block hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6 w-full">
-            <div class="border-b border-slate-200 dark:border-slate-800 pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+            <div
+                class="border-b border-slate-200 dark:border-slate-800 pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
                 <div>
-                    <span class="text-xs font-bold uppercase tracking-wider text-site-primary dark:text-blue-400">Career-Ready Training Directory</span>
-                    <h2 class="text-2xl sm:text-3xl font-extrabold font-heading text-slate-900 dark:text-white">🛠️ Skill Development Training</h2>
-                    <p class="text-slate-600 dark:text-slate-400 text-xs sm:text-sm mt-1">Hands-on vocational, technical, residential, and job-linked training programmes with verified certifications and placement support.</p>
+                    <span
+                        class="text-xs font-bold uppercase tracking-wider text-site-primary dark:text-blue-400">Career-Ready
+                        Training Directory</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold font-heading text-slate-900 dark:text-white">🛠️
+                        Skill Development Training</h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-xs sm:text-sm mt-1">Hands-on vocational,
+                        technical, residential, and job-linked training programmes with verified certifications and
+                        placement support.</p>
                 </div>
-                <button onclick="switchSection('home')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 transition flex items-center space-x-1.5 shrink-0">
+                <button onclick="switchSection('home')"
+                    class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 transition flex items-center space-x-1.5 shrink-0">
                     <span>← Back to Home</span>
                 </button>
             </div>
 
             <!-- Youth-Focused Spotlight Banner -->
-            <div class="bg-gradient-to-br from-site-primary via-blue-900 to-indigo-950 rounded-3xl p-6 sm:p-8 text-white shadow-xl border border-blue-800/40 relative overflow-hidden">
+            <div
+                class="bg-gradient-to-br from-site-primary via-blue-900 to-indigo-950 rounded-3xl p-6 sm:p-8 text-white shadow-xl border border-blue-800/40 relative overflow-hidden">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center relative z-10">
                     <div class="lg:col-span-7 space-y-3">
-                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-[11px] uppercase tracking-wider shadow-xs">
+                        <span
+                            class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-[11px] uppercase tracking-wider shadow-xs">
                             <span>🚀</span>
                             <span>Skills That Lead Directly To Jobs</span>
                         </span>
@@ -1609,75 +1671,98 @@
                             Build Practical Skills. Launch Your Career Faster.
                         </h3>
                         <p class="text-xs sm:text-sm text-blue-100 leading-relaxed max-w-2xl">
-                            Explore 14 verified residential, campus, and online training programmes across Coding, Healthcare, Hospitality, Automotive, Aviation, Finance, Music, and Skilled Trades — including 10 free programmes with residential support and 100% placement assistance.
+                            Explore 14 verified residential, campus, and online training programmes across Coding,
+                            Healthcare, Hospitality, Automotive, Aviation, Finance, Music, and Skilled Trades —
+                            including 10 free programmes with residential support and 100% placement assistance.
                         </p>
                     </div>
                     <div class="lg:col-span-5 grid grid-cols-2 gap-3">
                         <div class="rounded-2xl bg-white/10 backdrop-blur border border-white/15 p-3.5 sm:p-4">
-                            <span class="text-2xl sm:text-3xl font-extrabold font-heading text-amber-300 block leading-none">14</span>
-                            <span class="text-[11px] sm:text-xs font-semibold text-blue-100 mt-1 block">Verified Programmes</span>
+                            <span
+                                class="text-2xl sm:text-3xl font-extrabold font-heading text-amber-300 block leading-none">14</span>
+                            <span class="text-[11px] sm:text-xs font-semibold text-blue-100 mt-1 block">Verified
+                                Programmes</span>
                         </div>
                         <div class="rounded-2xl bg-white/10 backdrop-blur border border-white/15 p-3.5 sm:p-4">
-                            <span class="text-2xl sm:text-3xl font-extrabold font-heading text-emerald-300 block leading-none">10</span>
-                            <span class="text-[11px] sm:text-xs font-semibold text-blue-100 mt-1 block">Free Training Options</span>
+                            <span
+                                class="text-2xl sm:text-3xl font-extrabold font-heading text-emerald-300 block leading-none">10</span>
+                            <span class="text-[11px] sm:text-xs font-semibold text-blue-100 mt-1 block">Free Training
+                                Options</span>
                         </div>
                         <div class="rounded-2xl bg-white/10 backdrop-blur border border-white/15 p-3.5 sm:p-4">
-                            <span class="text-2xl sm:text-3xl font-extrabold font-heading text-white block leading-none">100%</span>
-                            <span class="text-[11px] sm:text-xs font-semibold text-blue-100 mt-1 block">Placement Support</span>
+                            <span
+                                class="text-2xl sm:text-3xl font-extrabold font-heading text-white block leading-none">100%</span>
+                            <span class="text-[11px] sm:text-xs font-semibold text-blue-100 mt-1 block">Placement
+                                Support</span>
                         </div>
                         <div class="rounded-2xl bg-white/10 backdrop-blur border border-white/15 p-3.5 sm:p-4">
-                            <span class="text-2xl sm:text-3xl font-extrabold font-heading text-sky-300 block leading-none">8+</span>
-                            <span class="text-[11px] sm:text-xs font-semibold text-blue-100 mt-1 block">High-Demand Sectors</span>
+                            <span
+                                class="text-2xl sm:text-3xl font-extrabold font-heading text-sky-300 block leading-none">8+</span>
+                            <span class="text-[11px] sm:text-xs font-semibold text-blue-100 mt-1 block">High-Demand
+                                Sectors</span>
                         </div>
                     </div>
                 </div>
             </div>
 
             <!-- Interactive Search & Quick Filter Toolbar -->
-            <div class="bg-white dark:bg-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4">
+            <div
+                class="bg-white dark:bg-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4">
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
                     <div class="relative flex-1">
                         <input type="text" id="skillTrainingSearch" oninput="renderSkillTrainingPrograms()"
                             placeholder="Search by course, institution, city, eligibility, or NSDC/DGT (e.g. Coding, Bangalore, 10th pass)..."
                             class="w-full pl-10 pr-4 py-2.5 text-xs sm:text-sm bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-site-primary dark:focus:ring-blue-500">
-                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3 text-slate-400 text-xs sm:text-sm"></i>
+                        <i
+                            class="fa-solid fa-magnifying-glass absolute left-3.5 top-3 text-slate-400 text-xs sm:text-sm"></i>
                     </div>
                     <div class="flex items-center justify-between md:justify-end gap-2 shrink-0">
-                        <span id="skillTrainingCount" class="text-xs font-bold px-3 py-1.5 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-site-primary dark:text-blue-300 border border-blue-100 dark:border-blue-900/60">
+                        <span id="skillTrainingCount"
+                            class="text-xs font-bold px-3 py-1.5 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-site-primary dark:text-blue-300 border border-blue-100 dark:border-blue-900/60">
                             Showing 14 of 14 programmes
                         </span>
-                        <button type="button" id="skillResetBtn" onclick="resetSkillFilters()" class="hidden px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700 dark:hover:bg-slate-600 text-slate-700 dark:text-slate-200 transition">
+                        <button type="button" id="skillResetBtn" onclick="resetSkillFilters()"
+                            class="hidden px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700 dark:hover:bg-slate-600 text-slate-700 dark:text-slate-200 transition">
                             Reset
                         </button>
                     </div>
                 </div>
 
                 <div class="flex flex-wrap gap-2" aria-label="Skill training category filters">
-                    <button type="button" data-filter="all" onclick="setSkillFilter('all', this)" class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-site-primary text-white shadow-xs transition">
+                    <button type="button" data-filter="all" onclick="setSkillFilter('all', this)"
+                        class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-site-primary text-white shadow-xs transition">
                         All (14)
                     </button>
-                    <button type="button" data-filter="free" onclick="setSkillFilter('free', this)" class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
+                    <button type="button" data-filter="free" onclick="setSkillFilter('free', this)"
+                        class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
                         🆓 Free Training (10)
                     </button>
-                    <button type="button" data-filter="paid" onclick="setSkillFilter('paid', this)" class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
+                    <button type="button" data-filter="paid" onclick="setSkillFilter('paid', this)"
+                        class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
                         💳 Paid (4)
                     </button>
-                    <button type="button" data-filter="tech" onclick="setSkillFilter('tech', this)" class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
+                    <button type="button" data-filter="tech" onclick="setSkillFilter('tech', this)"
+                        class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
                         💻 Tech, Coding & Business
                     </button>
-                    <button type="button" data-filter="trades" onclick="setSkillFilter('trades', this)" class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
+                    <button type="button" data-filter="trades" onclick="setSkillFilter('trades', this)"
+                        class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
                         ⚙️ Trades, Auto & Design
                     </button>
-                    <button type="button" data-filter="service" onclick="setSkillFilter('service', this)" class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
+                    <button type="button" data-filter="service" onclick="setSkillFilter('service', this)"
+                        class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
                         🤝 Hospitality, Care, Music & Aviation
                     </button>
-                    <button type="button" data-filter="female" onclick="setSkillFilter('female', this)" class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
+                    <button type="button" data-filter="female" onclick="setSkillFilter('female', this)"
+                        class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
                         👩 Female-Only (5)
                     </button>
-                    <button type="button" data-filter="male" onclick="setSkillFilter('male', this)" class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
+                    <button type="button" data-filter="male" onclick="setSkillFilter('male', this)"
+                        class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
                         👨 Male-Only (3)
                     </button>
-                    <button type="button" data-filter="travel" onclick="setSkillFilter('travel', this)" class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
+                    <button type="button" data-filter="travel" onclick="setSkillFilter('travel', this)"
+                        class="skill-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700/70 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
                         🚆 Travel Support (2)
                     </button>
                 </div>
@@ -1689,11 +1774,349 @@
             </div>
 
             <!-- Helpful Guidance Callout -->
-            <div class="bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 rounded-2xl p-4 sm:p-5 flex items-start gap-3 text-xs sm:text-sm text-amber-950 dark:text-amber-200">
+            <div
+                class="bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 rounded-2xl p-4 sm:p-5 flex items-start gap-3 text-xs sm:text-sm text-amber-950 dark:text-amber-200">
                 <span class="text-xl shrink-0">💡</span>
                 <p class="leading-relaxed">
-                    <strong>Before You Apply:</strong> Click any training thumbnail to review complete course details, eligibility criteria (education, age, and gender focus), certification, placement support, batch timelines, residential/travel coverage, and fee notes.
+                    <strong>Before You Apply:</strong> Click any training thumbnail to review complete course details,
+                    eligibility criteria (education, age, and gender focus), certification, placement support, batch
+                    timelines, residential/travel coverage, and fee notes.
                 </p>
+            </div>
+        </section>
+
+        <!-- ======================================================== -->
+        <!-- SECTION 10: SUGGESTIONS & VISITOR FEEDBACK               -->
+        <!-- ======================================================== -->
+        <section id="section-suggest"
+            class="section-block hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6 w-full">
+            <div
+                class="border-b border-slate-200 dark:border-slate-800 pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-site-primary dark:text-blue-400">Input
+                        & Updates</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold font-heading text-slate-900 dark:text-white">💬
+                        Suggestions & Feedback</h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-xs sm:text-sm mt-1">
+                        Help keep Pathfinder accurate and growing — suggest new scholarships, exams, skill programmes,
+                        colleges, corrections, or general feedback.
+                    </p>
+                </div>
+                <button type="button" onclick="switchSection('home')"
+                    class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 transition flex items-center space-x-1.5 shrink-0">
+                    <span>← Back to Home</span>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                <!-- Left Column: Suggestion & Feedback Form -->
+                <div
+                    class="lg:col-span-8 bg-white dark:bg-slate-800 rounded-3xl p-5 sm:p-8 shadow-md border border-slate-200 dark:border-slate-700 space-y-5">
+                    <!-- Shown automatically only when SUGGESTION_SHEET_SCRIPT_URL is still empty -->
+                    <div id="suggestionSetupNotice"
+                        class="hidden rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/70 p-4 text-xs text-amber-900 dark:text-amber-200 flex items-start gap-3">
+                        <i
+                            class="fa-solid fa-circle-info text-amber-600 dark:text-amber-400 text-base mt-0.5 shrink-0"></i>
+                        <div class="space-y-1">
+                            <p class="font-bold">Google Sheet Endpoint Not Connected Yet (Admin Setup)</p>
+                            <p class="leading-relaxed">
+                                Follow <code
+                                    class="px-1.5 py-0.5 rounded bg-amber-100 dark:bg-amber-900/60 font-mono">SUGGESTIONS_SHEET_SETUP.md</code>
+                                to deploy the Apps Script Web App on your Google Sheet and paste its URL into <code
+                                    class="px-1.5 py-0.5 rounded bg-amber-100 dark:bg-amber-900/60 font-mono">SUGGESTION_SHEET_SCRIPT_URL</code>.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Success Confirmation State -->
+                    <div id="suggestionSuccessBox"
+                        class="hidden rounded-2xl bg-emerald-50 dark:bg-emerald-950/35 border border-emerald-200 dark:border-emerald-800/60 p-6 sm:p-8 text-center space-y-4"
+                        role="status" aria-live="polite">
+                        <div
+                            class="w-14 h-14 mx-auto rounded-2xl bg-emerald-600 text-white flex items-center justify-center text-2xl shadow-md">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <div class="space-y-1.5">
+                            <h3
+                                class="text-lg sm:text-xl font-extrabold font-heading text-emerald-900 dark:text-emerald-200">
+                                Thank You! Your Submission Was Recorded
+                            </h3>
+                            <p id="suggestionSuccessMeta"
+                                class="text-xs sm:text-sm text-emerald-800 dark:text-emerald-300 max-w-lg mx-auto leading-relaxed">
+                                Your suggestion has been saved to our review sheet. The Sunbird Trust team will verify
+                                the details before publishing updates to Pathfinder.
+                            </p>
+                        </div>
+                        <div class="pt-2 flex flex-wrap justify-center gap-3">
+                            <button type="button" onclick="resetSuggestionForm()"
+                                class="btn-site-primary px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm shadow-sm">
+                                Submit Another Suggestion
+                            </button>
+                            <button type="button" onclick="switchSection('home')"
+                                class="px-5 py-2.5 rounded-xl font-semibold text-xs sm:text-sm bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition">
+                                Return to Home
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Main Interactive Form -->
+                    <form id="suggestionForm" onsubmit="handleSuggestionSubmit(event)" class="space-y-5" novalidate>
+                        <!-- Submission Type Selector -->
+                        <div class="space-y-2">
+                            <label
+                                class="block text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300">
+                                What would you like to share? <span class="text-rose-500">*</span>
+                            </label>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" role="radiogroup"
+                                aria-label="Submission type">
+                                <button type="button" data-suggest-type="Suggest Addition"
+                                    onclick="setSuggestionType('Suggest Addition', this)"
+                                    class="suggest-type-btn px-3.5 py-3 rounded-2xl text-left border-2 border-site-primary bg-blue-50/80 dark:bg-blue-950/50 dark:border-blue-500 text-site-primary dark:text-blue-200 transition">
+                                    <span class="font-bold text-xs sm:text-sm block">✨ Suggest Addition</span>
+                                    <span class="text-[11px] text-slate-600 dark:text-slate-300 block mt-0.5">New
+                                        scholarship, exam, course, or training</span>
+                                </button>
+                                <button type="button" data-suggest-type="Update / Correction"
+                                    onclick="setSuggestionType('Update / Correction', this)"
+                                    class="suggest-type-btn px-3.5 py-3 rounded-2xl text-left border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/60 text-slate-700 dark:text-slate-200 hover:border-slate-300 dark:hover:border-slate-600 transition">
+                                    <span class="font-bold text-xs sm:text-sm block">🛠️ Update / Correction</span>
+                                    <span class="text-[11px] text-slate-500 dark:text-slate-400 block mt-0.5">Fix dates,
+                                        eligibility, or broken link</span>
+                                </button>
+                                <button type="button" data-suggest-type="General Feedback"
+                                    onclick="setSuggestionType('General Feedback', this)"
+                                    class="suggest-type-btn px-3.5 py-3 rounded-2xl text-left border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/60 text-slate-700 dark:text-slate-200 hover:border-slate-300 dark:hover:border-slate-600 transition">
+                                    <span class="font-bold text-xs sm:text-sm block">💬 General Feedback</span>
+                                    <span class="text-[11px] text-slate-500 dark:text-slate-400 block mt-0.5">Portal
+                                        ideas, usability, or comments</span>
+                                </button>
+                            </div>
+                            <input type="hidden" id="suggestType" value="Suggest Addition">
+                        </div>
+
+                        <!-- Related Section & Topic Title -->
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+                            <div class="md:col-span-5 space-y-1.5">
+                                <label for="suggestSection"
+                                    class="block text-xs font-bold text-slate-700 dark:text-slate-300">
+                                    Related Portal Section
+                                </label>
+                                <select id="suggestSection"
+                                    class="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-site-primary dark:focus:ring-blue-500">
+                                    <option value="General / Entire Portal">General / Entire Portal</option>
+                                    <option value="Scholarship Centre">Scholarship Centre</option>
+                                    <option value="Skill Development Training">Skill Development Training</option>
+                                    <option value="National & Global Fellowships">National &amp; Global Fellowships
+                                    </option>
+                                    <option value="Entrance & Government Exams">Entrance &amp; Government Exams</option>
+                                    <option value="Career Explorer">Career Explorer</option>
+                                    <option value="University Guide">University Guide</option>
+                                    <option value="Professional Courses">Professional Courses</option>
+                                    <option value="Smart Pathway Finder / Roadmap">Smart Pathway Finder / Roadmap
+                                    </option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div class="md:col-span-7 space-y-1.5">
+                                <label for="suggestTopic"
+                                    class="block text-xs font-bold text-slate-700 dark:text-slate-300">
+                                    <span id="suggestTopicLabelText">Opportunity / Topic Title</span> <span
+                                        class="text-rose-500">*</span>
+                                </label>
+                                <input type="text" id="suggestTopic" maxlength="160" required
+                                    placeholder="e.g., NEC Merit Scholarship or Free Tally Course in Imphal"
+                                    class="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-site-primary dark:focus:ring-blue-500">
+                            </div>
+                        </div>
+
+                        <!-- Reference Link -->
+                        <div class="space-y-1.5">
+                            <label for="suggestUrl" class="block text-xs font-bold text-slate-700 dark:text-slate-300">
+                                Official Website or Reference Link <span class="text-slate-400 font-normal">(Optional,
+                                    helpful for verification)</span>
+                            </label>
+                            <div class="relative">
+                                <input type="url" id="suggestUrl" maxlength="500"
+                                    placeholder="https://example.org/official-notification"
+                                    class="w-full pl-9 pr-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-site-primary dark:focus:ring-blue-500">
+                                <i class="fa-solid fa-link absolute left-3 top-3 text-slate-400 text-xs"></i>
+                            </div>
+                        </div>
+
+                        <!-- Details / Feedback -->
+                        <div class="space-y-1.5">
+                            <div class="flex items-center justify-between">
+                                <label for="suggestDetails"
+                                    class="block text-xs font-bold text-slate-700 dark:text-slate-300">
+                                    <span id="suggestDetailsLabelText">Information Details</span> <span
+                                        class="text-rose-500">*</span>
+                                </label>
+                                <span id="suggestCharCount" class="text-[11px] font-medium text-slate-400">0 /
+                                    2000</span>
+                            </div>
+                            <textarea id="suggestDetails" rows="5" maxlength="2000" required
+                                oninput="updateSuggestionCharCount()"
+                                placeholder="Include key details such as eligibility, location, deadlines, fees/stipend, what needs correction, or your feedback..."
+                                class="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-site-primary dark:focus:ring-blue-500 leading-relaxed"></textarea>
+                        </div>
+
+                        <!-- Optional Visitor Info -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-1">
+                            <div class="space-y-1.5">
+                                <label for="suggestRole"
+                                    class="block text-xs font-bold text-slate-700 dark:text-slate-300">
+                                    Who are you?
+                                </label>
+                                <select id="suggestRole"
+                                    class="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-site-primary dark:focus:ring-blue-500">
+                                    <option value="Student">Student</option>
+                                    <option value="Parent / Guardian">Parent / Guardian</option>
+                                    <option value="Teacher / Counsellor">Teacher / Counsellor</option>
+                                    <option value="Institution / Partner">Institution / Partner</option>
+                                    <option value="Alumni / Volunteer">Alumni / Volunteer</option>
+                                    <option value="Other Visitor">Other Visitor</option>
+                                </select>
+                            </div>
+                            <div class="space-y-1.5">
+                                <label for="suggestName"
+                                    class="block text-xs font-bold text-slate-700 dark:text-slate-300">
+                                    Your Name <span class="text-slate-400 font-normal">(Optional)</span>
+                                </label>
+                                <input type="text" id="suggestName" maxlength="100" placeholder="e.g., Ananya Sharma"
+                                    class="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-site-primary dark:focus:ring-blue-500">
+                            </div>
+                            <div class="space-y-1.5">
+                                <label for="suggestContact"
+                                    class="block text-xs font-bold text-slate-700 dark:text-slate-300">
+                                    Email or Phone <span class="text-slate-400 font-normal">(Optional)</span>
+                                </label>
+                                <input type="text" id="suggestContact" maxlength="120"
+                                    placeholder="If you'd like a reply"
+                                    class="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-site-primary dark:focus:ring-blue-500">
+                            </div>
+                        </div>
+
+                        <!-- Anti-spam honeypot (kept offscreen so legitimate users and autofill avoid it) -->
+                        <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;"
+                            aria-hidden="true">
+                            <label for="suggestHpField">Leave this field empty</label>
+                            <input type="text" id="suggestHpField" name="sunbird_hp_token" tabindex="-1"
+                                autocomplete="off">
+                        </div>
+
+                        <!-- Validation / Error Alert -->
+                        <div id="suggestionErrorBox"
+                            class="hidden rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800/70 p-4 text-xs text-rose-800 dark:text-rose-200 space-y-2.5"
+                            role="alert" aria-live="polite">
+                            <div class="flex items-start gap-2.5">
+                                <i
+                                    class="fa-solid fa-triangle-exclamation text-rose-600 dark:text-rose-400 mt-0.5 shrink-0"></i>
+                                <p id="suggestionErrorText" class="leading-relaxed font-medium"></p>
+                            </div>
+                            <div id="suggestionCopyWrap" class="hidden flex flex-wrap items-center gap-2 pl-6">
+                                <button type="button" onclick="copySuggestionDraft()"
+                                    class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-rose-300 dark:border-rose-700 text-rose-800 dark:text-rose-200 font-bold text-[11px] hover:bg-rose-100 dark:hover:bg-rose-900/40 transition">
+                                    <i class="fa-regular fa-copy mr-1"></i>Copy My Submission Text
+                                </button>
+                                <span id="suggestionCopyStatus"
+                                    class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 hidden">Copied!</span>
+                            </div>
+                        </div>
+
+                        <!-- Form Actions -->
+                        <div
+                            class="pt-2 border-t border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <p class="text-[11px] text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
+                                <i class="fa-solid fa-shield-halved text-site-primary dark:text-blue-400"></i>
+                                <span>Submissions are reviewed by Sunbird Trust before publishing.</span>
+                            </p>
+                            <div class="flex items-center gap-2.5 shrink-0">
+                                <button type="button" onclick="resetSuggestionForm()"
+                                    class="px-4 py-2.5 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700 dark:hover:bg-slate-600 text-slate-700 dark:text-slate-200 transition">
+                                    Clear
+                                </button>
+                                <button type="submit" id="suggestionSubmitBtn"
+                                    class="btn-site-primary px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm shadow-md flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed">
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                    <span>Submit</span>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Right Column: Process & Quick Presets -->
+                <div class="lg:col-span-4 space-y-5">
+                    <div
+                        class="bg-gradient-to-br from-site-primary via-blue-900 to-indigo-950 rounded-3xl p-6 text-white shadow-lg border border-blue-800/40 space-y-4">
+                        <span
+                            class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-[11px] uppercase tracking-wider">
+                            <span>📋</span>
+                            <span>Review Process</span>
+                        </span>
+                        <h3 class="text-lg font-extrabold font-heading leading-snug">
+                            How Your Suggestions Help Students
+                        </h3>
+                        <ol class="space-y-3 text-xs text-blue-100">
+                            <li class="flex items-start gap-2.5">
+                                <span
+                                    class="w-5 h-5 rounded-full bg-white/15 border border-white/25 text-amber-300 font-bold text-[11px] flex items-center justify-center shrink-0 mt-0.5">1</span>
+                                <span><strong class="text-white">Logged Instantly:</strong> Entries go directly into
+                                    Sunbird Trust's dedicated review spreadsheet.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span
+                                    class="w-5 h-5 rounded-full bg-white/15 border border-white/25 text-amber-300 font-bold text-[11px] flex items-center justify-center shrink-0 mt-0.5">2</span>
+                                <span><strong class="text-white">Source Verified:</strong> Our team checks official
+                                    portals, eligibility criteria, and active deadlines.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span
+                                    class="w-5 h-5 rounded-full bg-white/15 border border-white/25 text-amber-300 font-bold text-[11px] flex items-center justify-center shrink-0 mt-0.5">3</span>
+                                <span><strong class="text-white">Portal Updated:</strong> Approved additions appear in
+                                    Pathfinder and our live Home Notices bar.</span>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div
+                        class="bg-white dark:bg-slate-800 rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-3.5">
+                        <h3
+                            class="text-sm font-extrabold font-heading text-slate-900 dark:text-white flex items-center gap-2">
+                            <span class="text-amber-500">⚡</span>
+                            <span>Quick Pre-fill Templates</span>
+                        </h3>
+                        <p class="text-xs text-slate-600 dark:text-slate-400">
+                            Pick a common topic below to pre-select the form fields:
+                        </p>
+                        <div class="space-y-2">
+                            <button type="button"
+                                onclick="applySuggestionPreset('Suggest Addition', 'Scholarship Centre')"
+                                class="w-full text-left px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 dark:bg-slate-900/60 dark:hover:bg-blue-950/40 border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 transition flex items-center justify-between">
+                                <span>₹ Suggest a Scholarship / Grant</span>
+                                <i class="fa-solid fa-arrow-right text-[10px] text-slate-400"></i>
+                            </button>
+                            <button type="button"
+                                onclick="applySuggestionPreset('Suggest Addition', 'Skill Development Training')"
+                                class="w-full text-left px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 dark:bg-slate-900/60 dark:hover:bg-blue-950/40 border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 transition flex items-center justify-between">
+                                <span>🛠️ Add a Skill Training Programme</span>
+                                <i class="fa-solid fa-arrow-right text-[10px] text-slate-400"></i>
+                            </button>
+                            <button type="button"
+                                onclick="applySuggestionPreset('Update / Correction', 'Entrance & Government Exams')"
+                                class="w-full text-left px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 dark:bg-slate-900/60 dark:hover:bg-blue-950/40 border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 transition flex items-center justify-between">
+                                <span>📝 Update Exam Dates / Broken Link</span>
+                                <i class="fa-solid fa-arrow-right text-[10px] text-slate-400"></i>
+                            </button>
+                            <button type="button"
+                                onclick="applySuggestionPreset('General Feedback', 'General / Entire Portal')"
+                                class="w-full text-left px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 dark:bg-slate-900/60 dark:hover:bg-blue-950/40 border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 transition flex items-center justify-between">
+                                <span>💬 Share Student / Educator Feedback</span>
+                                <i class="fa-solid fa-arrow-right text-[10px] text-slate-400"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -1715,7 +2138,12 @@
                 </div>
             </div>
             <p class="text-blue-200">© 2026 Sunbird Trust. Practical career reference handbook for students.</p>
-            <div class="flex items-center space-x-4">
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <button type="button" onclick="switchSection('suggest')"
+                    class="px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold transition flex items-center space-x-1.5">
+                    <span>💬</span>
+                    <span>Suggest Info / Feedback</span>
+                </button>
                 <a href="https://sunbirdtrust.com" target="_blank"
                     class="text-amber-300 hover:underline flex items-center space-x-1">
                     <span>sunbirdtrust.com</span>
@@ -1796,7 +2224,7 @@
             { name: "National Institute of Fashion Technology (NIFT)", discipline: "Fashion, Apparel & Design", admission: "NIFT Entrance Exam (GAT & CAT)", programmes: "B.Des, B.FTech, M.Des, M.FTech", why: "Leader in fashion education with extensive industry tie-ups, export house linkages, and global fashion weeks.", website: "https://www.nift.ac.in", websiteLabel: "nift.ac.in" }
         ];
 
-                // SCHOLARSHIPS CATEGORIZED DATA (Source: Pathfinder Career & Education Resource Centre)
+        // SCHOLARSHIPS CATEGORIZED DATA (Source: Pathfinder Career & Education Resource Centre)
         const scholarshipsCategorizedData = [
             {
                 category: "Central Government Scholarships",
@@ -3882,7 +4310,7 @@
             }).join('');
         }
 
-                function renderCareerProfiles(items = careerProfilesData) {
+        function renderCareerProfiles(items = careerProfilesData) {
             const container = document.getElementById('careerProfilesGrid');
             if (!container) return;
 
@@ -4075,7 +4503,7 @@
                 closeSkillTrainingModal();
             }
         });
-function renderSkills() {
+        function renderSkills() {
             const container = document.getElementById('skillsGrid');
             if (!container) return;
             if (!container) return;
@@ -4096,10 +4524,44 @@ function renderSkills() {
         }
 
         // NAVIGATION LOGIC WITH BROWSER HISTORY & BACK BUTTON SUPPORT
+        let lastContentSection = 'home';
+
+        function resolveSectionAlias(rawSection) {
+            const key = String(rawSection || '').trim().toLowerCase();
+            const aliases = {
+                exams: 'entrance',
+                exam: 'entrance',
+                'entrance-exams': 'entrance',
+                'start-here': 'advisor',
+                start: 'advisor',
+                pathway: 'advisor',
+                skill: 'skills',
+                training: 'skills',
+                'skill-development': 'skills',
+                scholarship: 'scholarships',
+                fellowship: 'fellowships',
+                career: 'careers',
+                course: 'courses',
+                university: 'universities',
+                college: 'universities',
+                feedback: 'suggest',
+                suggestion: 'suggest',
+                suggestions: 'suggest',
+                contribute: 'suggest'
+            };
+            return aliases[key] || key || 'home';
+        }
+
         function switchSection(sectionId, pushHistory = true) {
-            if (!sectionId) sectionId = 'home';
+            sectionId = resolveSectionAlias(sectionId);
             const targetSection = document.getElementById(`section-${sectionId}`);
             if (!targetSection) sectionId = 'home';
+
+            if (sectionId !== 'suggest') {
+                lastContentSection = sectionId;
+            } else if (typeof prefillSuggestionSectionContext === 'function') {
+                prefillSuggestionSectionContext(lastContentSection);
+            }
 
             document.querySelectorAll('.section-block').forEach(el => el.classList.add('hidden'));
             const activeSection = document.getElementById(`section-${sectionId}`);
@@ -4281,6 +4743,14 @@ function renderSkills() {
                     results.push({ title: `${p.title} (${p.institution})`, type: "Skill Training", desc: `${p.fees} • ${p.durationShort} • ${p.location}`, sec: "skills" });
                 }
             });
+            if (['feedback', 'suggest', 'suggestion', 'suggestions', 'correction', 'update', 'broken', 'report', 'contribute', 'add'].some(k => query.includes(k) || k.includes(query))) {
+                results.push({
+                    title: "Suggestions & Visitor Feedback",
+                    type: "Community Input",
+                    desc: "Suggest new scholarships, fellowships, exams, skill programmes, or report corrections.",
+                    sec: "suggest"
+                });
+            }
 
             if (results.length === 0) {
                 searchResultsContainer.innerHTML = `<p class="text-xs text-slate-500 p-3 text-center">No matching records found for "${query}". Try searching "JEE", "Law", "Medical", "Scholarship", or "CA".</p>`;
@@ -4306,972 +4776,972 @@ function renderSkills() {
         // PATHFINDER INTERACTIVE CAREER FLOWCHART ENGINE
         // ==========================================================================
         // ==========================================================================
-// ==========================================================================
-// ==========================================================================
-// ==========================================================================
-// ==========================================================================
-// PATHFINDER CAREER FLOWCHART - FULL DATA & ENGINE (Based on Source Document)
-// Source: "Pathfinder - A career and education Resource Centre(1).docx"
-// ==========================================================================
+        // ==========================================================================
+        // ==========================================================================
+        // ==========================================================================
+        // ==========================================================================
+        // PATHFINDER CAREER FLOWCHART - FULL DATA & ENGINE (Based on Source Document)
+        // Source: "Pathfinder - A career and education Resource Centre(1).docx"
+        // ==========================================================================
 
-const PATHFINDER_EXAMS = {
-    'neet_ug': {
-        id: 'neet_ug',
-        name: 'NEET UG',
-        authority: 'National Testing Agency (NTA)',
-        frequency: 'Once a year',
-        purpose: 'Admission to MBBS, BDS, BAMS, BHMS, BUMS, BSMS and allied medical programmes',
-        eligibility: 'Class 12 with Physics, Chemistry and Biology',
-        website: 'https://neet.nta.nic.in/',
-        timeline: 'Application: February- March | Exam: May | Result and Counselling: June - October'
-    },
-    'jee_mains': {
-        id: 'jee_mains',
-        name: 'JEE Mains',
-        authority: 'National Testing Agency (NTA)',
-        frequency: 'Two times a year',
-        purpose: 'Admission to NITs, IIITs, GFTIs; eligibility for JEE Advanced',
-        eligibility: 'Class 12 with Physics, Chemistry, Mathematics',
-        website: 'https://jeemain.nta.nic.in/',
-        timeline: 'Session 1: Application Oct - Nov 2026, Exam Jan 2027 | Session 2: Application Jan - Feb 2027, Exam Apr 2027'
-    },
-    'jee_adv': {
-        id: 'jee_adv',
-        name: 'JEE Advanced',
-        authority: 'One of the IITs',
-        frequency: 'Once a year',
-        purpose: 'Admission to IITs',
-        eligibility: 'Qualified JEE Main',
-        website: 'https://jeeadv.ac.in/',
-        timeline: 'Application: April - May 2027 | Exam: May 2027 | Result and Counselling (JoSAA): June 2027'
-    },
-    'nda_na': {
-        id: 'nda_na',
-        name: 'NDA & NA',
-        authority: 'UPSC',
-        frequency: 'Twice a year',
-        purpose: 'Army, Navy, Air Force',
-        eligibility: 'Army Wing: Class 12 pass or equivalent from a recognized board (Physics & Mathematics not compulsory). Air Force & Naval Wings: Class 12 pass with Physics, Chemistry and Mathematics (PCM). INA Course: Class 12 with PCM. Age: Date-of-birth window specified per notification.',
-        selection: 'Written, SSB',
-        website: 'https://upsc.gov.in',
-        timeline: 'NDA & NA (I) 2027: Application 2 Dec to 22 Dec 2026, Exam 11 April 2027 | NDA & NA (II) 2027: Application 12 May to 1 June 2027, Exam 19 Sept 2027'
-    },
-    'iat': {
-        id: 'iat',
-        name: 'IISER Aptitude Test (IAT)',
-        authority: 'IISERs',
-        frequency: 'Once a year',
-        purpose: 'Science admissions (research-oriented science, BS-MS, or certain science programmes at IITs/IISc)',
-        eligibility: 'Class XII Science',
-        courses: 'Basic Sciences',
-        website: 'https://iiseradmission.in',
-        timeline: 'Application: March-April | Exam: May-June | Result: June-July'
-    },
-    'nest': {
-        id: 'nest',
-        name: 'NEST',
-        authority: 'NISER Bhubaneswar and UM-DAE CEBS Mumbai',
-        frequency: 'Once a year',
-        purpose: 'Integrated M.Sc. (research-oriented integrated science programmes after Class 12)',
-        eligibility: 'Class XII Science',
-        courses: 'Science',
-        website: 'https://nestexam.in',
-        timeline: 'Application: Jan-April | Exam: June | Result: June-July'
-    },
-    'nata': {
-        id: 'nata',
-        name: 'NATA',
-        authority: 'Council of Architecture',
-        frequency: 'Once a year (with multiple test dates)',
-        purpose: 'B.Arch admission',
-        eligibility: 'Class XII with Mathematics, Physics, and Chemistry',
-        courses: 'Architecture',
-        website: 'https://nata.in',
-        timeline: 'Application: March | Exam: April - June | Result: within 7 days of each test'
-    },
-    'uceed': {
-        id: 'uceed',
-        name: 'UCEED',
-        authority: 'IIT Bombay',
-        frequency: 'Once a year',
-        purpose: 'B.Des admission',
-        eligibility: 'Class XII',
-        courses: 'Design',
-        website: 'https://uceed.iitb.ac.in',
-        timeline: 'Application: Oct - Nov | Exam: January | Result and Counselling: March-April'
-    },
-    'nid_dat': {
-        id: 'nid_dat',
-        name: 'NID DAT (UG/PG)',
-        authority: 'National Institute of Design',
-        frequency: 'Once a Year (Prelims and Mains)',
-        purpose: 'Design programmes',
-        eligibility: "Class XII / Bachelor's",
-        courses: 'Design',
-        website: 'https://admissions.nid.edu',
-        timeline: 'Application: September-October | Exam: December-January'
-    },
-    'cuet_ug': {
-        id: 'cuet_ug',
-        name: 'CUET UG',
-        authority: 'National Testing Agency (NTA)',
-        frequency: 'Once a year',
-        purpose: 'Admission to undergraduate programmes in participating universities',
-        eligibility: 'Class XII',
-        courses: 'Multiple disciplines',
-        website: 'https://cuetug.nta.nic.in',
-        timeline: 'Application: January - April | Exam: May - June | Result and Counselling: July - August'
-    },
-    'clat': {
-        id: 'clat',
-        name: 'CLAT (UG/PG)',
-        authority: 'Consortium of National Law Universities',
-        frequency: 'Once a year',
-        purpose: 'Admission to NLUs',
-        eligibility: 'Class XII / Graduate (PG)',
-        courses: 'Law',
-        website: 'https://consortiumofnlus.ac.in',
-        timeline: 'For AY 2027-28: Application 3 August - 31 October 2026 | Exam: 6 Dec 2026'
-    },
-    'ailet': {
-        id: 'ailet',
-        name: 'AILET',
-        authority: 'National Law University Delhi',
-        frequency: 'Once a year',
-        purpose: 'Admission to NLU Delhi',
-        eligibility: 'Class XII / Graduate',
-        courses: 'Law',
-        website: 'https://nationallawuniversitydelhi.in',
-        timeline: 'Application: September-October | Exam: December | Admission year: 2027'
-    },
-    'nift': {
-        id: 'nift',
-        name: 'NIFT Entrance Exam',
-        authority: 'National Testing Agency',
-        frequency: 'Once a year',
-        purpose: 'Fashion programmes',
-        eligibility: 'Class XII',
-        courses: 'Fashion',
-        website: 'https://nift.nta.ac.in',
-        timeline: 'Application: December - January | Exam: February | Stage 1 result: March - April | Stage 2/Situation test: April - May | Final result: June'
-    },
-    'ipmat': {
-        id: 'ipmat',
-        name: 'IPMAT',
-        authority: 'IIM Indore/Rohtak & others',
-        frequency: 'Once a year',
-        purpose: 'Integrated MBA',
-        eligibility: 'Class XII',
-        courses: 'Management',
-        tip: 'Refer to the official syllabus, previous year papers and mock tests.',
-        website: 'https://www.iimidr.ac.in',
-        timeline: 'Application: Feb-March | Exam/Interview: April- June'
-    },
-    'nchm_jee': {
-        id: 'nchm_jee',
-        name: 'NCHM JEE',
-        authority: 'NTA',
-        frequency: 'Once a year',
-        purpose: 'Hotel Management',
-        eligibility: 'Class XII',
-        courses: 'Hospitality',
-        website: 'https://exams.nta.nic.in/nchm-jee/',
-        timeline: 'Application: Feb-March | Exam: April - May | Result: June-July'
-    },
-    'ncet': {
-        id: 'ncet',
-        name: 'NCET',
-        authority: 'NTA',
-        frequency: 'Once a year',
-        purpose: 'Integrated Teacher Education Programme (NCET is specifically for students seeking the 4-year ITEP)',
-        eligibility: 'Class XII',
-        courses: 'Teacher Education',
-        website: 'https://exams.nta.nic.in/ncet/',
-        timeline: 'Application: Jan-Feb | Exam: April - May | Result: June-July'
-    },
-    'ca': {
-        id: 'ca',
-        name: 'CA (Chartered Accountant)',
-        authority: 'Institute of Chartered Accountants of India (ICAI)',
-        frequency: 'Thrice a year',
-        purpose: 'Chartered Accountant',
-        eligibility: 'Class XII (Foundation) / Graduate (Direct Entry to Inter)',
-        selection: 'CA Foundation (After Class 12) / CA Intermediate & Final (After Graduation)',
-        website: 'https://icai.org',
-        timeline: 'Application: December for Jan exam, April for May exam, August for Sept exam | Exam: January, May and September'
-    },
-    'rrb_ntpc': {
-        id: 'rrb_ntpc',
-        name: 'RRB NTPC (Undergraduate & Graduate)',
-        authority: 'Railway Recruitment Board',
-        frequency: 'Vacancy based cycle',
-        purpose: 'Railway Non-Technical Posts',
-        eligibility: 'Class XII / Graduate',
-        selection: 'CBT, Skill Test',
-        website: 'https://rrbapply.gov.in',
-        timeline: 'Based on availability of posts'
-    },
-    'rrb_group_d': {
-        id: 'rrb_group_d',
-        name: 'RRB Group D',
-        authority: 'Railway Recruitment Board',
-        frequency: 'Vacancy based cycle',
-        purpose: 'Railway Technical Support',
-        eligibility: 'Class X / ITI',
-        selection: 'CBT, PET',
-        website: 'https://rrbapply.gov.in',
-        timeline: 'Based on availability of posts'
-    },
-    'ssc_gd': {
-        id: 'ssc_gd',
-        name: 'SSC GD',
-        authority: 'SSC',
-        frequency: 'Once a year',
-        purpose: 'Constable in CAPFs',
-        eligibility: 'Class X',
-        selection: 'CBT, PET/PST, Medical',
-        website: 'https://ssc.gov.in',
-        timeline: 'Application: September - November | Exam: January - March'
-    },
-    'ssc_mts': {
-        id: 'ssc_mts',
-        name: 'SSC MTS',
-        authority: 'SSC',
-        frequency: 'Once a year',
-        purpose: 'Multi Tasking Staff',
-        eligibility: 'Class X',
-        selection: 'CBT, PET (where applicable)',
-        website: 'https://ssc.gov.in',
-        timeline: 'Application: May - September | Exam: September - December'
-    },
-    'ssc_chsl': {
-        id: 'ssc_chsl',
-        name: 'SSC CHSL',
-        authority: 'SSC',
-        frequency: 'Once a year',
-        purpose: 'LDC, DEO, PA, SA',
-        eligibility: 'Class XII',
-        selection: 'Tier I, Tier II',
-        website: 'https://ssc.gov.in',
-        timeline: 'Application: April - May | Tier 1: July - September | Tier 2: Dec - Jan'
-    },
-    'cuet_pg': {
-        id: 'cuet_pg',
-        name: 'CUET PG',
-        authority: 'National Testing Agency (NTA)',
-        frequency: 'Once a year',
-        purpose: 'Admission to postgraduate programmes',
-        eligibility: "Bachelor's degree",
-        courses: 'PG programmes',
-        website: 'https://pgcuet.samarth.ac.in',
-        timeline: 'Application: December - January | Exam: March | Result and Counselling: April - July'
-    },
-    'gate': {
-        id: 'gate',
-        name: 'GATE',
-        authority: 'IISc & IITs',
-        frequency: 'Once a year',
-        purpose: 'M.Tech., PhD admissions and PSU recruitment',
-        eligibility: 'Engineering/Science graduates',
-        courses: 'Engineering & Research',
-        website: 'https://gate2027.iisc.ac.in',
-        timeline: 'Application: 27 August - 27 September | Exam: February | Result: March'
-    },
-    'cat': {
-        id: 'cat',
-        name: 'CAT',
-        authority: 'Indian Institutes of Management (IIMs)',
-        frequency: 'Once a year',
-        purpose: 'MBA/PGDM admissions',
-        eligibility: "Bachelor's degree",
-        courses: 'Management',
-        website: 'https://iimcat.ac.in',
-        timeline: 'Application: August - 15 September 2026 | Exam: 29 November 2026 | Result: January 2027'
-    },
-    'xat': {
-        id: 'xat',
-        name: 'XAT',
-        authority: 'XLRI',
-        frequency: 'Once a year',
-        purpose: 'MBA admissions',
-        eligibility: "Bachelor's degree",
-        courses: 'Management',
-        website: 'https://xatonline.in',
-        timeline: 'Application: 15 July - 6 December 2026 | Exam: 3 January 2027 | Result: February 2027'
-    },
-    'cmat': {
-        id: 'cmat',
-        name: 'CMAT',
-        authority: 'National Testing Agency (NTA)',
-        frequency: 'Once a year',
-        purpose: 'MBA admissions',
-        eligibility: "Bachelor's degree",
-        courses: 'Management',
-        website: 'https://exams.nta.nic.in/cmat',
-        timeline: 'Application: November-December | Exam: January'
-    },
-    'ceed': {
-        id: 'ceed',
-        name: 'CEED',
-        authority: 'IIT Bombay',
-        frequency: 'Once a year',
-        purpose: 'M.Des admission',
-        eligibility: "Bachelor's degree",
-        courses: 'Design',
-        website: 'https://ceed.iitb.ac.in',
-        timeline: 'Application: Oct - Nov | Exam: January | Result: March-April'
-    },
-    'upsc_cse': {
-        id: 'upsc_cse',
-        name: 'UPSC Civil Services',
-        authority: 'UPSC',
-        frequency: 'Once a year',
-        purpose: 'IAS, IPS, IFS and Group A/B Services',
-        eligibility: 'Graduate',
-        selection: 'Prelims, Mains, Interview',
-        website: 'https://www.upsc.gov.in/',
-        timeline: 'Application: 13 Jan - 2 Feb 2027 | Exam: Prelims - 23 May 2027 | Mains - 20 August 2027'
-    },
-    'ifos': {
-        id: 'ifos',
-        name: 'Indian Forest Service Examination (IFoS)',
-        authority: 'UPSC',
-        frequency: 'Once a year',
-        purpose: 'Forest Officer',
-        eligibility: 'Graduate (Science)',
-        selection: 'Prelims, Mains, Interview',
-        website: 'https://www.upsc.gov.in/',
-        timeline: 'Application: 13 Jan - 2 Feb 2027 | Exam: Prelims - 23 May 2027 (through UPSC CSE) | Mains - 21 Nov 2027'
-    },
-    'ies': {
-        id: 'ies',
-        name: 'Indian Engineering Services (IES)',
-        authority: 'UPSC',
-        frequency: 'Once a year',
-        purpose: 'Engineering Services',
-        eligibility: 'Engineering Degree in Civil, Mechanical, Electrical, Electronics & Telecommunication Engineering',
-        selection: 'Prelims, Mains, Interview',
-        website: 'https://www.upsc.gov.in/',
-        timeline: 'Application: 16 Sept - 6 Oct 2026 | Exam: Prelims - 31 Jan 2027 | Mains - 18 June 2027'
-    },
-    'ssc_cgl': {
-        id: 'ssc_cgl',
-        name: 'SSC CGL',
-        authority: 'SSC',
-        frequency: 'Once a year',
-        purpose: 'Central Government Group B & C Posts',
-        eligibility: 'Graduate',
-        selection: 'Tier I, Tier II',
-        website: 'https://ssc.gov.in',
-        timeline: 'Application: March - May | Exam: Tier 1 - June - August/September | Tier 2 - Nov - Dec'
-    },
-    'ibps_po': {
-        id: 'ibps_po',
-        name: 'IBPS PO',
-        authority: 'IBPS',
-        frequency: 'Once a year',
-        purpose: 'Probationary Officer',
-        eligibility: 'Graduate',
-        selection: 'Prelims, Mains, Interview',
-        website: 'https://ibps.in',
-        timeline: 'Application: June/July | Exam: Prelims - August/September | Mains - September/October'
-    },
-    'ibps_clerk': {
-        id: 'ibps_clerk',
-        name: 'IBPS Clerk',
-        authority: 'IBPS',
-        frequency: 'Once a year',
-        purpose: 'Bank Clerk',
-        eligibility: 'Graduate',
-        selection: 'Prelims, Mains',
-        website: 'https://ibps.in',
-        timeline: 'Application: August | Exam: Prelims - October | Mains - December'
-    },
-    'sbi_po': {
-        id: 'sbi_po',
-        name: 'SBI PO',
-        authority: 'SBI',
-        frequency: 'Once a year',
-        purpose: 'Probationary Officer',
-        eligibility: 'Graduate',
-        selection: 'Prelims, Mains, Interview',
-        website: 'https://onlineapply.sbi.co.in/',
-        timeline: 'Application: June/July | Exam: Prelims - August/September | Mains - September/October'
-    },
-    'rbi_grade_b': {
-        id: 'rbi_grade_b',
-        name: 'RBI Grade B',
-        authority: 'RBI',
-        frequency: 'Once a year',
-        purpose: 'Grade B Officer',
-        eligibility: 'Graduate',
-        selection: 'Phase I, II, Interview',
-        website: 'https://rbi.org.in',
-        timeline: 'Application: April - September | Exam: Phase 1 - June - October | Phase 2 - October-December'
-    },
-    'cds': {
-        id: 'cds',
-        name: 'CDS (Combined Defence Services)',
-        authority: 'UPSC',
-        frequency: 'Twice a year',
-        purpose: 'Commissioned Officers',
-        eligibility: "IMA / OTA: Bachelor's degree from a recognized university | INA: Bachelor's degree in Engineering | AFA: Bachelor's degree with Physics and Mathematics at Class 12 level, or Bachelor's in Engineering",
-        selection: 'Written, SSB',
-        website: 'https://upsc.gov.in',
-        timeline: 'CDS I 2027: Application: 9 Dec to 29 Dec 2026, Exam: 11 April 2027 | CDS II 2027: Application: 19 May to 8 June 2027, Exam: 19 Sept 2027'
-    },
-    'afcat': {
-        id: 'afcat',
-        name: 'AFCAT',
-        authority: 'Indian Air Force',
-        frequency: 'Twice a year',
-        purpose: 'Air Force Officer',
-        eligibility: "Flying Branch: 20–24 yrs, Class 12 Maths & Physics min 50% each + Bachelor's degree (min 3 yrs) with 60%, or BE/B.Tech with 60% | Ground Duty Technical: 20–26 yrs, Class 12 Physics & Maths 50% each + BE/B.Tech | Ground Duty Non-Technical: 20–26 yrs, Class 12 + Bachelor's degree with 60%",
-        selection: 'Online Test, AFSB',
-        website: 'https://afcat.edcil.co.in/',
-        timeline: 'AFCAT 01/2027: Application: Nov–Dec 2026, Exam: Jan/Feb 2027, Course: Jan 2028 | AFCAT 02/2027: Application: May–June 2027, Exam: Aug 2027, Course: July 2028'
-    },
-    'lic_aao': {
-        id: 'lic_aao',
-        name: 'LIC AAO',
-        authority: 'LIC',
-        frequency: 'Vacancy based cycle',
-        purpose: 'Assistant Administrative Officer',
-        eligibility: 'Graduate',
-        selection: 'Prelims, Mains, Interview',
-        website: 'https://www.licindia.in/',
-        timeline: 'Based on availability of posts'
-    },
-    'state_psc': {
-        id: 'state_psc',
-        name: 'State PSC',
-        authority: 'State Public Service Commissions',
-        frequency: 'Once a year',
-        purpose: 'State Civil Services',
-        eligibility: 'Graduate',
-        selection: 'Prelims, Mains, Interview',
-        website: 'Refer to official state recruitment portal',
-        timeline: 'Refer to respective State PSC notifications'
-    },
-    'aai_je': {
-        id: 'aai_je',
-        name: 'AAI JE (Air Traffic Control)',
-        authority: 'Airport Authority of India',
-        frequency: 'Vacancy based cycle',
-        purpose: 'Junior Executive (Air Traffic Control)',
-        eligibility: 'Either: Full-time regular 3-year B.Sc. degree with Physics and Mathematics, OR Full-time regular bachelor’s degree in Engineering in any discipline with Physics and Mathematics studied in at least one semester. English requirement: Passed in Class 10 or 12 with 10+2 proficiency. Age: Upper limit 27 years.',
-        selection: 'Computer-Based Test (CBT), Voice test, Psychoactive-substance test, Medical examination, Document verification',
-        website: 'https://www.aai.aero',
-        timeline: 'Based on official notification cycles'
-    }
-};
+        const PATHFINDER_EXAMS = {
+            'neet_ug': {
+                id: 'neet_ug',
+                name: 'NEET UG',
+                authority: 'National Testing Agency (NTA)',
+                frequency: 'Once a year',
+                purpose: 'Admission to MBBS, BDS, BAMS, BHMS, BUMS, BSMS and allied medical programmes',
+                eligibility: 'Class 12 with Physics, Chemistry and Biology',
+                website: 'https://neet.nta.nic.in/',
+                timeline: 'Application: February- March | Exam: May | Result and Counselling: June - October'
+            },
+            'jee_mains': {
+                id: 'jee_mains',
+                name: 'JEE Mains',
+                authority: 'National Testing Agency (NTA)',
+                frequency: 'Two times a year',
+                purpose: 'Admission to NITs, IIITs, GFTIs; eligibility for JEE Advanced',
+                eligibility: 'Class 12 with Physics, Chemistry, Mathematics',
+                website: 'https://jeemain.nta.nic.in/',
+                timeline: 'Session 1: Application Oct - Nov 2026, Exam Jan 2027 | Session 2: Application Jan - Feb 2027, Exam Apr 2027'
+            },
+            'jee_adv': {
+                id: 'jee_adv',
+                name: 'JEE Advanced',
+                authority: 'One of the IITs',
+                frequency: 'Once a year',
+                purpose: 'Admission to IITs',
+                eligibility: 'Qualified JEE Main',
+                website: 'https://jeeadv.ac.in/',
+                timeline: 'Application: April - May 2027 | Exam: May 2027 | Result and Counselling (JoSAA): June 2027'
+            },
+            'nda_na': {
+                id: 'nda_na',
+                name: 'NDA & NA',
+                authority: 'UPSC',
+                frequency: 'Twice a year',
+                purpose: 'Army, Navy, Air Force',
+                eligibility: 'Army Wing: Class 12 pass or equivalent from a recognized board (Physics & Mathematics not compulsory). Air Force & Naval Wings: Class 12 pass with Physics, Chemistry and Mathematics (PCM). INA Course: Class 12 with PCM. Age: Date-of-birth window specified per notification.',
+                selection: 'Written, SSB',
+                website: 'https://upsc.gov.in',
+                timeline: 'NDA & NA (I) 2027: Application 2 Dec to 22 Dec 2026, Exam 11 April 2027 | NDA & NA (II) 2027: Application 12 May to 1 June 2027, Exam 19 Sept 2027'
+            },
+            'iat': {
+                id: 'iat',
+                name: 'IISER Aptitude Test (IAT)',
+                authority: 'IISERs',
+                frequency: 'Once a year',
+                purpose: 'Science admissions (research-oriented science, BS-MS, or certain science programmes at IITs/IISc)',
+                eligibility: 'Class XII Science',
+                courses: 'Basic Sciences',
+                website: 'https://iiseradmission.in',
+                timeline: 'Application: March-April | Exam: May-June | Result: June-July'
+            },
+            'nest': {
+                id: 'nest',
+                name: 'NEST',
+                authority: 'NISER Bhubaneswar and UM-DAE CEBS Mumbai',
+                frequency: 'Once a year',
+                purpose: 'Integrated M.Sc. (research-oriented integrated science programmes after Class 12)',
+                eligibility: 'Class XII Science',
+                courses: 'Science',
+                website: 'https://nestexam.in',
+                timeline: 'Application: Jan-April | Exam: June | Result: June-July'
+            },
+            'nata': {
+                id: 'nata',
+                name: 'NATA',
+                authority: 'Council of Architecture',
+                frequency: 'Once a year (with multiple test dates)',
+                purpose: 'B.Arch admission',
+                eligibility: 'Class XII with Mathematics, Physics, and Chemistry',
+                courses: 'Architecture',
+                website: 'https://nata.in',
+                timeline: 'Application: March | Exam: April - June | Result: within 7 days of each test'
+            },
+            'uceed': {
+                id: 'uceed',
+                name: 'UCEED',
+                authority: 'IIT Bombay',
+                frequency: 'Once a year',
+                purpose: 'B.Des admission',
+                eligibility: 'Class XII',
+                courses: 'Design',
+                website: 'https://uceed.iitb.ac.in',
+                timeline: 'Application: Oct - Nov | Exam: January | Result and Counselling: March-April'
+            },
+            'nid_dat': {
+                id: 'nid_dat',
+                name: 'NID DAT (UG/PG)',
+                authority: 'National Institute of Design',
+                frequency: 'Once a Year (Prelims and Mains)',
+                purpose: 'Design programmes',
+                eligibility: "Class XII / Bachelor's",
+                courses: 'Design',
+                website: 'https://admissions.nid.edu',
+                timeline: 'Application: September-October | Exam: December-January'
+            },
+            'cuet_ug': {
+                id: 'cuet_ug',
+                name: 'CUET UG',
+                authority: 'National Testing Agency (NTA)',
+                frequency: 'Once a year',
+                purpose: 'Admission to undergraduate programmes in participating universities',
+                eligibility: 'Class XII',
+                courses: 'Multiple disciplines',
+                website: 'https://cuetug.nta.nic.in',
+                timeline: 'Application: January - April | Exam: May - June | Result and Counselling: July - August'
+            },
+            'clat': {
+                id: 'clat',
+                name: 'CLAT (UG/PG)',
+                authority: 'Consortium of National Law Universities',
+                frequency: 'Once a year',
+                purpose: 'Admission to NLUs',
+                eligibility: 'Class XII / Graduate (PG)',
+                courses: 'Law',
+                website: 'https://consortiumofnlus.ac.in',
+                timeline: 'For AY 2027-28: Application 3 August - 31 October 2026 | Exam: 6 Dec 2026'
+            },
+            'ailet': {
+                id: 'ailet',
+                name: 'AILET',
+                authority: 'National Law University Delhi',
+                frequency: 'Once a year',
+                purpose: 'Admission to NLU Delhi',
+                eligibility: 'Class XII / Graduate',
+                courses: 'Law',
+                website: 'https://nationallawuniversitydelhi.in',
+                timeline: 'Application: September-October | Exam: December | Admission year: 2027'
+            },
+            'nift': {
+                id: 'nift',
+                name: 'NIFT Entrance Exam',
+                authority: 'National Testing Agency',
+                frequency: 'Once a year',
+                purpose: 'Fashion programmes',
+                eligibility: 'Class XII',
+                courses: 'Fashion',
+                website: 'https://nift.nta.ac.in',
+                timeline: 'Application: December - January | Exam: February | Stage 1 result: March - April | Stage 2/Situation test: April - May | Final result: June'
+            },
+            'ipmat': {
+                id: 'ipmat',
+                name: 'IPMAT',
+                authority: 'IIM Indore/Rohtak & others',
+                frequency: 'Once a year',
+                purpose: 'Integrated MBA',
+                eligibility: 'Class XII',
+                courses: 'Management',
+                tip: 'Refer to the official syllabus, previous year papers and mock tests.',
+                website: 'https://www.iimidr.ac.in',
+                timeline: 'Application: Feb-March | Exam/Interview: April- June'
+            },
+            'nchm_jee': {
+                id: 'nchm_jee',
+                name: 'NCHM JEE',
+                authority: 'NTA',
+                frequency: 'Once a year',
+                purpose: 'Hotel Management',
+                eligibility: 'Class XII',
+                courses: 'Hospitality',
+                website: 'https://exams.nta.nic.in/nchm-jee/',
+                timeline: 'Application: Feb-March | Exam: April - May | Result: June-July'
+            },
+            'ncet': {
+                id: 'ncet',
+                name: 'NCET',
+                authority: 'NTA',
+                frequency: 'Once a year',
+                purpose: 'Integrated Teacher Education Programme (NCET is specifically for students seeking the 4-year ITEP)',
+                eligibility: 'Class XII',
+                courses: 'Teacher Education',
+                website: 'https://exams.nta.nic.in/ncet/',
+                timeline: 'Application: Jan-Feb | Exam: April - May | Result: June-July'
+            },
+            'ca': {
+                id: 'ca',
+                name: 'CA (Chartered Accountant)',
+                authority: 'Institute of Chartered Accountants of India (ICAI)',
+                frequency: 'Thrice a year',
+                purpose: 'Chartered Accountant',
+                eligibility: 'Class XII (Foundation) / Graduate (Direct Entry to Inter)',
+                selection: 'CA Foundation (After Class 12) / CA Intermediate & Final (After Graduation)',
+                website: 'https://icai.org',
+                timeline: 'Application: December for Jan exam, April for May exam, August for Sept exam | Exam: January, May and September'
+            },
+            'rrb_ntpc': {
+                id: 'rrb_ntpc',
+                name: 'RRB NTPC (Undergraduate & Graduate)',
+                authority: 'Railway Recruitment Board',
+                frequency: 'Vacancy based cycle',
+                purpose: 'Railway Non-Technical Posts',
+                eligibility: 'Class XII / Graduate',
+                selection: 'CBT, Skill Test',
+                website: 'https://rrbapply.gov.in',
+                timeline: 'Based on availability of posts'
+            },
+            'rrb_group_d': {
+                id: 'rrb_group_d',
+                name: 'RRB Group D',
+                authority: 'Railway Recruitment Board',
+                frequency: 'Vacancy based cycle',
+                purpose: 'Railway Technical Support',
+                eligibility: 'Class X / ITI',
+                selection: 'CBT, PET',
+                website: 'https://rrbapply.gov.in',
+                timeline: 'Based on availability of posts'
+            },
+            'ssc_gd': {
+                id: 'ssc_gd',
+                name: 'SSC GD',
+                authority: 'SSC',
+                frequency: 'Once a year',
+                purpose: 'Constable in CAPFs',
+                eligibility: 'Class X',
+                selection: 'CBT, PET/PST, Medical',
+                website: 'https://ssc.gov.in',
+                timeline: 'Application: September - November | Exam: January - March'
+            },
+            'ssc_mts': {
+                id: 'ssc_mts',
+                name: 'SSC MTS',
+                authority: 'SSC',
+                frequency: 'Once a year',
+                purpose: 'Multi Tasking Staff',
+                eligibility: 'Class X',
+                selection: 'CBT, PET (where applicable)',
+                website: 'https://ssc.gov.in',
+                timeline: 'Application: May - September | Exam: September - December'
+            },
+            'ssc_chsl': {
+                id: 'ssc_chsl',
+                name: 'SSC CHSL',
+                authority: 'SSC',
+                frequency: 'Once a year',
+                purpose: 'LDC, DEO, PA, SA',
+                eligibility: 'Class XII',
+                selection: 'Tier I, Tier II',
+                website: 'https://ssc.gov.in',
+                timeline: 'Application: April - May | Tier 1: July - September | Tier 2: Dec - Jan'
+            },
+            'cuet_pg': {
+                id: 'cuet_pg',
+                name: 'CUET PG',
+                authority: 'National Testing Agency (NTA)',
+                frequency: 'Once a year',
+                purpose: 'Admission to postgraduate programmes',
+                eligibility: "Bachelor's degree",
+                courses: 'PG programmes',
+                website: 'https://pgcuet.samarth.ac.in',
+                timeline: 'Application: December - January | Exam: March | Result and Counselling: April - July'
+            },
+            'gate': {
+                id: 'gate',
+                name: 'GATE',
+                authority: 'IISc & IITs',
+                frequency: 'Once a year',
+                purpose: 'M.Tech., PhD admissions and PSU recruitment',
+                eligibility: 'Engineering/Science graduates',
+                courses: 'Engineering & Research',
+                website: 'https://gate2027.iisc.ac.in',
+                timeline: 'Application: 27 August - 27 September | Exam: February | Result: March'
+            },
+            'cat': {
+                id: 'cat',
+                name: 'CAT',
+                authority: 'Indian Institutes of Management (IIMs)',
+                frequency: 'Once a year',
+                purpose: 'MBA/PGDM admissions',
+                eligibility: "Bachelor's degree",
+                courses: 'Management',
+                website: 'https://iimcat.ac.in',
+                timeline: 'Application: August - 15 September 2026 | Exam: 29 November 2026 | Result: January 2027'
+            },
+            'xat': {
+                id: 'xat',
+                name: 'XAT',
+                authority: 'XLRI',
+                frequency: 'Once a year',
+                purpose: 'MBA admissions',
+                eligibility: "Bachelor's degree",
+                courses: 'Management',
+                website: 'https://xatonline.in',
+                timeline: 'Application: 15 July - 6 December 2026 | Exam: 3 January 2027 | Result: February 2027'
+            },
+            'cmat': {
+                id: 'cmat',
+                name: 'CMAT',
+                authority: 'National Testing Agency (NTA)',
+                frequency: 'Once a year',
+                purpose: 'MBA admissions',
+                eligibility: "Bachelor's degree",
+                courses: 'Management',
+                website: 'https://exams.nta.nic.in/cmat',
+                timeline: 'Application: November-December | Exam: January'
+            },
+            'ceed': {
+                id: 'ceed',
+                name: 'CEED',
+                authority: 'IIT Bombay',
+                frequency: 'Once a year',
+                purpose: 'M.Des admission',
+                eligibility: "Bachelor's degree",
+                courses: 'Design',
+                website: 'https://ceed.iitb.ac.in',
+                timeline: 'Application: Oct - Nov | Exam: January | Result: March-April'
+            },
+            'upsc_cse': {
+                id: 'upsc_cse',
+                name: 'UPSC Civil Services',
+                authority: 'UPSC',
+                frequency: 'Once a year',
+                purpose: 'IAS, IPS, IFS and Group A/B Services',
+                eligibility: 'Graduate',
+                selection: 'Prelims, Mains, Interview',
+                website: 'https://www.upsc.gov.in/',
+                timeline: 'Application: 13 Jan - 2 Feb 2027 | Exam: Prelims - 23 May 2027 | Mains - 20 August 2027'
+            },
+            'ifos': {
+                id: 'ifos',
+                name: 'Indian Forest Service Examination (IFoS)',
+                authority: 'UPSC',
+                frequency: 'Once a year',
+                purpose: 'Forest Officer',
+                eligibility: 'Graduate (Science)',
+                selection: 'Prelims, Mains, Interview',
+                website: 'https://www.upsc.gov.in/',
+                timeline: 'Application: 13 Jan - 2 Feb 2027 | Exam: Prelims - 23 May 2027 (through UPSC CSE) | Mains - 21 Nov 2027'
+            },
+            'ies': {
+                id: 'ies',
+                name: 'Indian Engineering Services (IES)',
+                authority: 'UPSC',
+                frequency: 'Once a year',
+                purpose: 'Engineering Services',
+                eligibility: 'Engineering Degree in Civil, Mechanical, Electrical, Electronics & Telecommunication Engineering',
+                selection: 'Prelims, Mains, Interview',
+                website: 'https://www.upsc.gov.in/',
+                timeline: 'Application: 16 Sept - 6 Oct 2026 | Exam: Prelims - 31 Jan 2027 | Mains - 18 June 2027'
+            },
+            'ssc_cgl': {
+                id: 'ssc_cgl',
+                name: 'SSC CGL',
+                authority: 'SSC',
+                frequency: 'Once a year',
+                purpose: 'Central Government Group B & C Posts',
+                eligibility: 'Graduate',
+                selection: 'Tier I, Tier II',
+                website: 'https://ssc.gov.in',
+                timeline: 'Application: March - May | Exam: Tier 1 - June - August/September | Tier 2 - Nov - Dec'
+            },
+            'ibps_po': {
+                id: 'ibps_po',
+                name: 'IBPS PO',
+                authority: 'IBPS',
+                frequency: 'Once a year',
+                purpose: 'Probationary Officer',
+                eligibility: 'Graduate',
+                selection: 'Prelims, Mains, Interview',
+                website: 'https://ibps.in',
+                timeline: 'Application: June/July | Exam: Prelims - August/September | Mains - September/October'
+            },
+            'ibps_clerk': {
+                id: 'ibps_clerk',
+                name: 'IBPS Clerk',
+                authority: 'IBPS',
+                frequency: 'Once a year',
+                purpose: 'Bank Clerk',
+                eligibility: 'Graduate',
+                selection: 'Prelims, Mains',
+                website: 'https://ibps.in',
+                timeline: 'Application: August | Exam: Prelims - October | Mains - December'
+            },
+            'sbi_po': {
+                id: 'sbi_po',
+                name: 'SBI PO',
+                authority: 'SBI',
+                frequency: 'Once a year',
+                purpose: 'Probationary Officer',
+                eligibility: 'Graduate',
+                selection: 'Prelims, Mains, Interview',
+                website: 'https://onlineapply.sbi.co.in/',
+                timeline: 'Application: June/July | Exam: Prelims - August/September | Mains - September/October'
+            },
+            'rbi_grade_b': {
+                id: 'rbi_grade_b',
+                name: 'RBI Grade B',
+                authority: 'RBI',
+                frequency: 'Once a year',
+                purpose: 'Grade B Officer',
+                eligibility: 'Graduate',
+                selection: 'Phase I, II, Interview',
+                website: 'https://rbi.org.in',
+                timeline: 'Application: April - September | Exam: Phase 1 - June - October | Phase 2 - October-December'
+            },
+            'cds': {
+                id: 'cds',
+                name: 'CDS (Combined Defence Services)',
+                authority: 'UPSC',
+                frequency: 'Twice a year',
+                purpose: 'Commissioned Officers',
+                eligibility: "IMA / OTA: Bachelor's degree from a recognized university | INA: Bachelor's degree in Engineering | AFA: Bachelor's degree with Physics and Mathematics at Class 12 level, or Bachelor's in Engineering",
+                selection: 'Written, SSB',
+                website: 'https://upsc.gov.in',
+                timeline: 'CDS I 2027: Application: 9 Dec to 29 Dec 2026, Exam: 11 April 2027 | CDS II 2027: Application: 19 May to 8 June 2027, Exam: 19 Sept 2027'
+            },
+            'afcat': {
+                id: 'afcat',
+                name: 'AFCAT',
+                authority: 'Indian Air Force',
+                frequency: 'Twice a year',
+                purpose: 'Air Force Officer',
+                eligibility: "Flying Branch: 20–24 yrs, Class 12 Maths & Physics min 50% each + Bachelor's degree (min 3 yrs) with 60%, or BE/B.Tech with 60% | Ground Duty Technical: 20–26 yrs, Class 12 Physics & Maths 50% each + BE/B.Tech | Ground Duty Non-Technical: 20–26 yrs, Class 12 + Bachelor's degree with 60%",
+                selection: 'Online Test, AFSB',
+                website: 'https://afcat.edcil.co.in/',
+                timeline: 'AFCAT 01/2027: Application: Nov–Dec 2026, Exam: Jan/Feb 2027, Course: Jan 2028 | AFCAT 02/2027: Application: May–June 2027, Exam: Aug 2027, Course: July 2028'
+            },
+            'lic_aao': {
+                id: 'lic_aao',
+                name: 'LIC AAO',
+                authority: 'LIC',
+                frequency: 'Vacancy based cycle',
+                purpose: 'Assistant Administrative Officer',
+                eligibility: 'Graduate',
+                selection: 'Prelims, Mains, Interview',
+                website: 'https://www.licindia.in/',
+                timeline: 'Based on availability of posts'
+            },
+            'state_psc': {
+                id: 'state_psc',
+                name: 'State PSC',
+                authority: 'State Public Service Commissions',
+                frequency: 'Once a year',
+                purpose: 'State Civil Services',
+                eligibility: 'Graduate',
+                selection: 'Prelims, Mains, Interview',
+                website: 'Refer to official state recruitment portal',
+                timeline: 'Refer to respective State PSC notifications'
+            },
+            'aai_je': {
+                id: 'aai_je',
+                name: 'AAI JE (Air Traffic Control)',
+                authority: 'Airport Authority of India',
+                frequency: 'Vacancy based cycle',
+                purpose: 'Junior Executive (Air Traffic Control)',
+                eligibility: 'Either: Full-time regular 3-year B.Sc. degree with Physics and Mathematics, OR Full-time regular bachelor’s degree in Engineering in any discipline with Physics and Mathematics studied in at least one semester. English requirement: Passed in Class 10 or 12 with 10+2 proficiency. Age: Upper limit 27 years.',
+                selection: 'Computer-Based Test (CBT), Voice test, Psychoactive-substance test, Medical examination, Document verification',
+                website: 'https://www.aai.aero',
+                timeline: 'Based on official notification cycles'
+            }
+        };
 
-const PATHFINDER_PATHWAYS = [
-    {
-        id: 'doctor',
-        title: 'Medical Specialist / Surgeon (Doctor)',
-        category: 'science',
-        icon: '🩺',
-        step1: 'Science (PCB): Physics, Chemistry, Biology',
-        step2: 'NEET-UG (followed by NEET-PG / INI-CET for specialization)',
-        step3: 'MBBS (followed by MD / MS specialization)',
-        exams: ['neet_ug']
-    },
-    {
-        id: 'ai_ml',
-        title: 'AI & Machine Learning Engineer',
-        category: 'science',
-        icon: '🤖',
-        step1: 'Science (PCM): Physics, Chemistry, Mathematics',
-        step2: 'JEE Main, JEE Advanced, BITSAT, State CETs',
-        step3: 'B.Tech / B.E. in Computer Science, AI & ML, or Data Science',
-        exams: ['jee_mains', 'jee_adv']
-    },
-    {
-        id: 'data_scientist',
-        title: 'Data Scientist / Business Analyst',
-        category: 'science',
-        icon: '📈',
-        step1: 'Science (PCM) or Commerce with Mathematics',
-        step2: 'ISI Admission Test, CUET-UG, JEE Main',
-        step3: 'B.Stat / B.Math, B.Sc. in Data Science, or B.Tech',
-        exams: ['cuet_ug', 'jee_mains']
-    },
-    {
-        id: 'cybersecurity',
-        title: 'Cybersecurity & Cloud Architect',
-        category: 'science',
-        icon: '🛡️',
-        step1: 'Science (PCM) for B.Tech; Any stream (preferably with Maths/CS) for BCA',
-        step2: 'JEE Main, CUET-UG, State CETs',
-        step3: 'B.Tech in CSE / Cybersecurity / Cloud Computing, or BCA',
-        exams: ['jee_mains', 'cuet_ug']
-    },
-    {
-        id: 'biotech',
-        title: 'Biotech & Genomics Researcher',
-        category: 'science',
-        icon: '🧬',
-        step1: 'Science (PCB or PCMB) (PCMB keeps both engineering and pure biology open)',
-        step2: 'NEET-UG, JEE Main, CUET-UG, IAT (IISER)',
-        step3: 'B.Tech or B.Sc. in Biotechnology / Genetics',
-        exams: ['neet_ug', 'jee_mains', 'cuet_ug', 'iat']
-    },
-    {
-        id: 'ca',
-        title: 'Chartered Accountant (CA)',
-        category: 'commerce',
-        icon: '📑',
-        step1: 'Commerce (Accountancy, Business Studies, Economics; Mathematics strongly recommended)',
-        step2: 'ICAI CA Foundation, CUET-UG (for the degree)',
-        step3: 'CA Professional Certification + B.Com (Hons)',
-        exams: ['ca', 'cuet_ug']
-    },
-    {
-        id: 'investment_banker',
-        title: 'Investment Banker / Financial Analyst',
-        category: 'commerce',
-        icon: '💼',
-        step1: 'Commerce or Science (Mathematics is highly critical for financial modeling)',
-        step2: 'CUET-UG (followed by CAT/GMAT/CFA exams)',
-        step3: 'BBA / B.Com Finance + CFA, or UG + MBA Finance',
-        exams: ['cuet_ug', 'cat']
-    },
-    {
-        id: 'product_manager',
-        title: 'Product Manager / Management Consultant',
-        category: 'commerce',
-        icon: '📊',
-        step1: 'Any Stream (Commerce, Science, or Humanities; Mathematics helps clear aptitude tests)',
-        step2: 'IPMAT (IIMs), JIPMAT, CUET-UG (followed by CAT)',
-        step3: 'Integrated BBA + MBA (IPM) or UG Degree + MBA',
-        exams: ['ipmat', 'cuet_ug', 'cat']
-    },
-    {
-        id: 'corporate_lawyer',
-        title: 'Corporate Lawyer',
-        category: 'arts',
-        icon: '⚖️',
-        step1: 'Any Stream (Humanities, Commerce, or Science)',
-        step2: 'CLAT, AILET, LSAT India, State Law CETs',
-        step3: '5-Year Integrated LL.B. (BA LL.B. / BBA LL.B. / B.Com LL.B.)',
-        exams: ['clat', 'ailet']
-    },
-    {
-        id: 'ui_ux',
-        title: 'UI/UX & Digital Product Designer',
-        category: 'arts',
-        icon: '🎨',
-        step1: 'Any Stream (Science, Commerce, or Humanities; Fine Arts/Design is helpful but optional)',
-        step2: 'UCEED (for IITs), NID DAT, NIFT Entrance',
-        step3: 'B.Des (Bachelor of Design) in Interaction / Communication Design',
-        exams: ['uceed', 'nid_dat', 'nift']
-    },
-    {
-        id: 'renewable_energy',
-        title: 'Renewable Energy & EV Engineer',
-        category: 'science',
-        icon: '⚡',
-        step1: 'Science (PCM): Physics, Chemistry, Mathematics',
-        step2: 'JEE Main, JEE Advanced, State CETs',
-        step3: 'B.Tech in Electrical, Mechanical, or Renewable Energy Engineering',
-        exams: ['jee_mains', 'jee_adv']
-    },
-    {
-        id: 'commercial_pilot',
-        title: 'Commercial Pilot / Aviation Strategist',
-        category: 'science',
-        icon: '✈️',
-        step1: 'Science (PCM): Physics, Chemistry, Mathematics (Mandatory for CPL)',
-        step2: 'IGRUA Entrance Exam, NDA (for defense route), DGCA Medicals',
-        step3: 'Commercial Pilot License (CPL) training + B.Sc. Aviation',
-        exams: ['nda_na']
-    },
-    {
-        id: 'architect',
-        title: 'Architect / Urban Planner',
-        category: 'science',
-        icon: '📐',
-        step1: 'Science (PCM): Physics, Chemistry, Mathematics',
-        step2: 'NATA (National Aptitude Test in Architecture), JEE Main (Paper 2)',
-        step3: 'B.Arch (Bachelor of Architecture) or B.Plan',
-        exams: ['nata', 'jee_mains']
-    },
-    {
-        id: 'psychologist',
-        title: 'Clinical Psychologist / Therapist',
-        category: 'arts',
-        icon: '🧠',
-        step1: 'Any Stream (Humanities with Psychology, or Science with Biology preferred)',
-        step2: 'CUET-UG, Christ University Entrance Test, Jamia Millia Islamia Entrance',
-        step3: 'B.A. or B.Sc. in Psychology (followed by M.A. and RCI-licensed M.Phil/Psy.D)',
-        exams: ['cuet_ug']
-    },
-    {
-        id: 'blockchain',
-        title: 'Blockchain & Web3 Developer',
-        category: 'science',
-        icon: '🔗',
-        step1: 'Science (PCM): Physics, Chemistry, Mathematics',
-        step2: 'JEE Main, CUET-UG, BITSAT, State Engineering CETs',
-        step3: 'B.Tech in CSE / IT, or BCA (with certifications in Solidity/Cryptography)',
-        exams: ['jee_mains', 'cuet_ug']
-    },
-    {
-        id: 'supply_chain',
-        title: 'Supply Chain & Logistics Manager',
-        category: 'commerce',
-        icon: '📦',
-        step1: 'Any Stream (Commerce or Science with Mathematics strongly preferred)',
-        step2: 'CUET-UG, IPMAT, JIPMAT, followed by CAT/XAT',
-        step3: 'BBA in Supply Chain Management / B.Com, followed by MBA in Operations',
-        exams: ['cuet_ug', 'ipmat', 'cat', 'xat']
-    },
-    {
-        id: 'game_developer',
-        title: 'Game Designer & Developer',
-        category: 'science',
-        icon: '🎮',
-        step1: 'Any Stream for Design; Science (PCM) for Development',
-        step2: 'UCEED, NID DAT (for Design), JEE Main (for Tech)',
-        step3: 'B.Tech CSE (Game Tech) for Developers; B.Des / B.Sc. Animation for Designers',
-        exams: ['uceed', 'nid_dat', 'jee_mains']
-    },
-    {
-        id: 'allied_health',
-        title: 'Allied Health (Physiotherapist / Advanced Nurse)',
-        category: 'science',
-        icon: '🏥',
-        step1: 'Science (PCB): Physics, Chemistry, Biology',
-        step2: 'NEET-UG, AIIMS Paramedical/Nursing Entrance, State Medical CETs',
-        step3: 'BPT (Bachelor of Physiotherapy) or B.Sc. Nursing',
-        exams: ['neet_ug']
-    },
-    {
-        id: 'digital_marketing',
-        title: 'Digital Marketing Director / Growth Hacker',
-        category: 'commerce',
-        icon: '📢',
-        step1: 'Any Stream (Commerce, Humanities, or Science)',
-        step2: 'CUET-UG, SET (Symbiosis), MET (Manipal)',
-        step3: 'BBA in Digital Marketing, B.A. in Media & Mass Communication, or B.Com',
-        exams: ['cuet_ug']
-    },
-    {
-        id: 'ethical_hacker',
-        title: 'Ethical Hacker / Penetration Tester',
-        category: 'science',
-        icon: '💻',
-        step1: 'Science (PCM): Physics, Chemistry, Mathematics',
-        step2: 'JEE Main, CUET-UG, State CETs',
-        step3: 'B.Tech in Cybersecurity & Forensics, or B.Sc. in Computer Science',
-        exams: ['jee_mains', 'cuet_ug']
-    },
-    {
-        id: 'actuary',
-        title: 'Actuary (Insurance & Risk Analyst)',
-        category: 'commerce',
-        icon: '📊',
-        step1: 'Commerce or Science (Advanced Mathematics is strictly mandatory)',
-        step2: 'ACET (Actuarial Common Entrance Test), CUET-UG',
-        step3: 'B.Sc. in Actuarial Science, Statistics, or Mathematics + ACET Exams',
-        exams: ['cuet_ug']
-    },
-    {
-        id: 'hospitality',
-        title: 'Hospitality Manager / Hotel Administrator',
-        category: 'arts',
-        icon: '🏨',
-        step1: 'Any Stream (English is generally mandatory; strong communication skills required)',
-        step2: 'NCHMCT JEE, e-CHAT, CUET-UG',
-        step3: 'B.Sc. in Hospitality and Hotel Administration (HHA) or BHM',
-        exams: ['nchm_jee', 'cuet_ug']
-    },
-    {
-        id: 'tourism',
-        title: 'Tourism Strategist & Travel Manager',
-        category: 'arts',
-        icon: '🗺️',
-        step1: 'Any Stream (Commerce or Humanities preferred; geography or economics helps)',
-        step2: 'CUET-UG, University-specific entrance exams',
-        step3: 'BBA in Tourism & Travel Management, or B.A. in Tourism Studies',
-        exams: ['cuet_ug']
-    },
-    {
-        id: 'chef',
-        title: 'Executive Chef / Culinary Artist',
-        category: 'arts',
-        icon: '🍳',
-        step1: 'Any Stream (English is mandatory)',
-        step2: 'NCHMCT JEE, Institute-specific culinary aptitude tests',
-        step3: 'B.A. in Culinary Arts or BHM with Culinary Specialization',
-        exams: ['nchm_jee']
-    },
-    {
-        id: 'judge',
-        title: 'Judge / Litigation Lawyer',
-        category: 'arts',
-        icon: '🏛️',
-        step1: 'Any Stream (Humanities with Political Science/History provides a strong foundation)',
-        step2: 'CLAT, State Law CETs (for UG), followed by State Judicial Services Exam (PCS-J)',
-        step3: '5-Year Integrated LL.B. (BA LL.B. / BBA LL.B.)',
-        exams: ['clat']
-    }
-    ,
-    {
-        id: 'veterinarian',
-        title: 'Veterinarian (Veterinary Surgeon)',
-        category: 'science',
-        icon: '🐾',
-        step1: 'Science (PCB): Physics, Chemistry, Biology',
-        step2: 'NEET-UG, AIPVT (All India Pre-Veterinary Test), State Veterinary CETs',
-        step3: 'B.V.Sc & A.H. (Bachelor of Veterinary Science and Animal Husbandry)',
-        exams: ['neet_ug']
-    },
-    {
-        id: 'aerospace',
-        title: 'Aerospace Engineer',
-        category: 'science',
-        icon: '🚀',
-        step1: 'Science (PCM): Physics, Chemistry, Mathematics',
-        step2: 'JEE Main, JEE Advanced, BITSAT, IIST Entrance',
-        step3: 'B.Tech / B.E. in Aerospace or Aeronautical Engineering',
-        exams: ['jee_mains', 'jee_adv']
-    },
-    {
-        id: 'robotics',
-        title: 'Robotics & Mechatronics Engineer',
-        category: 'science',
-        icon: '🦾',
-        step1: 'Science (PCM): Physics, Chemistry, Mathematics',
-        step2: 'JEE Main, JEE Advanced, State CETs',
-        step3: 'B.Tech in Robotics / Mechatronics / Automation Engineering',
-        exams: ['jee_mains', 'jee_adv']
-    },
-    {
-        id: 'economist_policy',
-        title: 'Economist / Public Policy Analyst',
-        category: 'commerce',
-        icon: '📊',
-        step1: 'Commerce, Humanities, or Science (Mathematics is strictly mandatory for top colleges)',
-        step2: 'CUET-UG, SET (Symbiosis), NPAT',
-        step3: 'B.A. (Hons) or B.Sc. (Hons) in Economics',
-        exams: ['cuet_ug']
-    },
-    {
-        id: 'journalist',
-        title: 'Journalist / Mass Communication Specialist',
-        category: 'arts',
-        icon: '📰',
-        step1: 'Any Stream (Humanities preferred; strong reading and writing skills required)',
-        step2: 'CUET-UG, JMI Entrance Exam, IIMC Entrance (for PG), SET',
-        step3: 'B.A. in Journalism & Mass Communication (BJMC)',
-        exams: ['cuet_ug']
-    },
-    {
-        id: 'sustainability_consultant',
-        title: 'Sustainability Consultant / Climate Analyst',
-        category: 'science',
-        icon: '🌱',
-        step1: 'Science (PCB/PCM) for technical roles; Any Stream for policy roles',
-        step2: 'CUET-UG, University-specific entrance exams',
-        step3: 'B.Sc. in Environmental Science, or B.A. in Environmental Studies/Policy',
-        exams: ['cuet_ug']
-    },
-    {
-        id: 'sports_management',
-        title: 'Sports Management Professional',
-        category: 'commerce',
-        icon: '🏅',
-        step1: 'Any Stream',
-        step2: 'CUET-UG, SMAT (Sports Management Admission Test), IISM Entrance',
-        step3: 'BBA or B.Sc. in Sports Management',
-        exams: ['cuet_ug']
-    },
-    {
-        id: 'forensic_scientist',
-        title: 'Forensic Scientist',
-        category: 'science',
-        icon: '🔬',
-        step1: 'Science (PCB or PCM)',
-        step2: 'CUET-UG, NFAT (National Forensic Admission Test)',
-        step3: 'B.Sc. in Forensic Science',
-        exams: ['cuet_ug']
-    },
-    {
-        id: 'sports_marketing',
-        title: 'Sports Management & Marketing Professional',
-        category: 'commerce',
-        icon: '🏟️',
-        step1: 'Any Stream (Commerce or Humanities preferred for marketing and management)',
-        step2: 'CUET-UG, SMAT (Sports Management Admission Test), Institute-specific exams',
-        step3: 'BBA or B.Sc. in Sports Management',
-        exams: ['cuet_ug']
-    },
-    {
-        id: 'sports_data_analyst',
-        title: 'Sports Data & Performance Analyst',
-        category: 'science',
-        icon: '📈',
-        step1: 'Science (PCM) or Commerce with Mathematics (highly recommended)',
-        step2: 'CUET-UG, JEE Main (for Tech degrees), State CETs',
-        step3: 'B.Sc. in Sports Science, Data Science, or B.Tech',
-        exams: ['cuet_ug', 'jee_mains']
-    },
-    {
-        id: 'sports_medicine',
-        title: 'Sports Medicine / Physiotherapist',
-        category: 'science',
-        icon: '🏃',
-        step1: 'Science (PCB): Physics, Chemistry, Biology',
-        step2: 'NEET-UG, State Paramedical/Medical CETs',
-        step3: 'BPT (Bachelor of Physiotherapy) or MBBS followed by MD in Sports Medicine',
-        exams: ['neet_ug']
-    },
-    {
-        id: 'csr_manager',
-        title: 'CSR (Corporate Social Responsibility) Manager',
-        category: 'commerce',
-        icon: '🤝',
-        step1: 'Any Stream (Humanities or Commerce provides a strong foundation)',
-        step2: 'CUET-UG (followed by MSW or MBA entrances like CAT)',
-        step3: 'BSW (Bachelor of Social Work), BBA, or B.A. in Social Sciences',
-        exams: ['cuet_ug']
-    },
-    {
-        id: 'psychiatric_social_worker',
-        title: 'Medical & Psychiatric Social Worker',
-        category: 'arts',
-        icon: '🧠',
-        step1: 'Any Stream (Humanities with Psychology or Sociology is highly beneficial)',
-        step2: 'CUET-UG, University-specific BSW entrances',
-        step3: 'BSW followed by MSW (Master of Social Work) with Psychiatric Specialization',
-        exams: ['cuet_ug']
-    },
-    {
-        id: 'm_and_e_officer',
-        title: 'Monitoring & Evaluation (M&E) Officer',
-        category: 'arts',
-        icon: '📋',
-        step1: 'Any Stream (Mathematics or Statistics is critical for data analysis)',
-        step2: 'CUET-UG, ISI Admission Test',
-        step3: 'B.A. / B.Sc. in Economics, Statistics, or Development Studies',
-        exams: ['cuet_ug']
-    },
-    {
-        id: 'international_dev',
-        title: 'International Development Professional (UN, World Bank)',
-        category: 'arts',
-        icon: '🌐',
-        step1: 'Any Stream (Humanities with Political Science or Economics preferred)',
-        step2: 'CUET-UG',
-        step3: 'B.A. in International Relations, Political Science, or Development Studies',
-        exams: ['cuet_ug']
-    }
-];
+        const PATHFINDER_PATHWAYS = [
+            {
+                id: 'doctor',
+                title: 'Medical Specialist / Surgeon (Doctor)',
+                category: 'science',
+                icon: '🩺',
+                step1: 'Science (PCB): Physics, Chemistry, Biology',
+                step2: 'NEET-UG (followed by NEET-PG / INI-CET for specialization)',
+                step3: 'MBBS (followed by MD / MS specialization)',
+                exams: ['neet_ug']
+            },
+            {
+                id: 'ai_ml',
+                title: 'AI & Machine Learning Engineer',
+                category: 'science',
+                icon: '🤖',
+                step1: 'Science (PCM): Physics, Chemistry, Mathematics',
+                step2: 'JEE Main, JEE Advanced, BITSAT, State CETs',
+                step3: 'B.Tech / B.E. in Computer Science, AI & ML, or Data Science',
+                exams: ['jee_mains', 'jee_adv']
+            },
+            {
+                id: 'data_scientist',
+                title: 'Data Scientist / Business Analyst',
+                category: 'science',
+                icon: '📈',
+                step1: 'Science (PCM) or Commerce with Mathematics',
+                step2: 'ISI Admission Test, CUET-UG, JEE Main',
+                step3: 'B.Stat / B.Math, B.Sc. in Data Science, or B.Tech',
+                exams: ['cuet_ug', 'jee_mains']
+            },
+            {
+                id: 'cybersecurity',
+                title: 'Cybersecurity & Cloud Architect',
+                category: 'science',
+                icon: '🛡️',
+                step1: 'Science (PCM) for B.Tech; Any stream (preferably with Maths/CS) for BCA',
+                step2: 'JEE Main, CUET-UG, State CETs',
+                step3: 'B.Tech in CSE / Cybersecurity / Cloud Computing, or BCA',
+                exams: ['jee_mains', 'cuet_ug']
+            },
+            {
+                id: 'biotech',
+                title: 'Biotech & Genomics Researcher',
+                category: 'science',
+                icon: '🧬',
+                step1: 'Science (PCB or PCMB) (PCMB keeps both engineering and pure biology open)',
+                step2: 'NEET-UG, JEE Main, CUET-UG, IAT (IISER)',
+                step3: 'B.Tech or B.Sc. in Biotechnology / Genetics',
+                exams: ['neet_ug', 'jee_mains', 'cuet_ug', 'iat']
+            },
+            {
+                id: 'ca',
+                title: 'Chartered Accountant (CA)',
+                category: 'commerce',
+                icon: '📑',
+                step1: 'Commerce (Accountancy, Business Studies, Economics; Mathematics strongly recommended)',
+                step2: 'ICAI CA Foundation, CUET-UG (for the degree)',
+                step3: 'CA Professional Certification + B.Com (Hons)',
+                exams: ['ca', 'cuet_ug']
+            },
+            {
+                id: 'investment_banker',
+                title: 'Investment Banker / Financial Analyst',
+                category: 'commerce',
+                icon: '💼',
+                step1: 'Commerce or Science (Mathematics is highly critical for financial modeling)',
+                step2: 'CUET-UG (followed by CAT/GMAT/CFA exams)',
+                step3: 'BBA / B.Com Finance + CFA, or UG + MBA Finance',
+                exams: ['cuet_ug', 'cat']
+            },
+            {
+                id: 'product_manager',
+                title: 'Product Manager / Management Consultant',
+                category: 'commerce',
+                icon: '📊',
+                step1: 'Any Stream (Commerce, Science, or Humanities; Mathematics helps clear aptitude tests)',
+                step2: 'IPMAT (IIMs), JIPMAT, CUET-UG (followed by CAT)',
+                step3: 'Integrated BBA + MBA (IPM) or UG Degree + MBA',
+                exams: ['ipmat', 'cuet_ug', 'cat']
+            },
+            {
+                id: 'corporate_lawyer',
+                title: 'Corporate Lawyer',
+                category: 'arts',
+                icon: '⚖️',
+                step1: 'Any Stream (Humanities, Commerce, or Science)',
+                step2: 'CLAT, AILET, LSAT India, State Law CETs',
+                step3: '5-Year Integrated LL.B. (BA LL.B. / BBA LL.B. / B.Com LL.B.)',
+                exams: ['clat', 'ailet']
+            },
+            {
+                id: 'ui_ux',
+                title: 'UI/UX & Digital Product Designer',
+                category: 'arts',
+                icon: '🎨',
+                step1: 'Any Stream (Science, Commerce, or Humanities; Fine Arts/Design is helpful but optional)',
+                step2: 'UCEED (for IITs), NID DAT, NIFT Entrance',
+                step3: 'B.Des (Bachelor of Design) in Interaction / Communication Design',
+                exams: ['uceed', 'nid_dat', 'nift']
+            },
+            {
+                id: 'renewable_energy',
+                title: 'Renewable Energy & EV Engineer',
+                category: 'science',
+                icon: '⚡',
+                step1: 'Science (PCM): Physics, Chemistry, Mathematics',
+                step2: 'JEE Main, JEE Advanced, State CETs',
+                step3: 'B.Tech in Electrical, Mechanical, or Renewable Energy Engineering',
+                exams: ['jee_mains', 'jee_adv']
+            },
+            {
+                id: 'commercial_pilot',
+                title: 'Commercial Pilot / Aviation Strategist',
+                category: 'science',
+                icon: '✈️',
+                step1: 'Science (PCM): Physics, Chemistry, Mathematics (Mandatory for CPL)',
+                step2: 'IGRUA Entrance Exam, NDA (for defense route), DGCA Medicals',
+                step3: 'Commercial Pilot License (CPL) training + B.Sc. Aviation',
+                exams: ['nda_na']
+            },
+            {
+                id: 'architect',
+                title: 'Architect / Urban Planner',
+                category: 'science',
+                icon: '📐',
+                step1: 'Science (PCM): Physics, Chemistry, Mathematics',
+                step2: 'NATA (National Aptitude Test in Architecture), JEE Main (Paper 2)',
+                step3: 'B.Arch (Bachelor of Architecture) or B.Plan',
+                exams: ['nata', 'jee_mains']
+            },
+            {
+                id: 'psychologist',
+                title: 'Clinical Psychologist / Therapist',
+                category: 'arts',
+                icon: '🧠',
+                step1: 'Any Stream (Humanities with Psychology, or Science with Biology preferred)',
+                step2: 'CUET-UG, Christ University Entrance Test, Jamia Millia Islamia Entrance',
+                step3: 'B.A. or B.Sc. in Psychology (followed by M.A. and RCI-licensed M.Phil/Psy.D)',
+                exams: ['cuet_ug']
+            },
+            {
+                id: 'blockchain',
+                title: 'Blockchain & Web3 Developer',
+                category: 'science',
+                icon: '🔗',
+                step1: 'Science (PCM): Physics, Chemistry, Mathematics',
+                step2: 'JEE Main, CUET-UG, BITSAT, State Engineering CETs',
+                step3: 'B.Tech in CSE / IT, or BCA (with certifications in Solidity/Cryptography)',
+                exams: ['jee_mains', 'cuet_ug']
+            },
+            {
+                id: 'supply_chain',
+                title: 'Supply Chain & Logistics Manager',
+                category: 'commerce',
+                icon: '📦',
+                step1: 'Any Stream (Commerce or Science with Mathematics strongly preferred)',
+                step2: 'CUET-UG, IPMAT, JIPMAT, followed by CAT/XAT',
+                step3: 'BBA in Supply Chain Management / B.Com, followed by MBA in Operations',
+                exams: ['cuet_ug', 'ipmat', 'cat', 'xat']
+            },
+            {
+                id: 'game_developer',
+                title: 'Game Designer & Developer',
+                category: 'science',
+                icon: '🎮',
+                step1: 'Any Stream for Design; Science (PCM) for Development',
+                step2: 'UCEED, NID DAT (for Design), JEE Main (for Tech)',
+                step3: 'B.Tech CSE (Game Tech) for Developers; B.Des / B.Sc. Animation for Designers',
+                exams: ['uceed', 'nid_dat', 'jee_mains']
+            },
+            {
+                id: 'allied_health',
+                title: 'Allied Health (Physiotherapist / Advanced Nurse)',
+                category: 'science',
+                icon: '🏥',
+                step1: 'Science (PCB): Physics, Chemistry, Biology',
+                step2: 'NEET-UG, AIIMS Paramedical/Nursing Entrance, State Medical CETs',
+                step3: 'BPT (Bachelor of Physiotherapy) or B.Sc. Nursing',
+                exams: ['neet_ug']
+            },
+            {
+                id: 'digital_marketing',
+                title: 'Digital Marketing Director / Growth Hacker',
+                category: 'commerce',
+                icon: '📢',
+                step1: 'Any Stream (Commerce, Humanities, or Science)',
+                step2: 'CUET-UG, SET (Symbiosis), MET (Manipal)',
+                step3: 'BBA in Digital Marketing, B.A. in Media & Mass Communication, or B.Com',
+                exams: ['cuet_ug']
+            },
+            {
+                id: 'ethical_hacker',
+                title: 'Ethical Hacker / Penetration Tester',
+                category: 'science',
+                icon: '💻',
+                step1: 'Science (PCM): Physics, Chemistry, Mathematics',
+                step2: 'JEE Main, CUET-UG, State CETs',
+                step3: 'B.Tech in Cybersecurity & Forensics, or B.Sc. in Computer Science',
+                exams: ['jee_mains', 'cuet_ug']
+            },
+            {
+                id: 'actuary',
+                title: 'Actuary (Insurance & Risk Analyst)',
+                category: 'commerce',
+                icon: '📊',
+                step1: 'Commerce or Science (Advanced Mathematics is strictly mandatory)',
+                step2: 'ACET (Actuarial Common Entrance Test), CUET-UG',
+                step3: 'B.Sc. in Actuarial Science, Statistics, or Mathematics + ACET Exams',
+                exams: ['cuet_ug']
+            },
+            {
+                id: 'hospitality',
+                title: 'Hospitality Manager / Hotel Administrator',
+                category: 'arts',
+                icon: '🏨',
+                step1: 'Any Stream (English is generally mandatory; strong communication skills required)',
+                step2: 'NCHMCT JEE, e-CHAT, CUET-UG',
+                step3: 'B.Sc. in Hospitality and Hotel Administration (HHA) or BHM',
+                exams: ['nchm_jee', 'cuet_ug']
+            },
+            {
+                id: 'tourism',
+                title: 'Tourism Strategist & Travel Manager',
+                category: 'arts',
+                icon: '🗺️',
+                step1: 'Any Stream (Commerce or Humanities preferred; geography or economics helps)',
+                step2: 'CUET-UG, University-specific entrance exams',
+                step3: 'BBA in Tourism & Travel Management, or B.A. in Tourism Studies',
+                exams: ['cuet_ug']
+            },
+            {
+                id: 'chef',
+                title: 'Executive Chef / Culinary Artist',
+                category: 'arts',
+                icon: '🍳',
+                step1: 'Any Stream (English is mandatory)',
+                step2: 'NCHMCT JEE, Institute-specific culinary aptitude tests',
+                step3: 'B.A. in Culinary Arts or BHM with Culinary Specialization',
+                exams: ['nchm_jee']
+            },
+            {
+                id: 'judge',
+                title: 'Judge / Litigation Lawyer',
+                category: 'arts',
+                icon: '🏛️',
+                step1: 'Any Stream (Humanities with Political Science/History provides a strong foundation)',
+                step2: 'CLAT, State Law CETs (for UG), followed by State Judicial Services Exam (PCS-J)',
+                step3: '5-Year Integrated LL.B. (BA LL.B. / BBA LL.B.)',
+                exams: ['clat']
+            }
+            ,
+            {
+                id: 'veterinarian',
+                title: 'Veterinarian (Veterinary Surgeon)',
+                category: 'science',
+                icon: '🐾',
+                step1: 'Science (PCB): Physics, Chemistry, Biology',
+                step2: 'NEET-UG, AIPVT (All India Pre-Veterinary Test), State Veterinary CETs',
+                step3: 'B.V.Sc & A.H. (Bachelor of Veterinary Science and Animal Husbandry)',
+                exams: ['neet_ug']
+            },
+            {
+                id: 'aerospace',
+                title: 'Aerospace Engineer',
+                category: 'science',
+                icon: '🚀',
+                step1: 'Science (PCM): Physics, Chemistry, Mathematics',
+                step2: 'JEE Main, JEE Advanced, BITSAT, IIST Entrance',
+                step3: 'B.Tech / B.E. in Aerospace or Aeronautical Engineering',
+                exams: ['jee_mains', 'jee_adv']
+            },
+            {
+                id: 'robotics',
+                title: 'Robotics & Mechatronics Engineer',
+                category: 'science',
+                icon: '🦾',
+                step1: 'Science (PCM): Physics, Chemistry, Mathematics',
+                step2: 'JEE Main, JEE Advanced, State CETs',
+                step3: 'B.Tech in Robotics / Mechatronics / Automation Engineering',
+                exams: ['jee_mains', 'jee_adv']
+            },
+            {
+                id: 'economist_policy',
+                title: 'Economist / Public Policy Analyst',
+                category: 'commerce',
+                icon: '📊',
+                step1: 'Commerce, Humanities, or Science (Mathematics is strictly mandatory for top colleges)',
+                step2: 'CUET-UG, SET (Symbiosis), NPAT',
+                step3: 'B.A. (Hons) or B.Sc. (Hons) in Economics',
+                exams: ['cuet_ug']
+            },
+            {
+                id: 'journalist',
+                title: 'Journalist / Mass Communication Specialist',
+                category: 'arts',
+                icon: '📰',
+                step1: 'Any Stream (Humanities preferred; strong reading and writing skills required)',
+                step2: 'CUET-UG, JMI Entrance Exam, IIMC Entrance (for PG), SET',
+                step3: 'B.A. in Journalism & Mass Communication (BJMC)',
+                exams: ['cuet_ug']
+            },
+            {
+                id: 'sustainability_consultant',
+                title: 'Sustainability Consultant / Climate Analyst',
+                category: 'science',
+                icon: '🌱',
+                step1: 'Science (PCB/PCM) for technical roles; Any Stream for policy roles',
+                step2: 'CUET-UG, University-specific entrance exams',
+                step3: 'B.Sc. in Environmental Science, or B.A. in Environmental Studies/Policy',
+                exams: ['cuet_ug']
+            },
+            {
+                id: 'sports_management',
+                title: 'Sports Management Professional',
+                category: 'commerce',
+                icon: '🏅',
+                step1: 'Any Stream',
+                step2: 'CUET-UG, SMAT (Sports Management Admission Test), IISM Entrance',
+                step3: 'BBA or B.Sc. in Sports Management',
+                exams: ['cuet_ug']
+            },
+            {
+                id: 'forensic_scientist',
+                title: 'Forensic Scientist',
+                category: 'science',
+                icon: '🔬',
+                step1: 'Science (PCB or PCM)',
+                step2: 'CUET-UG, NFAT (National Forensic Admission Test)',
+                step3: 'B.Sc. in Forensic Science',
+                exams: ['cuet_ug']
+            },
+            {
+                id: 'sports_marketing',
+                title: 'Sports Management & Marketing Professional',
+                category: 'commerce',
+                icon: '🏟️',
+                step1: 'Any Stream (Commerce or Humanities preferred for marketing and management)',
+                step2: 'CUET-UG, SMAT (Sports Management Admission Test), Institute-specific exams',
+                step3: 'BBA or B.Sc. in Sports Management',
+                exams: ['cuet_ug']
+            },
+            {
+                id: 'sports_data_analyst',
+                title: 'Sports Data & Performance Analyst',
+                category: 'science',
+                icon: '📈',
+                step1: 'Science (PCM) or Commerce with Mathematics (highly recommended)',
+                step2: 'CUET-UG, JEE Main (for Tech degrees), State CETs',
+                step3: 'B.Sc. in Sports Science, Data Science, or B.Tech',
+                exams: ['cuet_ug', 'jee_mains']
+            },
+            {
+                id: 'sports_medicine',
+                title: 'Sports Medicine / Physiotherapist',
+                category: 'science',
+                icon: '🏃',
+                step1: 'Science (PCB): Physics, Chemistry, Biology',
+                step2: 'NEET-UG, State Paramedical/Medical CETs',
+                step3: 'BPT (Bachelor of Physiotherapy) or MBBS followed by MD in Sports Medicine',
+                exams: ['neet_ug']
+            },
+            {
+                id: 'csr_manager',
+                title: 'CSR (Corporate Social Responsibility) Manager',
+                category: 'commerce',
+                icon: '🤝',
+                step1: 'Any Stream (Humanities or Commerce provides a strong foundation)',
+                step2: 'CUET-UG (followed by MSW or MBA entrances like CAT)',
+                step3: 'BSW (Bachelor of Social Work), BBA, or B.A. in Social Sciences',
+                exams: ['cuet_ug']
+            },
+            {
+                id: 'psychiatric_social_worker',
+                title: 'Medical & Psychiatric Social Worker',
+                category: 'arts',
+                icon: '🧠',
+                step1: 'Any Stream (Humanities with Psychology or Sociology is highly beneficial)',
+                step2: 'CUET-UG, University-specific BSW entrances',
+                step3: 'BSW followed by MSW (Master of Social Work) with Psychiatric Specialization',
+                exams: ['cuet_ug']
+            },
+            {
+                id: 'm_and_e_officer',
+                title: 'Monitoring & Evaluation (M&E) Officer',
+                category: 'arts',
+                icon: '📋',
+                step1: 'Any Stream (Mathematics or Statistics is critical for data analysis)',
+                step2: 'CUET-UG, ISI Admission Test',
+                step3: 'B.A. / B.Sc. in Economics, Statistics, or Development Studies',
+                exams: ['cuet_ug']
+            },
+            {
+                id: 'international_dev',
+                title: 'International Development Professional (UN, World Bank)',
+                category: 'arts',
+                icon: '🌐',
+                step1: 'Any Stream (Humanities with Political Science or Economics preferred)',
+                step2: 'CUET-UG',
+                step3: 'B.A. in International Relations, Political Science, or Development Studies',
+                exams: ['cuet_ug']
+            }
+        ];
 
-const PATHFINDER_ROLES = {
-    science: [
-        'Doctor', 'Engineer', 'Nurse', 'Scientist', 'Lab technician', 'Biotechnologist', 
-        'Microbiologist', 'Genetecist', 'Physicist', 'Chemist', 'Forensic Scientist', 
-        'Marine Biologist', 'Veterinarian', 'Radiologist', 'Nutritionist/ Dietitian', 'Science Writer',
-        'Software Developer', 'Web Developer', 'App Developer', 'Data Engineer', 'Data Analyst', 
-        'Machine Learning', 'Artificial Intelligence Engineer', 'Cybersecurity', 'IT support', 
-        'DevOps Engineer', 'UI/UX Designer', 'Game Developer', 'Data Scientist', 'Statistician', 
-        'Actuary', 'Cryptographer', 'Quantitative Analyst', 'Mathematician'
-    ],
-    commerce: [
-        'Chartered Accountant', 'Company Secretary', 'Cost & management Accountant', 
-        'Investment Banker', 'Financial Analyst', 'Auditor', 'Economist', 'HR', 
-        'Marketing', 'Insurance', 'Tax Consultant', 'Risk Manager', 'Digital Marketing'
-    ],
-    arts: [
-        'Social Worker', 'Journalist', 'Content Writer', 'Editor', 'Archaelogist', 
-        'Psychologist', 'PR officer', 'Event Management', 'Museum Curator', 'Historian', 
-        'Sociologist', 'Human Rights Advocate', 'Lawyer', 'Poet/Author', 'Scriptwriter', 
-        'Proofreader', 'Climate Policy Analyst', 'Sports Management Professional', 
-        'Esports Manager', 'Aviation Management', 'Travel and tourism', 'Disaster management', 
-        'Urban Planner', 'Policy analyst', 'Social Entrepreneurship'
-    ]
-};
+        const PATHFINDER_ROLES = {
+            science: [
+                'Doctor', 'Engineer', 'Nurse', 'Scientist', 'Lab technician', 'Biotechnologist',
+                'Microbiologist', 'Genetecist', 'Physicist', 'Chemist', 'Forensic Scientist',
+                'Marine Biologist', 'Veterinarian', 'Radiologist', 'Nutritionist/ Dietitian', 'Science Writer',
+                'Software Developer', 'Web Developer', 'App Developer', 'Data Engineer', 'Data Analyst',
+                'Machine Learning', 'Artificial Intelligence Engineer', 'Cybersecurity', 'IT support',
+                'DevOps Engineer', 'UI/UX Designer', 'Game Developer', 'Data Scientist', 'Statistician',
+                'Actuary', 'Cryptographer', 'Quantitative Analyst', 'Mathematician'
+            ],
+            commerce: [
+                'Chartered Accountant', 'Company Secretary', 'Cost & management Accountant',
+                'Investment Banker', 'Financial Analyst', 'Auditor', 'Economist', 'HR',
+                'Marketing', 'Insurance', 'Tax Consultant', 'Risk Manager', 'Digital Marketing'
+            ],
+            arts: [
+                'Social Worker', 'Journalist', 'Content Writer', 'Editor', 'Archaelogist',
+                'Psychologist', 'PR officer', 'Event Management', 'Museum Curator', 'Historian',
+                'Sociologist', 'Human Rights Advocate', 'Lawyer', 'Poet/Author', 'Scriptwriter',
+                'Proofreader', 'Climate Policy Analyst', 'Sports Management Professional',
+                'Esports Manager', 'Aviation Management', 'Travel and tourism', 'Disaster management',
+                'Urban Planner', 'Policy analyst', 'Social Entrepreneurship'
+            ]
+        };
 
-// Flowchart Navigation Stack State
-let fcStack = [];
+        // Flowchart Navigation Stack State
+        let fcStack = [];
 
-function fcPush(id, label, icon) {
-    fcStack.push({ id, label, icon: icon || '📍' });
-    renderFlowchart();
-    const stage = document.getElementById('flowchartStage');
-    if (stage) {
-        stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-    if (typeof sendHeightToParent === 'function') sendHeightToParent();
-}
+        function fcPush(id, label, icon) {
+            fcStack.push({ id, label, icon: icon || '📍' });
+            renderFlowchart();
+            const stage = document.getElementById('flowchartStage');
+            if (stage) {
+                stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+            if (typeof sendHeightToParent === 'function') sendHeightToParent();
+        }
 
-function flowchartGoBack() {
-    if (fcStack.length > 0) {
-        fcStack.pop();
-        renderFlowchart();
-    }
-    if (typeof sendHeightToParent === 'function') sendHeightToParent();
-}
+        function flowchartGoBack() {
+            if (fcStack.length > 0) {
+                fcStack.pop();
+                renderFlowchart();
+            }
+            if (typeof sendHeightToParent === 'function') sendHeightToParent();
+        }
 
-function flowchartReset() {
-    fcStack = [];
-    renderFlowchart();
-    if (typeof sendHeightToParent === 'function') sendHeightToParent();
-}
+        function flowchartReset() {
+            fcStack = [];
+            renderFlowchart();
+            if (typeof sendHeightToParent === 'function') sendHeightToParent();
+        }
 
-function flowchartJumpTo(index) {
-    if (index < 0) {
-        fcStack = [];
-    } else {
-        fcStack = fcStack.slice(0, index + 1);
-    }
-    renderFlowchart();
-    if (typeof sendHeightToParent === 'function') sendHeightToParent();
-}
+        function flowchartJumpTo(index) {
+            if (index < 0) {
+                fcStack = [];
+            } else {
+                fcStack = fcStack.slice(0, index + 1);
+            }
+            renderFlowchart();
+            if (typeof sendHeightToParent === 'function') sendHeightToParent();
+        }
 
-function renderBreadcrumbs() {
-    const nav = document.getElementById('flowchartBreadcrumbs');
-    if (!nav) return;
+        function renderBreadcrumbs() {
+            const nav = document.getElementById('flowchartBreadcrumbs');
+            if (!nav) return;
 
-    let html = `
+            let html = `
         <button type="button" onclick="flowchartReset()" class="hover:text-site-primary dark:hover:text-blue-400 font-bold transition flex items-center space-x-1" aria-label="Flowchart Start Here">
             <span>🏠</span><span>Start Here</span>
         </button>
     `;
 
-    fcStack.forEach((item, idx) => {
-        const isLast = idx === fcStack.length - 1;
-        html += `
+            fcStack.forEach((item, idx) => {
+                const isLast = idx === fcStack.length - 1;
+                html += `
             <span class="text-slate-300 dark:text-slate-600">/</span>
             <button type="button" onclick="flowchartJumpTo(${idx})" class="${isLast ? 'text-site-primary dark:text-blue-400 font-extrabold cursor-default' : 'hover:text-site-primary dark:hover:text-blue-400 font-medium transition'}" ${isLast ? 'aria-current="step"' : ''}>
                 <span>${item.icon ? item.icon + ' ' : ''}${item.label}</span>
             </button>
         `;
-    });
+            });
 
-    nav.innerHTML = html;
+            nav.innerHTML = html;
 
-    const backBtn = document.getElementById('fcBackBtn');
-    const resetBtn = document.getElementById('fcResetBtn');
-    if (backBtn) {
-        backBtn.classList.toggle('hidden', fcStack.length === 0);
-    }
-    if (resetBtn) {
-        resetBtn.classList.toggle('hidden', fcStack.length === 0);
-    }
-}
+            const backBtn = document.getElementById('fcBackBtn');
+            const resetBtn = document.getElementById('fcResetBtn');
+            if (backBtn) {
+                backBtn.classList.toggle('hidden', fcStack.length === 0);
+            }
+            if (resetBtn) {
+                resetBtn.classList.toggle('hidden', fcStack.length === 0);
+            }
+        }
 
-function renderFlowchart() {
-    renderBreadcrumbs();
-    const stage = document.getElementById('flowchartStage');
-    if (!stage) return;
+        function renderFlowchart() {
+            renderBreadcrumbs();
+            const stage = document.getElementById('flowchartStage');
+            if (!stage) return;
 
-    // ROOT LEVEL: Exactly 3 Starting Options as requested
-    if (fcStack.length === 0) {
-        stage.innerHTML = `
+            // ROOT LEVEL: Exactly 3 Starting Options as requested
+            if (fcStack.length === 0) {
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="text-center max-w-2xl mx-auto space-y-2">
                     <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-300 inline-block">
@@ -5379,28 +5849,28 @@ function renderFlowchart() {
                 </div>
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    const currentStep = fcStack[fcStack.length - 1];
+            const currentStep = fcStack[fcStack.length - 1];
 
-    // EXAM DETAIL VIEW
-    if (currentStep.id.startsWith('exam_')) {
-        const examId = currentStep.id.replace('exam_', '');
-        renderExamDetailView(stage, examId);
-        return;
-    }
+            // EXAM DETAIL VIEW
+            if (currentStep.id.startsWith('exam_')) {
+                const examId = currentStep.id.replace('exam_', '');
+                renderExamDetailView(stage, examId);
+                return;
+            }
 
-    // PATHWAY DETAIL VIEW
-    if (currentStep.id.startsWith('pathway_')) {
-        const pathwayId = currentStep.id.replace('pathway_', '');
-        renderPathwayDetailView(stage, pathwayId);
-        return;
-    }
+            // PATHWAY DETAIL VIEW
+            if (currentStep.id.startsWith('pathway_')) {
+                const pathwayId = currentStep.id.replace('pathway_', '');
+                renderPathwayDetailView(stage, pathwayId);
+                return;
+            }
 
-    // LEVEL 1: HIGHER SECONDARY
-    if (currentStep.id === 'higher_secondary') {
-        stage.innerHTML = `
+            // LEVEL 1: HIGHER SECONDARY
+            if (currentStep.id === 'higher_secondary') {
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4">
                     <span class="text-xs font-bold uppercase tracking-wider text-site-primary dark:text-blue-400">Gateway 1</span>
@@ -5505,12 +5975,12 @@ function renderFlowchart() {
                 </div>
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 1: GRADUATION
-    if (currentStep.id === 'graduation') {
-        stage.innerHTML = `
+            // LEVEL 1: GRADUATION
+            if (currentStep.id === 'graduation') {
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4">
                     <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Gateway 2</span>
@@ -5579,12 +6049,12 @@ function renderFlowchart() {
                 </div>
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 1: POST-GRADUATION
-    if (currentStep.id === 'post_graduation') {
-        stage.innerHTML = `
+            // LEVEL 1: POST-GRADUATION
+            if (currentStep.id === 'post_graduation') {
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4">
                     <span class="text-xs font-bold uppercase tracking-wider text-purple-600 dark:text-purple-400">Gateway 3</span>
@@ -5687,16 +6157,16 @@ function renderFlowchart() {
                 </div>
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 2: SCIENCE STREAM (Higher Secondary) - SELECTION MENU
-    if (currentStep.id === 'hs_science') {
-        const scienceExamIds = ['neet_ug', 'jee_mains', 'jee_adv', 'iat', 'nest', 'nata', 'uceed', 'nid_dat', 'cuet_ug', 'nda_na', 'nift', 'ipmat', 'nchm_jee', 'ncet'];
-        const sciencePathways = PATHFINDER_PATHWAYS.filter(p => p.category === 'science');
-        const scienceRoles = PATHFINDER_ROLES.science;
+            // LEVEL 2: SCIENCE STREAM (Higher Secondary) - SELECTION MENU
+            if (currentStep.id === 'hs_science') {
+                const scienceExamIds = ['neet_ug', 'jee_mains', 'jee_adv', 'iat', 'nest', 'nata', 'uceed', 'nid_dat', 'cuet_ug', 'nda_na', 'nift', 'ipmat', 'nchm_jee', 'ncet'];
+                const sciencePathways = PATHFINDER_PATHWAYS.filter(p => p.category === 'science');
+                const scienceRoles = PATHFINDER_ROLES.science;
 
-        stage.innerHTML = `
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4">
                     <span class="text-xs font-bold uppercase tracking-wider text-site-primary dark:text-blue-400">Higher Secondary Stream</span>
@@ -5759,13 +6229,13 @@ function renderFlowchart() {
                 </div>
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 3: SCIENCE ENTRANCE EXAMINATIONS
-    if (currentStep.id === 'hs_science_exams') {
-        const scienceExamIds = ['neet_ug', 'jee_mains', 'jee_adv', 'iat', 'nest', 'nata', 'uceed', 'nid_dat', 'cuet_ug', 'nda_na', 'nift', 'ipmat', 'nchm_jee', 'ncet'];
-        stage.innerHTML = `
+            // LEVEL 3: SCIENCE ENTRANCE EXAMINATIONS
+            if (currentStep.id === 'hs_science_exams') {
+                const scienceExamIds = ['neet_ug', 'jee_mains', 'jee_adv', 'iat', 'nest', 'nata', 'uceed', 'nid_dat', 'cuet_ug', 'nda_na', 'nift', 'ipmat', 'nchm_jee', 'ncet'];
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
                     <div>
@@ -5785,13 +6255,13 @@ function renderFlowchart() {
                 ${renderExamGrid(scienceExamIds)}
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 3: SCIENCE STEP-BY-STEP CAREER PATHWAYS
-    if (currentStep.id === 'hs_science_pathways') {
-        const sciencePathways = PATHFINDER_PATHWAYS.filter(p => p.category === 'science');
-        stage.innerHTML = `
+            // LEVEL 3: SCIENCE STEP-BY-STEP CAREER PATHWAYS
+            if (currentStep.id === 'hs_science_pathways') {
+                const sciencePathways = PATHFINDER_PATHWAYS.filter(p => p.category === 'science');
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
                     <div>
@@ -5811,13 +6281,13 @@ function renderFlowchart() {
                 ${renderPathwayGrid(sciencePathways)}
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 3: SCIENCE CAREERS DIRECTORY
-    if (currentStep.id === 'hs_science_roles') {
-        const scienceRoles = PATHFINDER_ROLES.science;
-        stage.innerHTML = `
+            // LEVEL 3: SCIENCE CAREERS DIRECTORY
+            if (currentStep.id === 'hs_science_roles') {
+                const scienceRoles = PATHFINDER_ROLES.science;
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
                     <div>
@@ -5837,16 +6307,16 @@ function renderFlowchart() {
                 ${renderRolesList(scienceRoles, 'blue')}
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 2: COMMERCE STREAM (Higher Secondary) - SELECTION MENU
-    if (currentStep.id === 'hs_commerce') {
-        const commExamIds = ['cuet_ug', 'ipmat', 'ca', 'clat', 'ailet', 'nid_dat', 'uceed', 'nift', 'nchm_jee', 'ncet', 'rrb_ntpc'];
-        const commPathways = PATHFINDER_PATHWAYS.filter(p => p.category === 'commerce');
-        const commRoles = PATHFINDER_ROLES.commerce;
+            // LEVEL 2: COMMERCE STREAM (Higher Secondary) - SELECTION MENU
+            if (currentStep.id === 'hs_commerce') {
+                const commExamIds = ['cuet_ug', 'ipmat', 'ca', 'clat', 'ailet', 'nid_dat', 'uceed', 'nift', 'nchm_jee', 'ncet', 'rrb_ntpc'];
+                const commPathways = PATHFINDER_PATHWAYS.filter(p => p.category === 'commerce');
+                const commRoles = PATHFINDER_ROLES.commerce;
 
-        stage.innerHTML = `
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4">
                     <span class="text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">Higher Secondary Stream</span>
@@ -5909,13 +6379,13 @@ function renderFlowchart() {
                 </div>
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 3: COMMERCE ENTRANCE EXAMINATIONS
-    if (currentStep.id === 'hs_commerce_exams') {
-        const commExamIds = ['cuet_ug', 'ipmat', 'ca', 'clat', 'ailet', 'nid_dat', 'uceed', 'nift', 'nchm_jee', 'ncet', 'rrb_ntpc'];
-        stage.innerHTML = `
+            // LEVEL 3: COMMERCE ENTRANCE EXAMINATIONS
+            if (currentStep.id === 'hs_commerce_exams') {
+                const commExamIds = ['cuet_ug', 'ipmat', 'ca', 'clat', 'ailet', 'nid_dat', 'uceed', 'nift', 'nchm_jee', 'ncet', 'rrb_ntpc'];
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
                     <div>
@@ -5935,13 +6405,13 @@ function renderFlowchart() {
                 ${renderExamGrid(commExamIds)}
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 3: COMMERCE STEP-BY-STEP CAREER PATHWAYS
-    if (currentStep.id === 'hs_commerce_pathways') {
-        const commPathways = PATHFINDER_PATHWAYS.filter(p => p.category === 'commerce');
-        stage.innerHTML = `
+            // LEVEL 3: COMMERCE STEP-BY-STEP CAREER PATHWAYS
+            if (currentStep.id === 'hs_commerce_pathways') {
+                const commPathways = PATHFINDER_PATHWAYS.filter(p => p.category === 'commerce');
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
                     <div>
@@ -5961,13 +6431,13 @@ function renderFlowchart() {
                 ${renderPathwayGrid(commPathways)}
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 3: COMMERCE CAREERS DIRECTORY
-    if (currentStep.id === 'hs_commerce_roles') {
-        const commRoles = PATHFINDER_ROLES.commerce;
-        stage.innerHTML = `
+            // LEVEL 3: COMMERCE CAREERS DIRECTORY
+            if (currentStep.id === 'hs_commerce_roles') {
+                const commRoles = PATHFINDER_ROLES.commerce;
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
                     <div>
@@ -5987,16 +6457,16 @@ function renderFlowchart() {
                 ${renderRolesList(commRoles, 'amber')}
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 2: ARTS & HUMANITIES STREAM (Higher Secondary) - SELECTION MENU
-    if (currentStep.id === 'hs_arts') {
-        const artsExamIds = ['cuet_ug', 'clat', 'ailet', 'nid_dat', 'uceed', 'nift', 'nchm_jee', 'ncet', 'ssc_chsl', 'rrb_ntpc', 'ssc_gd'];
-        const artsPathways = PATHFINDER_PATHWAYS.filter(p => p.category === 'arts');
-        const artsRoles = PATHFINDER_ROLES.arts;
+            // LEVEL 2: ARTS & HUMANITIES STREAM (Higher Secondary) - SELECTION MENU
+            if (currentStep.id === 'hs_arts') {
+                const artsExamIds = ['cuet_ug', 'clat', 'ailet', 'nid_dat', 'uceed', 'nift', 'nchm_jee', 'ncet', 'ssc_chsl', 'rrb_ntpc', 'ssc_gd'];
+                const artsPathways = PATHFINDER_PATHWAYS.filter(p => p.category === 'arts');
+                const artsRoles = PATHFINDER_ROLES.arts;
 
-        stage.innerHTML = `
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4">
                     <span class="text-xs font-bold uppercase tracking-wider text-rose-600 dark:text-rose-400">Higher Secondary Stream</span>
@@ -6059,13 +6529,13 @@ function renderFlowchart() {
                 </div>
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 3: ARTS & HUMANITIES ENTRANCE EXAMINATIONS
-    if (currentStep.id === 'hs_arts_exams') {
-        const artsExamIds = ['cuet_ug', 'clat', 'ailet', 'nid_dat', 'uceed', 'nift', 'nchm_jee', 'ncet', 'ssc_chsl', 'rrb_ntpc', 'ssc_gd'];
-        stage.innerHTML = `
+            // LEVEL 3: ARTS & HUMANITIES ENTRANCE EXAMINATIONS
+            if (currentStep.id === 'hs_arts_exams') {
+                const artsExamIds = ['cuet_ug', 'clat', 'ailet', 'nid_dat', 'uceed', 'nift', 'nchm_jee', 'ncet', 'ssc_chsl', 'rrb_ntpc', 'ssc_gd'];
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
                     <div>
@@ -6085,13 +6555,13 @@ function renderFlowchart() {
                 ${renderExamGrid(artsExamIds)}
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 3: ARTS & HUMANITIES STEP-BY-STEP CAREER PATHWAYS
-    if (currentStep.id === 'hs_arts_pathways') {
-        const artsPathways = PATHFINDER_PATHWAYS.filter(p => p.category === 'arts');
-        stage.innerHTML = `
+            // LEVEL 3: ARTS & HUMANITIES STEP-BY-STEP CAREER PATHWAYS
+            if (currentStep.id === 'hs_arts_pathways') {
+                const artsPathways = PATHFINDER_PATHWAYS.filter(p => p.category === 'arts');
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
                     <div>
@@ -6111,13 +6581,13 @@ function renderFlowchart() {
                 ${renderPathwayGrid(artsPathways)}
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 3: ARTS & HUMANITIES CAREERS DIRECTORY
-    if (currentStep.id === 'hs_arts_roles') {
-        const artsRoles = PATHFINDER_ROLES.arts;
-        stage.innerHTML = `
+            // LEVEL 3: ARTS & HUMANITIES CAREERS DIRECTORY
+            if (currentStep.id === 'hs_arts_roles') {
+                const artsRoles = PATHFINDER_ROLES.arts;
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
                     <div>
@@ -6137,13 +6607,13 @@ function renderFlowchart() {
                 ${renderRolesList(artsRoles, 'rose')}
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 2: CLASS 12 DIRECT EMPLOYMENT
-    if (currentStep.id === 'hs_employment') {
-        const govtExamIds = ['nda_na', 'ssc_chsl', 'ssc_gd', 'ssc_mts', 'rrb_ntpc'];
-        stage.innerHTML = `
+            // LEVEL 2: CLASS 12 DIRECT EMPLOYMENT
+            if (currentStep.id === 'hs_employment') {
+                const govtExamIds = ['nda_na', 'ssc_chsl', 'ssc_gd', 'ssc_mts', 'rrb_ntpc'];
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4">
                     <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Employment Examinations</span>
@@ -6158,12 +6628,12 @@ function renderFlowchart() {
                 ${renderExamGrid(govtExamIds)}
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 2: ALL 40 CAREER PATHWAYS
-    if (currentStep.id === 'hs_pathways') {
-        stage.innerHTML = `
+            // LEVEL 2: ALL 40 CAREER PATHWAYS
+            if (currentStep.id === 'hs_pathways') {
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4">
                     <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Interactive Directory</span>
@@ -6178,13 +6648,13 @@ function renderFlowchart() {
                 ${renderPathwayGrid(PATHFINDER_PATHWAYS)}
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 2: GRADUATION - POSTGRADUATE ENTRANCES
-    if (currentStep.id === 'grad_entrance') {
-        const pgExamIds = ['gate', 'cat', 'xat', 'cmat', 'cuet_pg', 'ceed', 'clat', 'nid_dat'];
-        stage.innerHTML = `
+            // LEVEL 2: GRADUATION - POSTGRADUATE ENTRANCES
+            if (currentStep.id === 'grad_entrance') {
+                const pgExamIds = ['gate', 'cat', 'xat', 'cmat', 'cuet_pg', 'ceed', 'clat', 'nid_dat'];
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4">
                     <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Graduation Level</span>
@@ -6199,17 +6669,17 @@ function renderFlowchart() {
                 ${renderExamGrid(pgExamIds)}
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 2: GRADUATION - RECRUITMENT EXAMINATIONS
-    if (currentStep.id === 'grad_recruitment') {
-        const gradRecruitIds = [
-            'upsc_cse', 'ifos', 'ies', 'ssc_cgl', 'ibps_po', 'ibps_clerk', 
-            'sbi_po', 'rbi_grade_b', 'cds', 'afcat', 'aai_je', 'lic_aao', 
-            'state_psc', 'rrb_ntpc', 'ca'
-        ];
-        stage.innerHTML = `
+            // LEVEL 2: GRADUATION - RECRUITMENT EXAMINATIONS
+            if (currentStep.id === 'grad_recruitment') {
+                const gradRecruitIds = [
+                    'upsc_cse', 'ifos', 'ies', 'ssc_cgl', 'ibps_po', 'ibps_clerk',
+                    'sbi_po', 'rbi_grade_b', 'cds', 'afcat', 'aai_je', 'lic_aao',
+                    'state_psc', 'rrb_ntpc', 'ca'
+                ];
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4">
                     <span class="text-xs font-bold uppercase tracking-wider text-site-primary dark:text-blue-400">Graduation Level</span>
@@ -6224,15 +6694,15 @@ function renderFlowchart() {
                 ${renderExamGrid(gradRecruitIds)}
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    // LEVEL 2: GRADUATION - SPECIALIZATIONS
-    if (currentStep.id === 'grad_specialization') {
-        const specialPathways = PATHFINDER_PATHWAYS.filter(p => 
-            ['ca', 'investment_banker', 'product_manager', 'corporate_lawyer', 'judge', 'psychologist'].includes(p.id)
-        );
-        stage.innerHTML = `
+            // LEVEL 2: GRADUATION - SPECIALIZATIONS
+            if (currentStep.id === 'grad_specialization') {
+                const specialPathways = PATHFINDER_PATHWAYS.filter(p =>
+                    ['ca', 'investment_banker', 'product_manager', 'corporate_lawyer', 'judge', 'psychologist'].includes(p.id)
+                );
+                stage.innerHTML = `
             <div class="space-y-6">
                 <div class="border-b border-slate-200 dark:border-slate-700 pb-4">
                     <span class="text-xs font-bold uppercase tracking-wider text-purple-600 dark:text-purple-400">Graduation Level</span>
@@ -6247,18 +6717,18 @@ function renderFlowchart() {
                 ${renderPathwayGrid(specialPathways)}
             </div>
         `;
-        return;
-    }
-}
+                return;
+            }
+        }
 
-// RENDER HELPERS
+        // RENDER HELPERS
 
-function renderExamGrid(examIdList) {
-    const buttons = examIdList.map(id => {
-        const exam = PATHFINDER_EXAMS[id];
-        if (!exam) return '';
-        const safeName = exam.name.replace(/'/g, "\\'");
-        return `
+        function renderExamGrid(examIdList) {
+            const buttons = examIdList.map(id => {
+                const exam = PATHFINDER_EXAMS[id];
+                if (!exam) return '';
+                const safeName = exam.name.replace(/'/g, "\\'");
+                return `
             <div role="button" tabindex="0" onclick="fcPush('exam_${exam.id}', '${safeName}', '📝')" 
                 onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();fcPush('exam_${exam.id}', '${safeName}', '📝');}" 
                 class="group bg-white dark:bg-slate-800 p-4 sm:p-4.5 rounded-2xl border-2 border-slate-200 dark:border-slate-700 hover:border-site-primary dark:hover:border-blue-400 hover:bg-blue-50/50 dark:hover:bg-slate-700/60 hover:shadow-md transition cursor-pointer flex items-center justify-between gap-3">
@@ -6271,15 +6741,15 @@ function renderExamGrid(examIdList) {
                 </div>
             </div>
         `;
-    }).filter(Boolean).join('');
+            }).filter(Boolean).join('');
 
-    return `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">${buttons}</div>`;
-}
+            return `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">${buttons}</div>`;
+        }
 
-function renderPathwayGrid(pathways) {
-    const buttons = pathways.map(p => {
-        const safeTitle = p.title.replace(/'/g, "\\'");
-        return `
+        function renderPathwayGrid(pathways) {
+            const buttons = pathways.map(p => {
+                const safeTitle = p.title.replace(/'/g, "\\'");
+                return `
             <div role="button" tabindex="0" onclick="fcPush('pathway_${p.id}', '${safeTitle}', '${p.icon}')" 
                 onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();fcPush('pathway_${p.id}', '${safeTitle}', '${p.icon}');}" 
                 class="group bg-white dark:bg-slate-800 p-4 sm:p-4.5 rounded-2xl border-2 border-slate-200 dark:border-slate-700 hover:border-indigo-500 dark:hover:border-indigo-400 hover:bg-indigo-50/50 dark:hover:bg-slate-700/60 hover:shadow-md transition cursor-pointer flex items-center justify-between gap-3">
@@ -6292,38 +6762,38 @@ function renderPathwayGrid(pathways) {
                 </div>
             </div>
         `;
-    }).join('');
+            }).join('');
 
-    return `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">${buttons}</div>`;
-}
+            return `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">${buttons}</div>`;
+        }
 
-function renderRolesList(roles, color) {
-    const badges = roles.map(r => `
+        function renderRolesList(roles, color) {
+            const badges = roles.map(r => `
         <span class="text-xs px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-600/60 font-medium">
             ${r}
         </span>
     `).join('');
 
-    return `
+            return `
         <div class="bg-white dark:bg-slate-800 p-5 rounded-2xl border border-slate-200 dark:border-slate-700">
             <div class="flex flex-wrap gap-2">${badges}</div>
         </div>
     `;
-}
+        }
 
-function renderExamDetailView(container, examId) {
-    const exam = PATHFINDER_EXAMS[examId];
-    if (!exam) {
-        container.innerHTML = `
+        function renderExamDetailView(container, examId) {
+            const exam = PATHFINDER_EXAMS[examId];
+            if (!exam) {
+                container.innerHTML = `
             <div class="p-6 text-center">
                 <p class="text-rose-500 font-bold">Exam profile not found.</p>
                 <button type="button" onclick="flowchartGoBack()" class="mt-3 px-4 py-2 bg-slate-200 dark:bg-slate-700 rounded-xl text-xs font-bold">Go Back</button>
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    container.innerHTML = `
+            container.innerHTML = `
         <div class="space-y-6 max-w-4xl mx-auto">
             <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700 shadow-md space-y-6">
                 <!-- Header -->
@@ -6396,21 +6866,21 @@ function renderExamDetailView(container, examId) {
             </div>
         </div>
     `;
-}
+        }
 
-function renderPathwayDetailView(container, pathwayId) {
-    const pathway = PATHFINDER_PATHWAYS.find(p => p.id === pathwayId);
-    if (!pathway) {
-        container.innerHTML = `
+        function renderPathwayDetailView(container, pathwayId) {
+            const pathway = PATHFINDER_PATHWAYS.find(p => p.id === pathwayId);
+            if (!pathway) {
+                container.innerHTML = `
             <div class="p-6 text-center">
                 <p class="text-rose-500 font-bold">Pathway details not found.</p>
                 <button type="button" onclick="flowchartGoBack()" class="mt-3 px-4 py-2 bg-slate-200 dark:bg-slate-700 rounded-xl text-xs font-bold">Go Back</button>
             </div>
         `;
-        return;
-    }
+                return;
+            }
 
-    container.innerHTML = `
+            container.innerHTML = `
         <div class="space-y-6 max-w-4xl mx-auto">
             <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700 shadow-md space-y-6">
                 <!-- Header -->
@@ -6464,14 +6934,14 @@ function renderPathwayDetailView(container, pathwayId) {
                         <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Relevant Examinations Documented:</span>
                         <div class="flex flex-wrap gap-2">
                             ${pathway.exams.map(eId => {
-                                const ex = PATHFINDER_EXAMS[eId];
-                                if (!ex) return '';
-                                return `
+                const ex = PATHFINDER_EXAMS[eId];
+                if (!ex) return '';
+                return `
                                     <button type="button" onclick="fcPush('exam_${ex.id}', '${ex.name}', '📝')" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-700 hover:bg-site-primary hover:text-white dark:hover:bg-blue-600 text-xs font-bold text-slate-700 dark:text-slate-200 transition flex items-center space-x-1.5">
                                         <span>📝</span><span>${ex.name}</span>
                                     </button>
                                 `;
-                            }).join('')}
+            }).join('')}
                         </div>
                     </div>
                 ` : ''}
@@ -6489,21 +6959,21 @@ function renderPathwayDetailView(container, pathwayId) {
             </div>
         </div>
     `;
-}
+        }
 
-function initFlowchart() {
-    flowchartReset();
-}
+        function initFlowchart() {
+            flowchartReset();
+        }
 
-        
 
-        
 
-        
 
-        
 
-        
+
+
+
+
+
 
 
         // CHECKLIST FUNCTIONALITY
@@ -6561,7 +7031,11 @@ function initFlowchart() {
                 career: 'careers',
                 course: 'courses',
                 university: 'universities',
-                college: 'universities'
+                college: 'universities',
+                feedback: 'suggest',
+                suggestion: 'suggest',
+                suggestions: 'suggest',
+                contribute: 'suggest'
             };
 
             if (raw.startsWith('#')) {
@@ -6765,6 +7239,368 @@ function initFlowchart() {
             }
         }
 
+        // =========================================================================
+        // VISITOR SUGGESTIONS & FEEDBACK (GOOGLE SHEET APPS SCRIPT WEB APP)
+        // Setup guide: See SUGGESTIONS_SHEET_SETUP.md in this repository.
+        // Paste your deployed Google Apps Script Web App URL (/exec) below:
+        // =========================================================================
+        const SUGGESTION_SHEET_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxktLvCEgQCVJxyCGDezWmTTce8KugVaZ9FiUtmU1Jzm4YehgHpnVlHpt2tPG8S5EDUVQ/exec';
+
+        let suggestionFormDirty = false;
+        let lastSuggestionSubmitAt = 0;
+
+        const SUGGESTION_SECTION_LABELS = {
+            home: 'General / Entire Portal',
+            advisor: 'Smart Pathway Finder / Roadmap',
+            roadmap: 'Smart Pathway Finder / Roadmap',
+            careers: 'Career Explorer',
+            courses: 'Professional Courses',
+            entrance: 'Entrance & Government Exams',
+            universities: 'University Guide',
+            scholarships: 'Scholarship Centre',
+            fellowships: 'National & Global Fellowships',
+            skills: 'Skill Development Training'
+        };
+
+        const SUGGESTION_TYPE_COPY = {
+            'Suggest Addition': {
+                topicLabel: 'Topic Title',
+                topicPlaceholder: 'e.g., NEC Merit Scholarship or Free Tally Course in Imphal',
+                detailsLabel: 'Information Details',
+                detailsPlaceholder: 'Include key details such as eligibility, location, deadlines, fees/stipend, or why students would benefit...'
+            },
+            'Update / Correction': {
+                topicLabel: 'Item or Page Needing Update',
+                topicPlaceholder: 'e.g., JEE Main deadline update or broken link in University Guide',
+                detailsLabel: 'What Needs Updating',
+                detailsPlaceholder: 'Share what is outdated or incorrect and the accurate information or updated official link...'
+            },
+            'General Feedback': {
+                topicLabel: 'Feedback Subject',
+                topicPlaceholder: 'e.g., Idea for Class 12 students or mobile navigation feedback',
+                detailsLabel: 'Your Feedback',
+                detailsPlaceholder: 'Tell us what worked well, what was confusing, or what features/topics you would like to see added...'
+            }
+        };
+
+        function prefillSuggestionSectionContext(sourceSectionId) {
+            if (suggestionFormDirty) return;
+            const selectEl = document.getElementById('suggestSection');
+            if (!selectEl) return;
+            const mapped = SUGGESTION_SECTION_LABELS[sourceSectionId] || 'General / Entire Portal';
+            if (Array.from(selectEl.options).some(opt => opt.value === mapped)) {
+                selectEl.value = mapped;
+            }
+        }
+
+        function setSuggestionType(type, clickedBtn) {
+            const hiddenInput = document.getElementById('suggestType');
+            if (hiddenInput) hiddenInput.value = type;
+
+            document.querySelectorAll('.suggest-type-btn').forEach(btn => {
+                const isSelected = btn === clickedBtn || btn.getAttribute('data-suggest-type') === type;
+                btn.classList.remove(
+                    'border-2', 'border-site-primary', 'bg-blue-50/80', 'dark:bg-blue-950/50',
+                    'dark:border-blue-500', 'text-site-primary', 'dark:text-blue-200',
+                    'border', 'border-slate-200', 'dark:border-slate-700', 'bg-slate-50',
+                    'dark:bg-slate-900/60', 'text-slate-700', 'dark:text-slate-200'
+                );
+                if (isSelected) {
+                    btn.classList.add(
+                        'border-2', 'border-site-primary', 'bg-blue-50/80', 'dark:bg-blue-950/50',
+                        'dark:border-blue-500', 'text-site-primary', 'dark:text-blue-200'
+                    );
+                } else {
+                    btn.classList.add(
+                        'border', 'border-slate-200', 'dark:border-slate-700', 'bg-slate-50',
+                        'dark:bg-slate-900/60', 'text-slate-700', 'dark:text-slate-200'
+                    );
+                }
+            });
+
+            const copy = SUGGESTION_TYPE_COPY[type] || SUGGESTION_TYPE_COPY['Suggest Addition'];
+            const topicLabelText = document.getElementById('suggestTopicLabelText');
+            const topicInput = document.getElementById('suggestTopic');
+            const detailsLabelText = document.getElementById('suggestDetailsLabelText');
+            const detailsInput = document.getElementById('suggestDetails');
+
+            if (topicLabelText) topicLabelText.textContent = copy.topicLabel;
+            if (topicInput) topicInput.placeholder = copy.topicPlaceholder;
+            if (detailsLabelText) detailsLabelText.textContent = copy.detailsLabel;
+            if (detailsInput) detailsInput.placeholder = copy.detailsPlaceholder;
+        }
+
+        function applySuggestionPreset(type, sectionLabel) {
+            setSuggestionType(type);
+            const selectEl = document.getElementById('suggestSection');
+            if (selectEl && Array.from(selectEl.options).some(opt => opt.value === sectionLabel)) {
+                selectEl.value = sectionLabel;
+            }
+            suggestionFormDirty = true;
+            const successBox = document.getElementById('suggestionSuccessBox');
+            const form = document.getElementById('suggestionForm');
+            if (successBox && !successBox.classList.contains('hidden')) {
+                successBox.classList.add('hidden');
+                if (form) form.classList.remove('hidden');
+            }
+            const topicInput = document.getElementById('suggestTopic');
+            if (topicInput) {
+                topicInput.focus();
+                topicInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+            if (typeof sendHeightToParent === 'function') sendHeightToParent();
+        }
+
+        function updateSuggestionCharCount() {
+            const detailsEl = document.getElementById('suggestDetails');
+            const countEl = document.getElementById('suggestCharCount');
+            if (!detailsEl || !countEl) return;
+            countEl.textContent = `${detailsEl.value.length} / 2000`;
+        }
+
+        function hideSuggestionError() {
+            const box = document.getElementById('suggestionErrorBox');
+            const copyWrap = document.getElementById('suggestionCopyWrap');
+            const copyStatus = document.getElementById('suggestionCopyStatus');
+            if (box) box.classList.add('hidden');
+            if (copyWrap) copyWrap.classList.add('hidden');
+            if (copyStatus) copyStatus.classList.add('hidden');
+        }
+
+        function showSuggestionError(message, showCopy = false) {
+            const box = document.getElementById('suggestionErrorBox');
+            const textEl = document.getElementById('suggestionErrorText');
+            const copyWrap = document.getElementById('suggestionCopyWrap');
+            if (textEl) textEl.textContent = message;
+            if (copyWrap) copyWrap.classList.toggle('hidden', !showCopy);
+            if (box) box.classList.remove('hidden');
+            if (typeof sendHeightToParent === 'function') sendHeightToParent();
+        }
+
+        function normalizeSuggestionUrl(rawUrl) {
+            const val = String(rawUrl || '').trim();
+            if (!val) return '';
+            const candidate = /^https?:\/\//i.test(val) ? val : `https://${val}`;
+            try {
+                const parsed = new URL(candidate);
+                if ((parsed.protocol === 'http:' || parsed.protocol === 'https:') && parsed.hostname.includes('.')) {
+                    return parsed.href;
+                }
+            } catch (err) {
+                return null;
+            }
+            return null;
+        }
+
+        function buildSuggestionPayload() {
+            const rawUrl = document.getElementById('suggestUrl')?.value || '';
+            const normalizedUrl = normalizeSuggestionUrl(rawUrl);
+            return {
+                type: (document.getElementById('suggestType')?.value || 'Suggest Addition').trim(),
+                section: (document.getElementById('suggestSection')?.value || 'General / Entire Portal').trim(),
+                topic: (document.getElementById('suggestTopic')?.value || '').trim(),
+                url: normalizedUrl === null ? rawUrl.trim() : normalizedUrl,
+                normalizedUrlValid: normalizedUrl !== null,
+                details: (document.getElementById('suggestDetails')?.value || '').trim(),
+                role: (document.getElementById('suggestRole')?.value || 'Student').trim(),
+                name: (document.getElementById('suggestName')?.value || '').trim(),
+                contact: (document.getElementById('suggestContact')?.value || '').trim(),
+                sourcePage: window.location.href,
+                website_hp: (document.getElementById('suggestHpField')?.value || '').trim()
+            };
+        }
+
+        async function copySuggestionDraft() {
+            const p = buildSuggestionPayload();
+            const text = [
+                `Type: ${p.type}`,
+                `Section: ${p.section}`,
+                `Topic: ${p.topic}`,
+                p.url ? `Reference Link: ${p.url}` : null,
+                `Details: ${p.details}`,
+                `Role: ${p.role}`,
+                p.name ? `Name: ${p.name}` : null,
+                p.contact ? `Contact: ${p.contact}` : null
+            ].filter(Boolean).join('\n');
+
+            try {
+                await navigator.clipboard.writeText(text);
+                const statusEl = document.getElementById('suggestionCopyStatus');
+                if (statusEl) statusEl.classList.remove('hidden');
+            } catch (err) {
+                window.prompt('Copy your submission details below:', text);
+            }
+        }
+
+        function resetSuggestionForm() {
+            const form = document.getElementById('suggestionForm');
+            const successBox = document.getElementById('suggestionSuccessBox');
+            if (form) {
+                form.reset();
+                form.classList.remove('hidden');
+            }
+            if (successBox) successBox.classList.add('hidden');
+            setSuggestionType('Suggest Addition');
+            suggestionFormDirty = false;
+            hideSuggestionError();
+            updateSuggestionCharCount();
+            if (typeof sendHeightToParent === 'function') sendHeightToParent();
+        }
+
+        async function handleSuggestionSubmit(event) {
+            event.preventDefault();
+            hideSuggestionError();
+
+            const payload = buildSuggestionPayload();
+
+            // Silently ignore automated bot submissions filling the hidden honeypot
+            if (payload.website_hp) {
+                const form = document.getElementById('suggestionForm');
+                const successBox = document.getElementById('suggestionSuccessBox');
+                if (form) form.classList.add('hidden');
+                if (successBox) successBox.classList.remove('hidden');
+                return;
+            }
+
+            if (payload.topic.length < 3) {
+                showSuggestionError('Please enter a short title or topic (at least 3 characters).');
+                document.getElementById('suggestTopic')?.focus();
+                return;
+            }
+
+            if (payload.url && !payload.normalizedUrlValid) {
+                showSuggestionError('Please enter a valid website URL (for example, https://scholarships.gov.in) or leave the link field blank.');
+                document.getElementById('suggestUrl')?.focus();
+                return;
+            }
+
+            if (payload.details.length < 10) {
+                showSuggestionError('Please add a bit more detail (at least 10 characters) so our team can review your suggestion.');
+                document.getElementById('suggestDetails')?.focus();
+                return;
+            }
+
+            const now = Date.now();
+            if (now - lastSuggestionSubmitAt < 8000) {
+                showSuggestionError('Please wait a few seconds before sending another submission.');
+                return;
+            }
+
+            const endpoint = String(SUGGESTION_SHEET_SCRIPT_URL || '').trim();
+            if (!endpoint) {
+                showSuggestionError(
+                    'The Google Sheet submission endpoint is not connected yet. Site admins should paste the deployed Apps Script URL into SUGGESTION_SHEET_SCRIPT_URL. You can copy your typed text below.',
+                    true
+                );
+                return;
+            }
+
+            if (/\/edit(?:$|[?#])/i.test(endpoint)) {
+                showSuggestionError(
+                    'The configured URL looks like an Apps Script editor link instead of a deployed Web App (/exec) URL. Please update SUGGESTION_SHEET_SCRIPT_URL.',
+                    true
+                );
+                return;
+            }
+
+            if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+                showSuggestionError('You appear to be offline. Please check your internet connection or copy your text below.', true);
+                return;
+            }
+
+            const submitBtn = document.getElementById('suggestionSubmitBtn');
+            const originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i><span>Submitting...</span>';
+            }
+
+            try {
+                const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+                const timer = controller ? setTimeout(() => controller.abort(), 15000) : null;
+
+                const bodyPayload = {
+                    type: payload.type,
+                    section: payload.section,
+                    topic: payload.topic,
+                    url: payload.url,
+                    details: payload.details,
+                    role: payload.role,
+                    name: payload.name,
+                    contact: payload.contact,
+                    sourcePage: payload.sourcePage,
+                    website_hp: payload.website_hp
+                };
+
+                const response = await fetch(endpoint, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'text/plain;charset=utf-8'
+                    },
+                    body: JSON.stringify(bodyPayload),
+                    redirect: 'follow',
+                    signal: controller ? controller.signal : undefined
+                });
+                if (timer) clearTimeout(timer);
+
+                const responseText = await response.text();
+                if (/^\s*</.test(responseText)) {
+                    throw new Error('Google Apps Script returned HTML instead of JSON. Ensure deployment access is set to "Anyone".');
+                }
+
+                let result = {};
+                try {
+                    result = JSON.parse(responseText || '{}');
+                } catch (parseErr) {
+                    throw new Error('Unexpected response from Google Sheet endpoint.');
+                }
+
+                if (!response.ok || result.ok === false) {
+                    throw new Error(result.error || `Submission failed (HTTP ${response.status}).`);
+                }
+
+                lastSuggestionSubmitAt = Date.now();
+                const form = document.getElementById('suggestionForm');
+                const successBox = document.getElementById('suggestionSuccessBox');
+                const metaEl = document.getElementById('suggestionSuccessMeta');
+                if (metaEl) {
+                    metaEl.textContent = `Logged "${payload.topic}" under ${payload.section} (${payload.type}). The Sunbird Trust team will review it in our Google Sheet before updating Pathfinder.`;
+                }
+                if (form) form.classList.add('hidden');
+                if (successBox) successBox.classList.remove('hidden');
+                suggestionFormDirty = false;
+            } catch (err) {
+                console.warn('Suggestion submission error:', err);
+                showSuggestionError(
+                    `Unable to send your submission right now (${err && err.message ? err.message : 'network error'}). Please try again or copy your text below.`,
+                    true
+                );
+            } finally {
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = originalBtnHtml;
+                }
+                if (typeof sendHeightToParent === 'function') sendHeightToParent();
+            }
+        }
+
+        function initSuggestionForm() {
+            const form = document.getElementById('suggestionForm');
+            const notice = document.getElementById('suggestionSetupNotice');
+            if (notice) {
+                notice.classList.toggle('hidden', Boolean(String(SUGGESTION_SHEET_SCRIPT_URL || '').trim()));
+            }
+            if (form) {
+                form.addEventListener('input', () => {
+                    suggestionFormDirty = true;
+                });
+                form.addEventListener('change', () => {
+                    suggestionFormDirty = true;
+                });
+            }
+            updateSuggestionCharCount();
+        }
+
         // DARK MODE TOGGLE
         function toggleDarkMode() {
             document.documentElement.classList.toggle('dark');
@@ -6792,8 +7628,9 @@ function initFlowchart() {
             initFlowchart();
 
             initHomeNoticeMarquee();
-            // Check if user opened a direct section link (e.g. #scholarships or #careers)
-            const initialSection = window.location.hash ? window.location.hash.replace('#', '') : 'home';
+            initSuggestionForm();
+            // Check if user opened a direct section link (e.g. #scholarships, #careers, or #suggest)
+            const initialSection = window.location.hash ? resolveSectionAlias(window.location.hash.replace('#', '')) : 'home';
             if (document.getElementById(`section-${initialSection}`)) {
                 switchSection(initialSection, false);
                 history.replaceState({ section: initialSection }, '', '#' + initialSection);
