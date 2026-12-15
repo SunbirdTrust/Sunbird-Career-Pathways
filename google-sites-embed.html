@@ -289,10 +289,11 @@
                         title="Toggle Light/Dark Theme">
                         <i id="themeIcon" class="fa-solid fa-moon text-base"></i>
                     </button>
-                    <button onclick="window.print()"
-                        class="hidden md:inline-flex items-center space-x-1 px-3 py-1.5 text-xs font-semibold rounded-lg bg-site-primary text-white hover:bg-site-primaryHover transition shadow-sm">
-                        <i class="fa-solid fa-print"></i>
-                        <span>Print</span>
+                    <button type="button" id="header-suggest-btn" onclick="switchSection('suggest')"
+                        class="hidden md:inline-flex items-center space-x-1.5 px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-site-primary text-white hover:bg-site-primaryHover transition shadow-sm"
+                        title="Suggestions & Feedback">
+                        <i class="fa-solid fa-comment-dots"></i>
+                        <span>Suggestions / Feedback</span>
                     </button>
                     <button onclick="toggleMobileMenu()"
                         class="lg:hidden p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
@@ -344,11 +345,6 @@
                     title="Skill Development Training">
                     <span>🛠️</span>
                     <span>Skill Development Training</span>
-                </button>
-                <button onclick="switchSection('suggest')" id="nav-suggest" class="nav-glass-btn"
-                    title="Suggestions & Feedback">
-                    <span>💬</span>
-                    <span>Suggestion / Feedback</span>
                 </button>
             </div>
         </nav>
@@ -3976,6 +3972,18 @@
             });
             const activeBtn = document.getElementById(`nav-${sectionId}`);
             if (activeBtn) activeBtn.classList.add('active', 'nav-glass-active');
+
+            const headerSuggestBtn = document.getElementById('header-suggest-btn');
+            if (headerSuggestBtn) {
+                const isSuggest = sectionId === 'suggest';
+                headerSuggestBtn.classList.toggle('bg-amber-500', isSuggest);
+                headerSuggestBtn.classList.toggle('text-slate-950', isSuggest);
+                headerSuggestBtn.classList.toggle('ring-2', isSuggest);
+                headerSuggestBtn.classList.toggle('ring-amber-300', isSuggest);
+                headerSuggestBtn.classList.toggle('bg-site-primary', !isSuggest);
+                headerSuggestBtn.classList.toggle('text-white', !isSuggest);
+                headerSuggestBtn.classList.toggle('hover:bg-site-primaryHover', !isSuggest);
+            }
 
             document.querySelectorAll('.mobile-nav-btn').forEach(btn => {
                 btn.classList.remove('bg-site-primary', 'font-bold');
